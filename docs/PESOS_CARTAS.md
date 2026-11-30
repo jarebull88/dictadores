@@ -744,8 +744,8 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 
 **Las estatuas caen** (Ministro del Interior)  
 «En la televisión extranjera derriban estatuas de dirigentes como usted. El Pueblo lo está viendo.»
-- A. Corten la señal, que es mal ejemplo → sube Partido +3 · baja Pueblo -5 · crisis +1
-- B. Que vigilen mis estatuas día y noche → sube Ejército +4 · baja Pueblo -2
+- A. Pongan dibujos animados a esa hora → sube Partido +3 · baja Pueblo -2
+- B. Menos mal que nunca quise estatuas → sube Pueblo +3 · baja Partido -2
 
 **La sequía** (Ministro de Trabajo)  
 «La sequía arruinó la cosecha. El campo pasa hambre y los almacenes del Ejército están llenos.»

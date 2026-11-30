@@ -1168,8 +1168,8 @@ const CARTAS = [
     id: "estatuas_caen", era: 4, tipo: "sorteo", peso: 10, titulo: "Las estatuas caen",
     personaje: "Ministro del Interior",
     texto: "En la televisión extranjera derriban estatuas de dirigentes como usted. El Pueblo lo está viendo.",
-    izq: { accion: "Corten la señal, que es mal ejemplo", efectos: { elite: 3, pueblo: -5, crisis: 1 } },
-    der: { accion: "Que vigilen mis estatuas día y noche", efectos: { ejercito: 4, pueblo: -2 } }
+    izq: { accion: "Pongan dibujos animados a esa hora", efectos: { elite: 3, pueblo: -2 } },
+    der: { accion: "Menos mal que nunca quise estatuas", efectos: { pueblo: 3, elite: -2 } }
   },
   {
     id: "la_sequia", era: 4, tipo: "sorteo", obsoleta: true, peso: 0, titulo: "La sequía",

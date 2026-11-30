@@ -303,8 +303,8 @@ Duración: entre 8 y 10 cartas. 35 cartas. Los efectos están en la escala peque
 
 **Carta:** «En la televisión extranjera derriban estatuas de dirigentes como usted. El Pueblo lo está viendo.»
 
-- **A. Corten la señal, que es mal ejemplo** Élite +3 · Pueblo −5 · Crisis +1
-- **B. Que vigilen mis estatuas día y noche** Ejército +4 · Pueblo −2
+- **A. Pongan dibujos animados a esa hora** Élite +3 · Pueblo −2
+- **B. Menos mal que nunca quise estatuas** Pueblo +3 · Élite −2
 
 ### 31. La sequía
 

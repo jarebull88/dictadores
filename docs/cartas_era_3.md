@@ -69,10 +69,10 @@ Duración: entre 8 y 10 cartas. 26 cartas. Los efectos están en la escala peque
 **Personaje:** Ministro de las Fuerzas Armadas  
 **Condición:** sorteo con peso 10.
 
-**Carta:** «Nos piden soldados para una guerra de liberación al otro lado del mar. El Ejército está listo.»
+**Carta:** «Hermanito, nos piden soldados para una guerra de liberación al otro lado del mar. Los muchachos están listos.»
 
-- **A. Que el océano no frene la Revolución** Ejército +5 · Pueblo −3
-- **B. Que se liberen solos, como nosotros** Pueblo +3 · Ejército −5
+- **A. Mandemos todos los que hagan falta** Ejército +6 · Potencias +2 · Pueblo −4
+- **B. Pocos y que no salga en la prensa** Ejército +2 · Pueblo −1
 
 ### 8. Diez mil en una embajada
 

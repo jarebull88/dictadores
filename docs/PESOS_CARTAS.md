@@ -496,9 +496,9 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - B. Suéltenlo que la poesía no muerde → sube Pueblo +3 · baja Partido -3
 
 **La guerra lejana** (Ministro de las Fuerzas Armadas)  
-«Nos piden soldados para una guerra de liberación al otro lado del mar. El Ejército está listo.»
-- A. Que el océano no frene la Revolución → sube Ejército +5 · baja Pueblo -3
-- B. Que se liberen solos, como nosotros → sube Pueblo +3 · baja Ejército -5
+«Hermanito, nos piden soldados para una guerra de liberación al otro lado del mar. Los muchachos están listos.»
+- A. Mandemos todos los que hagan falta → sube Ejército +6, Potencias +2 · baja Pueblo -4
+- B. Pocos y que no salga en la prensa → sube Ejército +2 · baja Pueblo -1
 
 **Diez mil en una embajada** (Ministro del Interior)  
 «Un autobús ha entrado en una embajada por la verja y detrás diez mil personas.»

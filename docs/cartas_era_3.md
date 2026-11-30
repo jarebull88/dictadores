@@ -79,10 +79,10 @@ Duración: entre 8 y 10 cartas. 26 cartas. Los efectos están en la escala peque
 **Personaje:** Ministro del Interior  
 **Condición:** sorteo con peso 10; a partir del año 4 de la era.
 
-**Carta:** «Un autobús ha entrado en una embajada por la verja y detrás diez mil personas.»
+**Carta:** «Diez mil personas se han metido en una embajada para irse del país. ¿Les abrimos el puerto?»
 
-- **A. Y de paso vacíen las cárceles** Ejército +3 · Potencias −2 · Crisis −2
-- **B. Corten el agua y espérenlos fuera** Ejército +4 · Potencias −4
+- **A. Ábranlo y que se lleven a los presos** Ejército +3 · Potencias −3 · Crisis −2
+- **B. De aquí no sale ni un barco** Ejército +4 · Pueblo −4 · Crisis +1
 
 ### 9. El diálogo con el exilio
 

@@ -501,9 +501,9 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - B. Pocos y que no salga en la prensa → sube Ejército +2 · baja Pueblo -1
 
 **Diez mil en una embajada** (Ministro del Interior)  
-«Un autobús ha entrado en una embajada por la verja y detrás diez mil personas.»
-- A. Y de paso vacíen las cárceles → sube Ejército +3 · baja Potencias -2 · crisis -2
-- B. Corten el agua y espérenlos fuera → sube Ejército +4 · baja Potencias -4
+«Diez mil personas se han metido en una embajada para irse del país. ¿Les abrimos el puerto?»
+- A. Ábranlo y que se lleven a los presos → sube Ejército +3 · baja Potencias -3 · crisis -2
+- B. De aquí no sale ni un barco → sube Ejército +4 · baja Pueblo -4 · crisis +1
 
 **El diálogo con el exilio** (Ministro de Comercio)  
 «Los exiliados quieren volver de visita a ver a sus familias, cargados de regalos y de dólares.»

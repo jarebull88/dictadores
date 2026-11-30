@@ -181,10 +181,10 @@ Duración: entre 8 y 10 cartas. 26 cartas. Los efectos están en la escala peque
 **Personaje:** Embajador de la potencia del norte  
 **Condición:** sorteo con peso 14; exige `criticos_detenidos`.
 
-**Carta:** «Tenemos una lista de presos políticos. Esperamos que los libere como gesto de buena fe.»
+**Carta:** «Tenemos una lista de presos políticos. Si los libera, nuestro país aliviará el embargo.»
 
-- **A. Liberaré a algunos, por mi cumple** Potencias +6 · Ejército −5 · Pueblo +3
-- **B. ¿Qué presos? Que revisen su lista** Potencias −6 · Ejército +5 · Pueblo −3
+- **A. Liberaré a algunos por mi cumpleaños** Potencias +5 · Ejército −3
+- **B. ¿Qué presos? Revisen esa lista** Ejército +3 · Potencias −4
 
 ### 19. El mercado mayor
 

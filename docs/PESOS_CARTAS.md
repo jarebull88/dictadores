@@ -551,9 +551,9 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - B. Con tres páginas es suficiente → sube Pueblo +3 · baja Partido -3
 
 **Los presos en la agenda** (Embajador de la potencia del norte)  
-«Tenemos una lista de presos políticos. Esperamos que los libere como gesto de buena fe.»
-- A. Liberaré a algunos, por mi cumple → sube Potencias +6, Pueblo +3 · baja Ejército -5
-- B. ¿Qué presos? Que revisen su lista → sube Ejército +5 · baja Potencias -6, Pueblo -3
+«Tenemos una lista de presos políticos. Si los libera, nuestro país aliviará el embargo.»
+- A. Liberaré a algunos por mi cumpleaños → sube Potencias +5 · baja Ejército -3
+- B. ¿Qué presos? Revisen esa lista → sube Ejército +3 · baja Potencias -4
 
 **El mercado mayor** (Ministro de Comercio)  
 «El mercado paralelo vende más que las tiendas del Estado, y algunos funcionarios cobran en divisas.»

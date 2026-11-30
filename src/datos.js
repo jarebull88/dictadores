@@ -777,9 +777,9 @@ const CARTAS = [
   {
     id: "presos_agenda", era: 3, tipo: "sorteo", peso: 14, cond: { requiere: ["base.criticos_detenidos"] }, titulo: "Los presos en la agenda",
     personaje: "Embajador de la potencia del norte",
-    texto: "Tenemos una lista de presos políticos. Esperamos que los libere como gesto de buena fe.",
-    izq: { accion: "Liberaré a algunos, por mi cumple", efectos: { potencias: 6, ejercito: -5, pueblo: 3 } },
-    der: { accion: "¿Qué presos? Que revisen su lista", efectos: { potencias: -6, ejercito: 5, pueblo: -3 } }
+    texto: "Tenemos una lista de presos políticos. Si los libera, nuestro país aliviará el embargo.",
+    izq: { accion: "Liberaré a algunos por mi cumpleaños", efectos: { potencias: 5, ejercito: -3 } },
+    der: { accion: "¿Qué presos? Revisen esa lista", efectos: { ejercito: 3, potencias: -4 } }
   },
   {
     id: "acreedor_favores", era: 4, tipo: "sorteo", peso: 14, cond: { alguna: ["base.deuda_externa", "base.compensaciones"] }, titulo: "El acreedor pide favores",

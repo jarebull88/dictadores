@@ -526,9 +526,9 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - B. Que el mercado fije los precios → sube Pueblo +4 · baja Partido -4
 
 **La modestia sospechosa** (Vicepresidente del Consejo de Ministros)  
-«Su rechazo a los retratos se toma por desapego al Partido. Quieren una demostración de lealtad.»
-- A. Que cuelguen mi retrato en cada sede → sube Partido +4 · baja Pueblo -4
-- B. Que el Partido trabaje y no adore → sube Pueblo +4 · baja Partido -4
+«Sin su retrato las paredes se ven tristes. Proponemos colgarlo en escuelas, oficinas, hospitales y bodegas.»
+- A. Que me vean hasta en la sopa → sube Partido +5 · baja Pueblo -2
+- B. Mi cara no hace falta en la pared → sube Pueblo +3 · baja Partido -4
 
 **El desfile del año** (Ministro de las Fuerzas Armadas)  
 «Las Fuerzas Armadas esperan un desfile mayor que el del año pasado: más tanques y más soldados.»

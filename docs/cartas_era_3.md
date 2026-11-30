@@ -129,10 +129,10 @@ Duración: entre 8 y 10 cartas. 26 cartas. Los efectos están en la escala peque
 **Personaje:** Vicepresidente del Consejo de Ministros  
 **Condición:** sorteo con peso 14; exige `modestia_aparente`.
 
-**Carta:** «Su rechazo a los retratos se toma por desapego al Partido. Quieren una demostración de lealtad.»
+**Carta:** «Sin su retrato las paredes se ven tristes. Proponemos colgarlo en escuelas, oficinas, hospitales y bodegas.»
 
-- **A. Que cuelguen mi retrato en cada sede** Élite +4 · Pueblo −4
-- **B. Que el Partido trabaje y no adore** Élite −4 · Pueblo +4
+- **A. Que me vean hasta en la sopa** Élite +5 · Pueblo −2
+- **B. Mi cara no hace falta en la pared** Pueblo +3 · Élite −4
 
 ### 14. El desfile del año
 

@@ -719,9 +719,9 @@ const CARTAS = [
   {
     id: "modestia_sospechosa", era: 3, tipo: "sorteo", peso: 14, cond: { requiere: ["base.modestia_aparente"] }, titulo: "La modestia sospechosa",
     personaje: "Vicepresidente del Consejo de Ministros",
-    texto: "Su rechazo a los retratos se toma por desapego al Partido. Quieren una demostración de lealtad.",
-    izq: { accion: "Que cuelguen mi retrato en cada sede", efectos: { elite: 4, pueblo: -4 } },
-    der: { accion: "Que el Partido trabaje y no adore", efectos: { elite: -4, pueblo: 4 } }
+    texto: "Sin su retrato las paredes se ven tristes. Proponemos colgarlo en escuelas, oficinas, hospitales y bodegas.",
+    izq: { accion: "Que me vean hasta en la sopa", efectos: { elite: 5, pueblo: -2 } },
+    der: { accion: "Mi cara no hace falta en la pared", efectos: { pueblo: 3, elite: -4 } }
   },
   {
     id: "desfile_anual", era: 3, tipo: "sorteo", peso: 14, cond: { requiere: ["base.desfile_militar"] }, titulo: "El desfile del año",

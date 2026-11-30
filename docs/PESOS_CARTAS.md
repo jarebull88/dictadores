@@ -556,9 +556,9 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - B. ¿Qué presos? Revisen esa lista → sube Ejército +3 · baja Potencias -4
 
 **El mercado mayor** (Ministro de Comercio)  
-«El mercado paralelo vende más que las tiendas del Estado, y algunos funcionarios cobran en divisas.»
-- A. Permitan pequeños negocios privados → sube Pueblo +6 · baja Partido -5 · crisis -1
-- B. Persigan a los vendedores → sube Partido +3, Ejército +3 · baja Pueblo -6 · crisis +1
+«El mercado negro vende más que las tiendas del Estado. Proponemos legalizarlo y cobrarle impuestos.»
+- A. Que vendan y que el Estado cobre → sube Pueblo +4 · baja Partido -2 · crisis -1
+- B. Aquí solo vende el Estado → sube Partido +3 · baja Pueblo -4
 
 **El documental** (Ministra de Cultura)  
 «El documental de la Revolución está listo, pero en las tomas de la sierra se le ve algo rellenito.»

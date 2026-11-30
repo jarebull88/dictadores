@@ -191,10 +191,10 @@ Duración: entre 8 y 10 cartas. 26 cartas. Los efectos están en la escala peque
 **Personaje:** Ministro de Comercio  
 **Condición:** sorteo con peso 14; exige `mercado_paralelo`.
 
-**Carta:** «El mercado paralelo vende más que las tiendas del Estado, y algunos funcionarios cobran en divisas.»
+**Carta:** «El mercado negro vende más que las tiendas del Estado. Proponemos legalizarlo y cobrarle impuestos.»
 
-- **A. Permitan pequeños negocios privados** Pueblo +6 · Élite −5 · Crisis −1
-- **B. Persigan a los vendedores** Pueblo −6 · Élite +3 · Ejército +3 · Crisis +1
+- **A. Que vendan y que el Estado cobre** Pueblo +4 · Élite −2 · Crisis −1
+- **B. Aquí solo vende el Estado** Élite +3 · Pueblo −4
 
 ### 20. El documental
 

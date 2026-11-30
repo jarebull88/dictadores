@@ -1793,9 +1793,9 @@ const CARTAS = [
   {
     id: "mercado_mayor", era: 3, tipo: "sorteo", peso: 14, cond: { requiere: ["base.mercado_paralelo"] }, titulo: "El mercado mayor",
     personaje: "Ministro de Comercio",
-    texto: "El mercado paralelo vende más que las tiendas del Estado, y algunos funcionarios cobran en divisas.",
-    izq: { accion: "Permitan pequeños negocios privados", efectos: { pueblo: 6, elite: -5, crisis: -1 } },
-    der: { accion: "Persigan a los vendedores", efectos: { pueblo: -6, elite: 3, ejercito: 3, crisis: 1 } }
+    texto: "El mercado negro vende más que las tiendas del Estado. Proponemos legalizarlo y cobrarle impuestos.",
+    izq: { accion: "Que vendan y que el Estado cobre", efectos: { pueblo: 4, elite: -2, crisis: -1 } },
+    der: { accion: "Aquí solo vende el Estado", efectos: { elite: 3, pueblo: -4 } }
   },
 
   {

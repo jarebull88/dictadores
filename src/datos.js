@@ -763,9 +763,9 @@ const CARTAS = [
   {
     id: "aulas_vacias", era: 3, tipo: "sorteo", peso: 14, cond: { requiere: ["base.estudiantes_reprimidos"] }, titulo: "Las aulas vacías",
     personaje: "Ministra de Educación",
-    texto: "Algunos profesores se atreven a enseñar historia sin citarle a usted.",
-    izq: { accion: "Enseñen que la historia me absolverá", efectos: { elite: 5, pueblo: -5 } },
-    der: { accion: "Libertad de cátedra, de momento", efectos: { pueblo: 5, elite: -5 } }
+    texto: "Hay profesores que enseñan la historia del país sin nombrarle ni una vez. Proponemos reescribir los libros.",
+    izq: { accion: "Enseñen que la historia me absolverá", efectos: { elite: 4, pueblo: -2 } },
+    der: { accion: "Los profesores saben más que yo", efectos: { pueblo: 3, elite: -3 } }
   },
   {
     id: "titulares", era: 3, tipo: "sorteo", peso: 14, cond: { requiere: ["base.periodista_oficial"] }, titulo: "Los titulares",

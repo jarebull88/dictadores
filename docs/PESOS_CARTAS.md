@@ -541,9 +541,9 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - B. Que se apañen con lo que hay → sube Partido +3 · baja Ejército -4
 
 **Las aulas vacías** (Ministra de Educación)  
-«Algunos profesores se atreven a enseñar historia sin citarle a usted.»
-- A. Enseñen que la historia me absolverá → sube Partido +5 · baja Pueblo -5
-- B. Libertad de cátedra, de momento → sube Pueblo +5 · baja Partido -5
+«Hay profesores que enseñan la historia del país sin nombrarle ni una vez. Proponemos reescribir los libros.»
+- A. Enseñen que la historia me absolverá → sube Partido +4 · baja Pueblo -2
+- B. Los profesores saben más que yo → sube Pueblo +3 · baja Partido -3
 
 **Los titulares** (Ministra de Cultura)  
 «El periódico oficial pide titulares más generosos con usted. Ayer solo le dedicó tres páginas.»

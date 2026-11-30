@@ -161,10 +161,10 @@ Duración: entre 8 y 10 cartas. 26 cartas. Los efectos están en la escala peque
 **Personaje:** Ministra de Educación  
 **Condición:** sorteo con peso 14; exige `estudiantes_reprimidos`.
 
-**Carta:** «Algunos profesores se atreven a enseñar historia sin citarle a usted.»
+**Carta:** «Hay profesores que enseñan la historia del país sin nombrarle ni una vez. Proponemos reescribir los libros.»
 
-- **A. Enseñen que la historia me absolverá** Élite +5 · Pueblo −5
-- **B. Libertad de cátedra, de momento** Pueblo +5 · Élite −5
+- **A. Enseñen que la historia me absolverá** Élite +4 · Pueblo −2
+- **B. Los profesores saben más que yo** Pueblo +3 · Élite −3
 
 ### 17. Los titulares
 

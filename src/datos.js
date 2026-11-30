@@ -726,9 +726,9 @@ const CARTAS = [
   {
     id: "desfile_anual", era: 3, tipo: "sorteo", peso: 14, cond: { requiere: ["base.desfile_militar"] }, titulo: "El desfile del año",
     personaje: "Ministro de las Fuerzas Armadas",
-    texto: "Las Fuerzas Armadas esperan un desfile mayor que el del año pasado: más tanques y más soldados.",
-    izq: { accion: "Desfile por todo lo alto", efectos: { ejercito: 7, pueblo: -5, crisis: 2 } },
-    der: { accion: "Desfile austero, con lo que haya", efectos: { ejercito: -6, pueblo: 4 } }
+    texto: "Hermanito, el desfile del año pasado se quedó pequeño. Este año quiero aviones, tanques y fuegos artificiales.",
+    izq: { accion: "Y que los aviones escriban mi nombre", efectos: { ejercito: 6, pueblo: -4, crisis: 2 } },
+    der: { accion: "Ese dinero mejor para las escuelas", efectos: { pueblo: 4, ejercito: -5 } }
   },
   {
     id: "satelites", era: 2, tipo: "sorteo", obsoleta: true, peso: 0, cond: { requiere: ["base.misiles_instalados"] }, titulo: "Los satélites",

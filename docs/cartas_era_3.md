@@ -139,10 +139,10 @@ Duración: entre 8 y 10 cartas. 26 cartas. Los efectos están en la escala peque
 **Personaje:** Ministro de las Fuerzas Armadas  
 **Condición:** sorteo con peso 14; exige `desfile_militar`.
 
-**Carta:** «Las Fuerzas Armadas esperan un desfile mayor que el del año pasado: más tanques y más soldados.»
+**Carta:** «Hermanito, el desfile del año pasado se quedó pequeño. Este año quiero aviones, tanques y fuegos artificiales.»
 
-- **A. Desfile por todo lo alto** Ejército +7 · Pueblo −5 · Crisis +2
-- **B. Desfile austero, con lo que haya** Ejército −6 · Pueblo +4
+- **A. Y que los aviones escriban mi nombre** Ejército +6 · Pueblo −4 · Crisis +2
+- **B. Ese dinero mejor para las escuelas** Pueblo +4 · Ejército −5
 
 ### 15. El jefe insaciable
 

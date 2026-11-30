@@ -531,9 +531,9 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - B. Mi cara no hace falta en la pared → sube Pueblo +3 · baja Partido -4
 
 **El desfile del año** (Ministro de las Fuerzas Armadas)  
-«Las Fuerzas Armadas esperan un desfile mayor que el del año pasado: más tanques y más soldados.»
-- A. Desfile por todo lo alto → sube Ejército +7 · baja Pueblo -5 · crisis +2
-- B. Desfile austero, con lo que haya → sube Pueblo +4 · baja Ejército -6
+«Hermanito, el desfile del año pasado se quedó pequeño. Este año quiero aviones, tanques y fuegos artificiales.»
+- A. Y que los aviones escriban mi nombre → sube Ejército +6 · baja Pueblo -4 · crisis +2
+- B. Ese dinero mejor para las escuelas → sube Pueblo +4 · baja Ejército -5
 
 **El jefe insaciable** (Ministro del Interior)  
 «Mi unidad especial necesita su propio batallón, su propia cárcel y un presupuesto secreto.»

@@ -571,9 +571,9 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - B. Cuando me muera ya lo decidiré → baja Partido -2 · crisis +3
 
 **El beso fraterno** (Embajador del bloque oriental)  
-«Nuestro máximo dirigente desea abrazarle ante las cámaras. Será una foto para la Historia.»
-- A. Abrazo que todos digan «¡Ohhh!» → sube Potencias +6
-- B. Apretón de manos, que hace calor → baja Potencias -5
+«Como manda la tradición, nuestro máximo dirigente desea besarle en los labios ante las cámaras.»
+- A. Acepto el beso por la Revolución → sube Potencias +5 · baja Pueblo -1
+- B. Apretón de manos que hace calor → sube Pueblo +2 · baja Potencias -3
 
 **El viaje oficial** (Embajador de la potencia del norte)  
 «Nuestro presidente le invita dos semanas, con cenas, desfiles y un acuerdo comercial ya preparado.»

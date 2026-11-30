@@ -908,9 +908,9 @@ const CARTAS = [
   {
     id: "beso_fraterno", era: 3, tipo: "sorteo", peso: 8, titulo: "El beso fraterno",
     personaje: "Embajador del bloque oriental",
-    texto: "Nuestro máximo dirigente desea abrazarle ante las cámaras. Será una foto para la Historia.",
-    izq: { accion: "Abrazo que todos digan «¡Ohhh!»", efectos: { potencias: 6 } },
-    der: { accion: "Apretón de manos, que hace calor", efectos: { potencias: -5 } }
+    texto: "Como manda la tradición, nuestro máximo dirigente desea besarle en los labios ante las cámaras.",
+    izq: { accion: "Acepto el beso por la Revolución", efectos: { potencias: 5, pueblo: -1 } },
+    der: { accion: "Apretón de manos que hace calor", efectos: { pueblo: 2, potencias: -3 } }
   },
   {
     id: "viaje_oficial", era: 3, tipo: "sorteo", obsoleta: true, peso: 0, titulo: "El viaje oficial",

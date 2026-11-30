@@ -223,10 +223,10 @@ Duración: entre 8 y 10 cartas. 26 cartas. Los efectos están en la escala peque
 **Personaje:** Embajador del bloque oriental  
 **Condición:** sorteo con peso 8.
 
-**Carta:** «Nuestro máximo dirigente desea abrazarle ante las cámaras. Será una foto para la Historia.»
+**Carta:** «Como manda la tradición, nuestro máximo dirigente desea besarle en los labios ante las cámaras.»
 
-- **A. Abrazo que todos digan «¡Ohhh!»** Potencias +6
-- **B. Apretón de manos, que hace calor** Potencias −5
+- **A. Acepto el beso por la Revolución** Potencias +5 · Pueblo −1
+- **B. Apretón de manos que hace calor** Pueblo +2 · Potencias −3
 
 ### 23. El viaje oficial
 

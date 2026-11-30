@@ -582,8 +582,8 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 
 **El atentado** (Ministro del Interior)  
 «Los terroristas del exilio han volado uno de nuestros aviones con setenta y tres pasajeros.»
-- A. Funeral con un millón en la plaza → sube Pueblo +4, Partido +2
-- B. Habrá que defenderse infiltrándolos → sube Ejército +4 · baja Potencias -3
+- A. Un funeral que los haga temblar → sube Pueblo +4, Partido +2
+- B. Llenaremos el exilio de espías → sube Ejército +4 · baja Potencias -3
 
 **Los que celebran** (Ministro del Interior)  
 «Algunos opositores celebraron el atentado del avión. Los tenemos localizados.»

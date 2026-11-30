@@ -245,8 +245,8 @@ Duración: entre 8 y 10 cartas. 26 cartas. Los efectos están en la escala peque
 
 **Carta:** «Los terroristas del exilio han volado uno de nuestros aviones con setenta y tres pasajeros.»
 
-- **A. Funeral con un millón en la plaza** Pueblo +4 · Élite +2 · Encola: `los_que_celebran` en 1 a 2 años
-- **B. Habrá que defenderse infiltrándolos** Ejército +4 · Potencias −3 · Bandera: `atentado_investigado`
+- **A. Un funeral que los haga temblar** Pueblo +4 · Élite +2 · Encola: `los_que_celebran` en 1 a 2 años
+- **B. Llenaremos el exilio de espías** Ejército +4 · Potencias −3 · Bandera: `atentado_investigado`
 
 **Consecuencia futura de `atentado_investigado`:** Tus agentes en el exilio corren peligro.
 

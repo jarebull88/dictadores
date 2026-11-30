@@ -923,8 +923,8 @@ const CARTAS = [
     id: "el_atentado", era: 3, tipo: "ancla", ventana: [5, 7], titulo: "El atentado",
     personaje: "Ministro del Interior",
     texto: "Los terroristas del exilio han volado uno de nuestros aviones con setenta y tres pasajeros.",
-    izq: { accion: "Funeral con un millón en la plaza", efectos: { pueblo: 4, elite: 2 }, encolar: [{ carta: "los_que_celebran", min: 1, max: 2 }] },
-    der: { accion: "Habrá que defenderse infiltrándolos", efectos: { ejercito: 4, potencias: -3 }, banderas: ["base.atentado_investigado"] }
+    izq: { accion: "Un funeral que los haga temblar", efectos: { pueblo: 4, elite: 2 }, encolar: [{ carta: "los_que_celebran", min: 1, max: 2 }] },
+    der: { accion: "Llenaremos el exilio de espías", efectos: { ejercito: 4, potencias: -3 }, banderas: ["base.atentado_investigado"] }
   },
   {
     id: "los_que_celebran", era: 3, tipo: "cola", titulo: "Los que celebran",

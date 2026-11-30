@@ -59,10 +59,10 @@ Duración: entre 8 y 10 cartas. 26 cartas. Los efectos están en la escala peque
 **Personaje:** Ministro del Interior  
 **Condición:** sorteo con peso 10.
 
-**Carta:** «Hemos detenido a un poeta premiado por sus versos contra el gobierno. Ofrece retractarse en público.»
+**Carta:** «Hemos detenido a un poeta premiado por sus versos contra el gobierno. Ahora quiere retractarse en público.»
 
-- **A. Que sus colegas oigan su autocrítica** Ejército +4 · Pueblo −3
-- **B. Que publique, la poesía no muerde** Pueblo +3 · Ejército −4
+- **A. La autocrítica siempre es saludable** Élite +3 · Ejército +2 · Pueblo −2 · Potencias −2
+- **B. Suéltenlo que la poesía no muerde** Pueblo +3 · Élite −3
 
 ### 7. La guerra lejana
 

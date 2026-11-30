@@ -491,9 +491,9 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - B. Que la pintura vaya a las escuelas → sube Pueblo +4 · baja Partido -4
 
 **La autocrítica del poeta** (Ministro del Interior)  
-«Hemos detenido a un poeta premiado por sus versos contra el gobierno. Ofrece retractarse en público.»
-- A. Que sus colegas oigan su autocrítica → sube Ejército +4 · baja Pueblo -3
-- B. Que publique, la poesía no muerde → sube Pueblo +3 · baja Ejército -4
+«Hemos detenido a un poeta premiado por sus versos contra el gobierno. Ahora quiere retractarse en público.»
+- A. La autocrítica siempre es saludable → sube Partido +3, Ejército +2 · baja Pueblo -2, Potencias -2
+- B. Suéltenlo que la poesía no muerde → sube Pueblo +3 · baja Partido -3
 
 **La guerra lejana** (Ministro de las Fuerzas Armadas)  
 «Nos piden soldados para una guerra de liberación al otro lado del mar. El Ejército está listo.»

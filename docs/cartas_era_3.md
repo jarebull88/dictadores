@@ -149,10 +149,10 @@ Duración: entre 8 y 10 cartas. 26 cartas. Los efectos están en la escala peque
 **Personaje:** Ministro del Interior  
 **Condición:** sorteo con peso 14; exige `jefe_poderoso`.
 
-**Carta:** «Mi unidad especial necesita su propio batallón, su propia cárcel y un presupuesto secreto.»
+**Carta:** «Para vigilar bien a los que vigilan necesito un batallón, una cárcel propia y un presupuesto secreto.»
 
-- **A. Tendrá batallón, cárcel y fondos** Ejército +8 · Élite −5 · Pueblo −4 · Bandera: `estado_policial`
-- **B. Que se apañen con lo que hay** Ejército −8 · Élite +3 · Pueblo +4
+- **A. Tendrás batallón, cárcel y fondos** Ejército +6 · Élite −3 · Bandera: `estado_policial`
+- **B. Que se apañen con lo que hay** Élite +3 · Ejército −4
 
 **Consecuencia futura de `estado_policial`:** El batallón del Interior pide más sueldos y más cárceles.
 

@@ -536,9 +536,9 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - B. Ese dinero mejor para las escuelas → sube Pueblo +4 · baja Ejército -5
 
 **El jefe insaciable** (Ministro del Interior)  
-«Mi unidad especial necesita su propio batallón, su propia cárcel y un presupuesto secreto.»
-- A. Tendrá batallón, cárcel y fondos → sube Ejército +8 · baja Partido -5, Pueblo -4
-- B. Que se apañen con lo que hay → sube Partido +3, Pueblo +4 · baja Ejército -8
+«Para vigilar bien a los que vigilan necesito un batallón, una cárcel propia y un presupuesto secreto.»
+- A. Tendrás batallón, cárcel y fondos → sube Ejército +6 · baja Partido -3
+- B. Que se apañen con lo que hay → sube Partido +3 · baja Ejército -4
 
 **Las aulas vacías** (Ministra de Educación)  
 «Algunos profesores se atreven a enseñar historia sin citarle a usted.»

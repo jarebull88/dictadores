@@ -756,9 +756,9 @@ const CARTAS = [
   {
     id: "jefe_insaciable", era: 3, tipo: "sorteo", peso: 14, cond: { requiere: ["base.jefe_poderoso"] }, titulo: "El jefe insaciable",
     personaje: "Ministro del Interior",
-    texto: "Mi unidad especial necesita su propio batallón, su propia cárcel y un presupuesto secreto.",
-    izq: { accion: "Tendrá batallón, cárcel y fondos", efectos: { ejercito: 8, elite: -5, pueblo: -4 }, banderas: ["base.estado_policial"] },
-    der: { accion: "Que se apañen con lo que hay", efectos: { ejercito: -8, elite: 3, pueblo: 4 } }
+    texto: "Para vigilar bien a los que vigilan necesito un batallón, una cárcel propia y un presupuesto secreto.",
+    izq: { accion: "Tendrás batallón, cárcel y fondos", efectos: { ejercito: 6, elite: -3 }, banderas: ["base.estado_policial"] },
+    der: { accion: "Que se apañen con lo que hay", efectos: { elite: 3, ejercito: -4 } }
   },
   {
     id: "aulas_vacias", era: 3, tipo: "sorteo", peso: 14, cond: { requiere: ["base.estudiantes_reprimidos"] }, titulo: "Las aulas vacías",

@@ -777,3 +777,4 @@ Lo que se ha decidido hasta el **10 de octubre de 2026**, agrupado por tema. «V
 - **30 nov — Textos (Jorge):** «Los que celebran»: «Hay opositores que brindaron por el atentado del avión. Proponemos detenerlos esta misma noche.» — «Que sigan la fiesta en un calabozo» / «Que los vecinos les den la respuesta».
 - **30 nov — Textos (Jorge):** fuera «La investigación» (poco fiel a la historia: los autores del atentado se supieron desde el principio). Ya no la encola «Que sigan la fiesta en un calabozo».
 - **30 nov — Textos (Jorge):** «La Constitución» (1976; pasa siempre): «Ya está lista la nueva Constitución que encargó. Dice que el Partido lo dirige todo. Falta que el Pueblo la vote.» — «Que salga el sí con un 97 por ciento» / «Que incluya algún derecho de adorno».
+- **30 nov — Textos (Jorge):** «La Constitución», respuestas: «Espero mínimo un 97 % de entusiasmo» (Partido +5, Pueblo −2) / «¿Para qué votar si ya está escrita?» (Partido +3, Pueblo −4).

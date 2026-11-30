@@ -11,8 +11,8 @@ Duración: entre 8 y 10 cartas. 26 cartas. Los efectos están en la escala peque
 
 **Carta:** «Ya está lista la nueva Constitución que encargó. Dice que el Partido lo dirige todo. Falta que el Pueblo la vote.»
 
-- **A. Que salga el sí con un 97 por ciento** Élite +5 · Pueblo −3
-- **B. Que incluya algún derecho de adorno** Élite +2 · Pueblo +2
+- **A. Espero mínimo un 97 % de entusiasmo** Élite +5 · Pueblo −2
+- **B. ¿Para qué votar si ya está escrita?** Élite +3 · Pueblo −4
 
 ### 2. El mercado del bloque
 

@@ -539,8 +539,8 @@ const CARTAS = [
     id: "constitucion", era: 3, tipo: "sorteo", peso: 14, cond: { turnoMin: 2 }, titulo: "La Constitución",
     personaje: "Vicepresidente del Consejo de Ministros",
     texto: "Ya está lista la nueva Constitución que encargó. Dice que el Partido lo dirige todo. Falta que el Pueblo la vote.",
-    izq: { accion: "Que salga el sí con un 97 por ciento", efectos: { elite: 5, pueblo: -3 } },
-    der: { accion: "Que incluya algún derecho de adorno", efectos: { elite: 2, pueblo: 2 } }
+    izq: { accion: "Espero mínimo un 97 % de entusiasmo", efectos: { elite: 5, pueblo: -2 } },
+    der: { accion: "¿Para qué votar si ya está escrita?", efectos: { elite: 3, pueblo: -4 } }
   },
   {
     id: "mercado_oriental", era: 3, tipo: "sorteo", peso: 14, titulo: "El mercado del bloque",

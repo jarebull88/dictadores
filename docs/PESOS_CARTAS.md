@@ -467,8 +467,8 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 
 **La Constitución** (Vicepresidente del Consejo de Ministros)  
 «Ya está lista la nueva Constitución que encargó. Dice que el Partido lo dirige todo. Falta que el Pueblo la vote.»
-- A. Que salga el sí con un 97 por ciento → sube Partido +5 · baja Pueblo -3
-- B. Que incluya algún derecho de adorno → sube Partido +2, Pueblo +2
+- A. Espero mínimo un 97 % de entusiasmo → sube Partido +5 · baja Pueblo -2
+- B. ¿Para qué votar si ya está escrita? → sube Partido +3 · baja Pueblo -4
 
 **El mercado del bloque** (Embajador del bloque oriental)  
 «Le invitamos a nuestro mercado común. Su azúcar a cambio de nuestro petróleo y a precio de amigo.»

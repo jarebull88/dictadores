@@ -929,8 +929,8 @@ const CARTAS = [
   {
     id: "los_que_celebran", era: 3, tipo: "cola", titulo: "Los que celebran",
     personaje: "Ministro del Interior",
-    texto: "Algunos opositores celebraron el atentado del avión. Los tenemos localizados.",
-    izq: { accion: "Que celebren en la cárcel", efectos: { ejercito: 7, pueblo: -6 }, banderas: ["base.oposicion_culpada"], encolar: [{ carta: "la_investigacion", min: 1, max: 2 }] },
+    texto: "Hay opositores que brindaron por el atentado del avión. Proponemos detenerlos esta misma noche.",
+    izq: { accion: "Que sigan la fiesta en un calabozo", efectos: { ejercito: 7, pueblo: -6 }, banderas: ["base.oposicion_culpada"], encolar: [{ carta: "la_investigacion", min: 1, max: 2 }] },
     der: { accion: "Que los vecinos les den la respuesta", efectos: { elite: 4, pueblo: -3 } }
   },
   {

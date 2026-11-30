@@ -586,8 +586,8 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - B. Llenaremos el exilio de espías → sube Ejército +4 · baja Potencias -3
 
 **Los que celebran** (Ministro del Interior)  
-«Algunos opositores celebraron el atentado del avión. Los tenemos localizados.»
-- A. Que celebren en la cárcel → sube Ejército +7 · baja Pueblo -6
+«Hay opositores que brindaron por el atentado del avión. Proponemos detenerlos esta misma noche.»
+- A. Que sigan la fiesta en un calabozo → sube Ejército +7 · baja Pueblo -6
 - B. Que los vecinos les den la respuesta → sube Partido +4 · baja Pueblo -3
 
 **La investigación** (Ministro del Interior)  

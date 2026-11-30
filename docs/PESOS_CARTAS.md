@@ -466,8 +466,8 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 ## Era 3 · El Culto
 
 **La Constitución** (Vicepresidente del Consejo de Ministros)  
-«La nueva Constitución está lista. Dice que el Partido es la fuerza dirigente de la sociedad y del Estado.»
-- A. Que se apruebe con un 97 por ciento → sube Partido +5 · baja Pueblo -3
+«Ya está lista la nueva Constitución que encargó. Dice que el Partido lo dirige todo. Falta que el Pueblo la vote.»
+- A. Que salga el sí con un 97 por ciento → sube Partido +5 · baja Pueblo -3
 - B. Que incluya algún derecho de adorno → sube Partido +2, Pueblo +2
 
 **El mercado del bloque** (Embajador del bloque oriental)  

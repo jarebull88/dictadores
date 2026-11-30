@@ -201,10 +201,10 @@ Duración: entre 8 y 10 cartas. 26 cartas. Los efectos están en la escala peque
 **Personaje:** Ministra de Cultura  
 **Condición:** sorteo con peso 10.
 
-**Carta:** «El documental de la Revolución está listo, pero en las tomas de la sierra se le ve algo rellenito.»
+**Carta:** «Hemos hecho un documental de la Revolución, pero se le ve algo rellenito en la sierra. Proponemos repetir esas escenas con un actor.»
 
-- **A. Repitan con un actor con abdominales** Élite +4 · Pueblo −3
-- **B. La hamaca fue mi trinchera** Élite −3 · Pueblo +3
+- **A. Repitan con un actor con abdominales** Élite +3 · Pueblo −1
+- **B. La hamaca fue mi trinchera** Pueblo +3 · Élite −2
 
 ### 21. La sucesión
 

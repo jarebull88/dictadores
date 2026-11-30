@@ -561,9 +561,9 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - B. Aquí solo vende el Estado → sube Partido +3 · baja Pueblo -4
 
 **El documental** (Ministra de Cultura)  
-«El documental de la Revolución está listo, pero en las tomas de la sierra se le ve algo rellenito.»
-- A. Repitan con un actor con abdominales → sube Partido +4 · baja Pueblo -3
-- B. La hamaca fue mi trinchera → sube Pueblo +3 · baja Partido -3
+«Hemos hecho un documental de la Revolución, pero se le ve algo rellenito en la sierra. Proponemos repetir esas escenas con un actor.»
+- A. Repitan con un actor con abdominales → sube Partido +3 · baja Pueblo -1
+- B. La hamaca fue mi trinchera → sube Pueblo +3 · baja Partido -2
 
 **La sucesión** (Vicepresidente del Consejo de Ministros)  
 «El Partido pregunta quién le sucederá. Si no lo designa, algunos ministros se designarán solos.»

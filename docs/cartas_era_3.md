@@ -29,10 +29,10 @@ Duración: entre 8 y 10 cartas. 26 cartas. Los efectos están en la escala peque
 **Personaje:** Vicepresidente del Consejo de Ministros  
 **Condición:** sorteo con peso 14; exige `elecciones_prometidas`.
 
-**Carta:** «Se acercan las elecciones prometidas. El Partido propone lista única, «para comodidad del votante».»
+**Carta:** «Se acercan las elecciones que prometimos. Para la comodidad del votante proponemos una lista única.»
 
-- **A. Papeleta única: Partido o Partido** Pueblo −6 · Élite +5
-- **B. Abran las listas a la oposición** Pueblo +6 · Élite −5
+- **A. Una sola casilla y bien grande** Élite +5 · Pueblo −3
+- **B. Abran las listas a la oposición** Pueblo +5 · Élite −6
 
 ### 4. Una carta con firmas
 

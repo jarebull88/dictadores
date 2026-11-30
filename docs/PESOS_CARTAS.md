@@ -476,9 +476,9 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - B. Una parte y el resto lo vendo yo → sube Potencias +2, Pueblo +2
 
 **Elecciones controladas** (Vicepresidente del Consejo de Ministros)  
-«Se acercan las elecciones prometidas. El Partido propone lista única, «para comodidad del votante».»
-- A. Papeleta única: Partido o Partido → sube Partido +5 · baja Pueblo -6
-- B. Abran las listas a la oposición → sube Pueblo +6 · baja Partido -5
+«Se acercan las elecciones que prometimos. Para la comodidad del votante proponemos una lista única.»
+- A. Una sola casilla y bien grande → sube Partido +5 · baja Pueblo -3
+- B. Abran las listas a la oposición → sube Pueblo +5 · baja Partido -6
 
 **Una carta con firmas** (Ministra de Cultura)  
 «Un grupo de intelectuales firmó una carta reclamando los derechos que usted mismo prometió.»

@@ -552,9 +552,9 @@ const CARTAS = [
   {
     id: "elecciones_controladas", era: 3, tipo: "sorteo", peso: 14, cond: { requiere: ["base.elecciones_prometidas"] }, titulo: "Elecciones controladas",
     personaje: "Vicepresidente del Consejo de Ministros",
-    texto: "Se acercan las elecciones prometidas. El Partido propone lista única, «para comodidad del votante».",
-    izq: { accion: "Papeleta única: Partido o Partido", efectos: { pueblo: -6, elite: 5 } },
-    der: { accion: "Abran las listas a la oposición", efectos: { pueblo: 6, elite: -5 } }
+    texto: "Se acercan las elecciones que prometimos. Para la comodidad del votante proponemos una lista única.",
+    izq: { accion: "Una sola casilla y bien grande", efectos: { elite: 5, pueblo: -3 } },
+    der: { accion: "Abran las listas a la oposición", efectos: { pueblo: 5, elite: -6 } }
   },
 
 

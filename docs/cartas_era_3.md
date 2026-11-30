@@ -19,10 +19,10 @@ Duración: entre 8 y 10 cartas. 26 cartas. Los efectos están en la escala peque
 **Personaje:** Embajador del bloque oriental  
 **Condición:** sorteo con peso 14.
 
-**Carta:** «Le invitamos a nuestro mercado común. Su azúcar a cambio de nuestro petróleo y a precio de amigo.»
+**Carta:** «Le invitamos a nuestro mercado común. Azúcar a cambio de petróleo, a precio de amigo.»
 
 - **A. Todo el azúcar es para ustedes** Potencias +6 · Élite −2
-- **B. Una parte y el resto lo vendo yo** Potencias +2 · Pueblo +2
+- **B. Venderemos también a otros países** Potencias +2 · Pueblo +2
 
 ### 3. Elecciones controladas
 

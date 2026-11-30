@@ -471,9 +471,9 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - B. ¿Para qué votar si ya está escrita? → sube Partido +3 · baja Pueblo -4
 
 **El mercado del bloque** (Embajador del bloque oriental)  
-«Le invitamos a nuestro mercado común. Su azúcar a cambio de nuestro petróleo y a precio de amigo.»
+«Le invitamos a nuestro mercado común. Azúcar a cambio de petróleo, a precio de amigo.»
 - A. Todo el azúcar es para ustedes → sube Potencias +6 · baja Partido -2
-- B. Una parte y el resto lo vendo yo → sube Potencias +2, Pueblo +2
+- B. Venderemos también a otros países → sube Potencias +2, Pueblo +2
 
 **Elecciones controladas** (Vicepresidente del Consejo de Ministros)  
 «Se acercan las elecciones que prometimos. Para la comodidad del votante proponemos una lista única.»

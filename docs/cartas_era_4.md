@@ -341,10 +341,10 @@ Duración: entre 8 y 10 cartas. 35 cartas. Los efectos están en la escala peque
 **Personaje:** Ministro del Interior  
 **Condición:** ancla de los años 1 a 3 de su era.
 
-**Carta:** «El general más condecorado está preso por contrabando. Cuando declare, dirá quién lo autorizó.»
+**Carta:** «El general más condecorado del país está preso por narcotráfico. Si habla, contará quién le dio permiso.»
 
-- **A. Que asuma toda la culpa en directo** Ejército −6 · Élite +3 · Pueblo −2
-- **B. Finca con vistas y boquita cerrada** Ejército +5 · Élite −2 · Crisis +1
+- **A. Juicio en directo con final feliz** Ejército −6 · Élite +3 · Pueblo −2
+- **B. Que se retire a pescar muy callado** Ejército +5 · Élite −2 · Crisis +1
 
 ### 35. El parte médico
 

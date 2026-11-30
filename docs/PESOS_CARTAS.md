@@ -763,9 +763,9 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - B. Hablemos de un canje discreto → sube Potencias +4 · baja Partido -2
 
 **El general héroe** (Ministro del Interior)  
-«El general más condecorado está preso por contrabando. Cuando declare, dirá quién lo autorizó.»
-- A. Que asuma toda la culpa en directo → sube Partido +3 · baja Ejército -6, Pueblo -2
-- B. Finca con vistas y boquita cerrada → sube Ejército +5 · baja Partido -2 · crisis +1
+«El general más condecorado del país está preso por narcotráfico. Si habla, contará quién le dio permiso.»
+- A. Juicio en directo con final feliz → sube Partido +3 · baja Ejército -6, Pueblo -2
+- B. Que se retire a pescar muy callado → sube Ejército +5 · baja Partido -2 · crisis +1
 
 **El parte médico** (Vicepresidente del Consejo de Ministros)  
 «Los médicos ordenan reposo absoluto. Alguien tiene que firmar los decretos mientras se recupera.»

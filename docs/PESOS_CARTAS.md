@@ -546,9 +546,9 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - B. Los profesores saben más que yo → sube Pueblo +3 · baja Partido -3
 
 **Los titulares** (Ministra de Cultura)  
-«El periódico oficial pide titulares más generosos con usted. Ayer solo le dedicó tres páginas.»
-- A. Seis páginas y el horóscopo → sube Partido +5 · baja Pueblo -3
-- B. Con tres páginas es suficiente → sube Pueblo +3 · baja Partido -4
+«Ayer el periódico solo le dedicó tres páginas. Proponemos que desde mañana sean seis.»
+- A. Que el horóscopo también hable de mí → sube Partido +4 · baja Pueblo -2
+- B. Con tres páginas es suficiente → sube Pueblo +3 · baja Partido -3
 
 **Los presos en la agenda** (Embajador de la potencia del norte)  
 «Tenemos una lista de presos políticos. Esperamos que los libere como gesto de buena fe.»

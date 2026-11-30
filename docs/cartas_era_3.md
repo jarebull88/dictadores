@@ -171,10 +171,10 @@ Duración: entre 8 y 10 cartas. 26 cartas. Los efectos están en la escala peque
 **Personaje:** Ministra de Cultura  
 **Condición:** sorteo con peso 14; exige `periodista_oficial`.
 
-**Carta:** «El periódico oficial pide titulares más generosos con usted. Ayer solo le dedicó tres páginas.»
+**Carta:** «Ayer el periódico solo le dedicó tres páginas. Proponemos que desde mañana sean seis.»
 
-- **A. Seis páginas y el horóscopo** Élite +5 · Pueblo −3
-- **B. Con tres páginas es suficiente** Élite −4 · Pueblo +3
+- **A. Que el horóscopo también hable de mí** Élite +4 · Pueblo −2
+- **B. Con tres páginas es suficiente** Pueblo +3 · Élite −3
 
 ### 18. Los presos en la agenda
 

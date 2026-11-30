@@ -211,10 +211,10 @@ Duración: entre 8 y 10 cartas. 26 cartas. Los efectos están en la escala peque
 **Personaje:** Vicepresidente del Consejo de Ministros  
 **Condición:** sorteo con peso 8.
 
-**Carta:** «El Partido pregunta quién le sucederá. Si no lo designa, algunos ministros se designarán solos.»
+**Carta:** «Algún día, dentro de muchos años, la Revolución necesitará a alguien que siga su obra. ¿Ha pensado en quién?»
 
 - **A. Designo sucesor a mi hermano** Élite −3 · Ejército +4 · Bandera: `sucesor_designado`
-- **B. Yo soy la Revolución, y no muero** Élite −2 · Crisis +3
+- **B. Cuando me muera ya lo decidiré** Élite −2 · Crisis +3
 
 **Consecuencia futura de `sucesor_designado`:** El sucesor empieza a hacerse notar.
 

@@ -566,9 +566,9 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - B. La hamaca fue mi trinchera → sube Pueblo +3 · baja Partido -2
 
 **La sucesión** (Vicepresidente del Consejo de Ministros)  
-«El Partido pregunta quién le sucederá. Si no lo designa, algunos ministros se designarán solos.»
+«Algún día, dentro de muchos años, la Revolución necesitará a alguien que siga su obra. ¿Ha pensado en quién?»
 - A. Designo sucesor a mi hermano → sube Ejército +4 · baja Partido -3
-- B. Yo soy la Revolución, y no muero → baja Partido -2 · crisis +3
+- B. Cuando me muera ya lo decidiré → baja Partido -2 · crisis +3
 
 **El beso fraterno** (Embajador del bloque oriental)  
 «Nuestro máximo dirigente desea abrazarle ante las cámaras. Será una foto para la Historia.»

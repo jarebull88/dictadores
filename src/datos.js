@@ -534,6 +534,21 @@ const CARTAS = [
   },
 
 
+  // 30 nov, Jorge: cartas nuevas de la era 3 (provisionales: se revisan con la era)
+  {
+    id: "constitucion", era: 3, tipo: "sorteo", peso: 14, cond: { turnoMin: 2 }, titulo: "La Constitución",
+    personaje: "Vicepresidente del Consejo de Ministros",
+    texto: "La nueva Constitución está lista. Dice que el Partido es la fuerza dirigente de la sociedad y del Estado.",
+    izq: { accion: "Que se apruebe con un 97 por ciento", efectos: { elite: 5, pueblo: -3 } },
+    der: { accion: "Que incluya algún derecho de adorno", efectos: { elite: 2, pueblo: 2 } }
+  },
+  {
+    id: "mercado_oriental", era: 3, tipo: "sorteo", peso: 14, titulo: "El mercado del bloque",
+    personaje: "Embajador del bloque oriental",
+    texto: "Le invitamos a nuestro mercado común. Su azúcar a cambio de nuestro petróleo y a precio de amigo.",
+    izq: { accion: "Todo el azúcar es para ustedes", efectos: { potencias: 6, elite: -2 } },
+    der: { accion: "Una parte y el resto lo vendo yo", efectos: { potencias: 2, pueblo: 2 } }
+  },
   {
     id: "elecciones_controladas", era: 3, tipo: "sorteo", peso: 14, cond: { requiere: ["base.elecciones_prometidas"] }, titulo: "Elecciones controladas",
     personaje: "Vicepresidente del Consejo de Ministros",
@@ -571,7 +586,7 @@ const CARTAS = [
   },
 
   {
-    id: "oposicion_firma", era: 3, tipo: "sorteo", peso: 14, cond: { alguna: ["base.exiliados_vocales", "base.critica_abierta", "base.campos_trabajo"] }, titulo: "Una carta con firmas",
+    id: "oposicion_firma", era: 3, tipo: "sorteo", obsoleta: true, peso: 0, cond: { alguna: ["base.exiliados_vocales", "base.critica_abierta", "base.campos_trabajo"] }, titulo: "Una carta con firmas",
     personaje: "Ministra de Cultura",
     texto: "Un grupo de intelectuales firmó una carta reclamando los derechos que usted mismo prometió.",
     izq: { accion: "Abran un diálogo con los firmantes", efectos: { pueblo: 6, ejercito: -4, elite: -3 } },
@@ -614,7 +629,7 @@ const CARTAS = [
 
   {
     // 23 oct, Jorge: las consignas del Comandante en vallas por todo el país
-    id: "consignas_vallas", era: 3, tipo: "sorteo", peso: 10, titulo: "Las vallas",
+    id: "consignas_vallas", era: 3, tipo: "sorteo", obsoleta: true, peso: 0, titulo: "Las vallas",
     personaje: "Ministra de Cultura",
     texto: "Queremos poner sus frases épicas en vallas por todo el país, pero no hay pintura para todo.",
     izq: { accion: "Si faltan frases que me avisen", efectos: { elite: 4, pueblo: -4 } },
@@ -641,7 +656,7 @@ const CARTAS = [
     id: "diez_mil_embajada", era: 3, tipo: "sorteo", peso: 10, cond: { turnoMin: 4 }, titulo: "Diez mil en una embajada",
     personaje: "Ministro del Interior",
     texto: "Un autobús ha entrado en una embajada por la verja y detrás diez mil personas.",
-    izq: { accion: "Abran el puerto a quien quiera irse", efectos: { pueblo: -4, potencias: 4, crisis: -2 } },
+    izq: { accion: "Y de paso vacíen las cárceles", efectos: { ejercito: 3, potencias: -2, crisis: -2 } },   // 30 nov, Jorge: el éxodo de 1980; el giro es mandar en los barcos a presos y locos,
     der: { accion: "Corten el agua y espérenlos fuera", efectos: { ejercito: 4, potencias: -4 } }
   },
   {
@@ -662,14 +677,14 @@ const CARTAS = [
   },
   {
     // 23 oct, Jorge: los discursos de horas del Comandante
-    id: "discurso_maraton", era: 3, tipo: "sorteo", peso: 10, titulo: "El discurso",
+    id: "discurso_maraton", era: 3, tipo: "sorteo", obsoleta: true, peso: 0, titulo: "El discurso",
     personaje: "Vicepresidente del Consejo de Ministros",
     texto: "Hoy le toca dar el discurso del aniversario. La televisión pregunta cuántas horas le reserva.",
     izq: { accion: "Hablaré hasta que amanezca", efectos: { elite: 4, pueblo: -3 } },
     der: { accion: "Diez minutos y que empiece la fiesta", efectos: { pueblo: 3, elite: -4 } }
   },
   {
-    id: "plan_quinquenal", era: 3, tipo: "sorteo", peso: 8, titulo: "El plan quinquenal",
+    id: "plan_quinquenal", era: 3, tipo: "sorteo", obsoleta: true, peso: 0, titulo: "El plan quinquenal",
     personaje: "Ministro de Economía",
     texto: "Proponemos un plan quinquenal con metas para cada fábrica, granja y tienda del país.",
     izq: { accion: "Que el éxito quede por escrito", efectos: { elite: 5, pueblo: -4, crisis: 2 } },
@@ -898,7 +913,7 @@ const CARTAS = [
     der: { accion: "Apretón de manos, que hace calor", efectos: { potencias: -5 } }
   },
   {
-    id: "viaje_oficial", era: 3, tipo: "sorteo", peso: 8, titulo: "El viaje oficial",
+    id: "viaje_oficial", era: 3, tipo: "sorteo", obsoleta: true, peso: 0, titulo: "El viaje oficial",
     personaje: "Embajador de la potencia del norte",
     texto: "Nuestro presidente le invita dos semanas, con cenas, desfiles y un acuerdo comercial ya preparado.",
     izq: { accion: "Encantado, llevaré los puros", efectos: { potencias: 6 } },

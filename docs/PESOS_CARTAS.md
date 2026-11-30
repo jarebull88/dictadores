@@ -465,6 +465,16 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 
 ## Era 3 · El Culto
 
+**La Constitución** (Vicepresidente del Consejo de Ministros)  
+«La nueva Constitución está lista. Dice que el Partido es la fuerza dirigente de la sociedad y del Estado.»
+- A. Que se apruebe con un 97 por ciento → sube Partido +5 · baja Pueblo -3
+- B. Que incluya algún derecho de adorno → sube Partido +2, Pueblo +2
+
+**El mercado del bloque** (Embajador del bloque oriental)  
+«Le invitamos a nuestro mercado común. Su azúcar a cambio de nuestro petróleo y a precio de amigo.»
+- A. Todo el azúcar es para ustedes → sube Potencias +6 · baja Partido -2
+- B. Una parte y el resto lo vendo yo → sube Potencias +2, Pueblo +2
+
 **Elecciones controladas** (Vicepresidente del Consejo de Ministros)  
 «Se acercan las elecciones prometidas. El Partido propone lista única, «para comodidad del votante».»
 - A. Papeleta única: Partido o Partido → sube Partido +5 · baja Pueblo -6
@@ -492,7 +502,7 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 
 **Diez mil en una embajada** (Ministro del Interior)  
 «Un autobús ha entrado en una embajada por la verja y detrás diez mil personas.»
-- A. Abran el puerto a quien quiera irse → sube Potencias +4 · baja Pueblo -4 · crisis -2
+- A. Y de paso vacíen las cárceles → sube Ejército +3 · baja Potencias -2 · crisis -2
 - B. Corten el agua y espérenlos fuera → sube Ejército +4 · baja Potencias -4
 
 **El diálogo con el exilio** (Ministro de Comercio)  

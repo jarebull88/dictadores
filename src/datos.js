@@ -547,7 +547,7 @@ const CARTAS = [
     personaje: "Embajador del bloque oriental",
     texto: "Le invitamos a nuestro mercado común. Azúcar a cambio de petróleo, a precio de amigo.",
     izq: { accion: "Todo el azúcar es para ustedes", efectos: { potencias: 6, elite: -2 } },
-    der: { accion: "Venderemos también a otros países", efectos: { potencias: 2, pueblo: 2 } }
+    der: { accion: "Venderemos también a otros países", efectos: { potencias: 2, pueblo: 2 }, banderas: ["base.mercado_diversificado"] }
   },
   {
     id: "elecciones_controladas", era: 3, tipo: "sorteo", peso: 14, cond: { requiere: ["base.elecciones_prometidas"] }, titulo: "Elecciones controladas",
@@ -994,7 +994,7 @@ const CARTAS = [
     der: { accion: "Que gobierne él y yo le corrijo", efectos: { ejercito: 5, elite: -3 } }
   },
   {
-    id: "los_inocentes", era: 4, tipo: "sorteo", peso: 14, cond: { requiere: ["base.oposicion_culpada"] }, titulo: "Los inocentes",
+    id: "los_inocentes", era: 4, tipo: "sorteo", obsoleta: true, peso: 0, cond: { requiere: ["base.oposicion_culpada"] }, titulo: "Los inocentes",
     personaje: "Embajador de la potencia del norte",
     texto: "Tenemos pruebas de que la oposición de dentro no tuvo nada que ver con lo del avión. Pedimos que se libere a los presos.",
     izq: { accion: "Si los quieres, te los llevas", efectos: { potencias: 5, ejercito: -4 } },
@@ -1015,7 +1015,7 @@ const CARTAS = [
     der: { accion: "Los negocios son cosa de ministros", efectos: { elite: 4, ejercito: -3 } }
   },
   {
-    id: "el_batallon", era: 4, tipo: "sorteo", peso: 14, cond: { requiere: ["base.estado_policial"] }, titulo: "El batallón",
+    id: "el_batallon", era: 4, tipo: "sorteo", obsoleta: true, peso: 0, cond: { requiere: ["base.estado_policial"] }, titulo: "El batallón",
     personaje: "Ministro del Interior",
     texto: "El batallón especial ya ha llenado las cárceles. Pedimos más celdas y más sueldo para seguir así.",
     izq: { accion: "Más celdas y más sueldo", efectos: { ejercito: 6, pueblo: -4 } },
@@ -1044,11 +1044,19 @@ const CARTAS = [
     der: { accion: "Cuenten hasta que gane el No", efectos: { pueblo: -8, ejercito: 5, elite: 3 }, banderas: ["base.recuento"] }
   },
   {
-    id: "aliado_se_hunde", era: 4, tipo: "sorteo", peso: 10, titulo: "El aliado se hunde",
+    id: "aliado_se_hunde", era: 4, tipo: "sorteo", peso: 10, grupo: "hundimiento", cond: { sin: ["base.mercado_diversificado"] }, titulo: "El aliado se hunde",
     personaje: "Embajador del bloque oriental",
     texto: "Nuestro país se disuelve. Le dejo el último barril de petróleo y mi abrigo de piel.",
     izq: { accion: "Lo llamaré... «período especial»", efectos: { potencias: -6, pueblo: -5, elite: 3, crisis: 2 } },
     der: { accion: "Ya me buscaré un amigo con dólares", efectos: { potencias: 5, elite: -4 } }
+  },
+  {
+    // 30 nov, Jorge: si en la era 3 vendiste azúcar también a otros países, el hundimiento del aliado duele menos
+    id: "aliado_se_hunde_leve", era: 4, tipo: "sorteo", peso: 10, grupo: "hundimiento", cond: { requiere: ["base.mercado_diversificado"] }, titulo: "El aliado se hunde",
+    personaje: "Embajador del bloque oriental",
+    texto: "Nuestro país se disuelve. Le dejo el último barril de petróleo y mi abrigo de piel.",
+    izq: { accion: "Lo llamaré... «período especial»", efectos: { potencias: -3, pueblo: -2, elite: 2, crisis: 1 } },
+    der: { accion: "Ya me buscaré un amigo con dólares", efectos: { potencias: 3, elite: -2 } }
   },
   {
     id: "las_memorias", era: 4, tipo: "sorteo", peso: 10, titulo: "Las memorias",
@@ -1122,7 +1130,7 @@ const CARTAS = [
     der: { accion: "Si la vaca estaba triste, al caldero", efectos: { pueblo: 4, ejercito: -4 } }
   },
   {
-    id: "el_hijo", era: 4, tipo: "sorteo", peso: 10, titulo: "El hijo",
+    id: "el_hijo", era: 4, tipo: "sorteo", obsoleta: true, peso: 0, titulo: "El hijo",
     personaje: "Ministro de Comercio",
     texto: "Su hijo menor quiere dirigir el puerto. Dice que entiende de barcos porque tiene tres yates.",
     izq: { accion: "Dénselo, lleva el mar en la sangre", efectos: { elite: 5, pueblo: -4 } },
@@ -1147,7 +1155,7 @@ const CARTAS = [
     personaje: "Ministro del Interior",
     texto: "El paseo marítimo está lleno de gente que grita contra usted y de balsas hechas con neumáticos.",
     izq: { accion: "Bajaré con las tropas especiales", efectos: { ejercito: 6, pueblo: -6 } },
-    der: { accion: "Abran la costa al que quiera irse", efectos: { pueblo: -5, potencias: 4, crisis: -3 } }
+    der: { accion: "Bajaré yo solo a hablar con ellos", efectos: { pueblo: 4, ejercito: -3 } }
   },
   {
     id: "el_concierto", era: 4, tipo: "sorteo", peso: 10, titulo: "El concierto",
@@ -1164,7 +1172,7 @@ const CARTAS = [
     der: { accion: "Que vigilen mis estatuas día y noche", efectos: { ejercito: 4, pueblo: -2 } }
   },
   {
-    id: "la_sequia", era: 4, tipo: "sorteo", peso: 10, titulo: "La sequía",
+    id: "la_sequia", era: 4, tipo: "sorteo", obsoleta: true, peso: 0, titulo: "La sequía",
     personaje: "Ministro de Trabajo",
     texto: "La sequía arruinó la cosecha. El campo pasa hambre y los almacenes del Ejército están llenos.",
     izq: { accion: "Que los soldados repartan el arroz", efectos: { pueblo: 6, ejercito: -6 } },

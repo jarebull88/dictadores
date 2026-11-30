@@ -22,7 +22,7 @@ Duración: entre 8 y 10 cartas. 26 cartas. Los efectos están en la escala peque
 **Carta:** «Le invitamos a nuestro mercado común. Azúcar a cambio de petróleo, a precio de amigo.»
 
 - **A. Todo el azúcar es para ustedes** Potencias +6 · Élite −2
-- **B. Venderemos también a otros países** Potencias +2 · Pueblo +2
+- **B. Venderemos también a otros países** Potencias +2 · Pueblo +2 · Bandera: `mercado_diversificado`
 
 ### 3. Elecciones controladas
 

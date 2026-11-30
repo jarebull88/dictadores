@@ -11,9 +11,9 @@ Con el dictador solo hablan sus ministros, los dos ministros del grupo Ejército
 | Ministro de las Fuerzas Armadas | ejercito | 15 (8/4) | papel recortado | `assets/personajes/recortados/fuerzas-armadas.webp` |
 | Ministra de Cultura | elite | 14 (4/4) | papel recortado | `assets/personajes/recortados/cultura.webp` |
 | Ministro de Comercio | elite | 10 (5/0) | papel recortado | `assets/personajes/recortados/comercio.webp` |
+| Embajador del bloque oriental | potencias | 10 (2/3) | papel recortado | `assets/personajes/recortados/embajador-oriental.webp` |
 | Embajador de la potencia del norte | potencias | 10 (3/2) | papel recortado | `assets/personajes/recortados/embajador-occidental.webp` |
 | Ministro de Economía | elite | 10 (2/3) | papel recortado | `assets/personajes/recortados/economia.webp` |
-| Embajador del bloque oriental | potencias | 9 (2/3) | papel recortado | `assets/personajes/recortados/embajador-oriental.webp` |
 | Ministro de Trabajo | elite | 8 (2/5) | papel recortado | `assets/personajes/recortados/trabajo.webp` |
 | Ministra de Educación | elite | 8 (6/0) | papel recortado | `assets/personajes/recortados/educacion.webp` |
 | Padrino Pupo | pueblo | 8 (8/0) | papel recortado | `assets/personajes/recortados/padrino-pupo.webp` |

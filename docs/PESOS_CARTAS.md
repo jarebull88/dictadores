@@ -667,6 +667,11 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - A. Lo llamaré... «período especial» → sube Partido +3 · baja Potencias -6, Pueblo -5 · crisis +2
 - B. Ya me buscaré un amigo con dólares → sube Potencias +5 · baja Partido -4
 
+**El aliado se hunde** (Embajador del bloque oriental)  
+«Nuestro país se disuelve. Le dejo el último barril de petróleo y mi abrigo de piel.»
+- A. Lo llamaré... «período especial» → sube Partido +2 · baja Potencias -3, Pueblo -2 · crisis +1
+- B. Ya me buscaré un amigo con dólares → sube Potencias +3 · baja Partido -2
+
 **Las memorias** (Ministra de Cultura)  
 «Una editorial extranjera quiere publicar sus memorias. Piden cien horas de entrevista con usted.»
 - A. El mundo merece conocerme → sube Potencias +3, Partido +2
@@ -730,7 +735,7 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 **La revuelta** (Ministro del Interior)  
 «El paseo marítimo está lleno de gente que grita contra usted y de balsas hechas con neumáticos.»
 - A. Bajaré con las tropas especiales → sube Ejército +6 · baja Pueblo -6
-- B. Abran la costa al que quiera irse → sube Potencias +4 · baja Pueblo -5 · crisis -3
+- B. Bajaré yo solo a hablar con ellos → sube Pueblo +4 · baja Ejército -3
 
 **El concierto** (Ministra de Cultura)  
 «Una banda de rock extranjera pide tocar en el estadio. Hace treinta años sus discos eran delito.»

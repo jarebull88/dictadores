@@ -2,7 +2,7 @@
 
 <!-- Generado por tools/exportar_docs.js a partir de src/datos.js. No lo edites a mano: cambia los datos y ejecuta «npm run docs». -->
 
-Duración: entre 8 y 10 cartas. 34 cartas. Los efectos están en la escala pequeña de los datos; el juego los multiplica por Pueblo ×2.2, Ejército ×3.5, Élite ×2.7, Potencias ×2.5 y, en esta era, por 1.4.
+Duración: entre 8 y 10 cartas. 35 cartas. Los efectos están en la escala pequeña de los datos; el juego los multiplica por Pueblo ×2.2, Ejército ×3.5, Élite ×2.7, Potencias ×2.5 y, en esta era, por 1.4.
 
 ### 1. Últimas palabras
 
@@ -69,7 +69,7 @@ Duración: entre 8 y 10 cartas. 34 cartas. Los efectos están en la escala peque
 ### 7. Los inocentes
 
 **Personaje:** Embajador de la potencia del norte  
-**Condición:** sorteo con peso 14; exige `oposicion_culpada`.
+**Condición:** sorteo con peso 0; exige `oposicion_culpada`.
 
 **Carta:** «Tenemos pruebas de que la oposición de dentro no tuvo nada que ver con lo del avión. Pedimos que se libere a los presos.»
 
@@ -99,7 +99,7 @@ Duración: entre 8 y 10 cartas. 34 cartas. Los efectos están en la escala peque
 ### 10. El batallón
 
 **Personaje:** Ministro del Interior  
-**Condición:** sorteo con peso 14; exige `estado_policial`.
+**Condición:** sorteo con peso 0; exige `estado_policial`.
 
 **Carta:** «El batallón especial ya ha llenado las cárceles. Pedimos más celdas y más sueldo para seguir así.»
 
@@ -146,7 +146,17 @@ Duración: entre 8 y 10 cartas. 34 cartas. Los efectos están en la escala peque
 - **A. Lo llamaré... «período especial»** Potencias −6 · Pueblo −5 · Élite +3 · Crisis +2
 - **B. Ya me buscaré un amigo con dólares** Potencias +5 · Élite −4
 
-### 15. Las memorias
+### 15. El aliado se hunde
+
+**Personaje:** Embajador del bloque oriental  
+**Condición:** sorteo con peso 10; exige `mercado_diversificado`.
+
+**Carta:** «Nuestro país se disuelve. Le dejo el último barril de petróleo y mi abrigo de piel.»
+
+- **A. Lo llamaré... «período especial»** Potencias −3 · Pueblo −2 · Élite +2 · Crisis +1
+- **B. Ya me buscaré un amigo con dólares** Potencias +3 · Élite −2
+
+### 16. Las memorias
 
 **Personaje:** Ministra de Cultura  
 **Condición:** sorteo con peso 10.
@@ -156,7 +166,7 @@ Duración: entre 8 y 10 cartas. 34 cartas. Los efectos están en la escala peque
 - **A. El mundo merece conocerme** Potencias +3 · Élite +2
 - **B. No tengo tiempo, hay que gobernar** Élite −2
 
-### 16. Los Juegos
+### 17. Los Juegos
 
 **Personaje:** Vicepresidente del Consejo de Ministros  
 **Condición:** sorteo con peso 10; a partir del año 2 de la era.
@@ -166,7 +176,7 @@ Duración: entre 8 y 10 cartas. 34 cartas. Los efectos están en la escala peque
 - **A. Las medallas alimentarán al Pueblo** Élite +4 · Pueblo −4
 - **B. Primero el plato y luego el podio** Pueblo +4 · Élite −4
 
-### 17. La visita del Papa
+### 18. La visita del Papa
 
 **Personaje:** Vicepresidente del Consejo de Ministros  
 **Condición:** sorteo con peso 10; a partir del año 3 de la era.
@@ -176,7 +186,7 @@ Duración: entre 8 y 10 cartas. 34 cartas. Los efectos están en la escala peque
 - **A. Dios también cabe en la Revolución** Pueblo +4 · Élite −3
 - **B. La plaza es solo para mí** Élite +3 · Pueblo −4
 
-### 18. La central del hijo
+### 19. La central del hijo
 
 **Personaje:** Ministro de Economía  
 **Condición:** sorteo con peso 10.
@@ -186,7 +196,7 @@ Duración: entre 8 y 10 cartas. 34 cartas. Los efectos están en la escala peque
 - **A. Destitúyanlo: el fracaso es suyo** Élite −3 · Crisis −1
 - **B. Quiten de donde sea para su central** Élite +3 · Pueblo −4
 
-### 19. Los setenta y cinco
+### 20. Los setenta y cinco
 
 **Personaje:** Ministro del Interior  
 **Condición:** sorteo con peso 10; a partir del año 4 de la era.
@@ -196,7 +206,7 @@ Duración: entre 8 y 10 cartas. 34 cartas. Los efectos están en la escala peque
 - **A. Aprovechemos que el mundo no mira** Ejército +5 · Pueblo −4
 - **B. No, los mártires salen caros** Pueblo +4 · Ejército −5
 
-### 20. El amigo del sur
+### 21. El amigo del sur
 
 **Personaje:** Ministro de Comercio  
 **Condición:** sorteo con peso 10; a partir del año 4 de la era.
@@ -206,7 +216,7 @@ Duración: entre 8 y 10 cartas. 34 cartas. Los efectos están en la escala peque
 - **A. Le prestaré asesores y algunos tips** Potencias +5 · Ejército +2
 - **B. Que gane solo, como gané yo** Potencias −5 · Ejército −2
 
-### 21. La revolución energética
+### 22. La revolución energética
 
 **Personaje:** Ministro de Economía  
 **Condición:** sorteo con peso 10; a partir del año 5 de la era.
@@ -216,7 +226,7 @@ Duración: entre 8 y 10 cartas. 34 cartas. Los efectos están en la escala peque
 - **A. Regálenlas y enseñaré a hacer arroz** Pueblo +4 · Ejército −4
 - **B. Que las venda el Ejército en dólares** Ejército +4 · Pueblo −4
 
-### 22. El niño de la balsa
+### 23. El niño de la balsa
 
 **Personaje:** Vicepresidente del Consejo de Ministros  
 **Condición:** sorteo con peso 10; a partir del año 4 de la era.
@@ -226,7 +236,7 @@ Duración: entre 8 y 10 cartas. 34 cartas. Los efectos están en la escala peque
 - **A. Este niño vale por diez discursos** Élite +4 · Pueblo −3 · Encola: `la_tribuna` en 1 a 2 años
 - **B. Un niño no es una bandera** Pueblo +3 · Élite −4 · Encola: `el_regreso` en 2 a 3 años
 
-### 23. Las vacas del Estado
+### 24. Las vacas del Estado
 
 **Personaje:** Ministro del Interior  
 **Condición:** sorteo con peso 10.
@@ -236,17 +246,17 @@ Duración: entre 8 y 10 cartas. 34 cartas. Los efectos están en la escala peque
 - **A. Más años por vaca que por persona** Ejército +4 · Pueblo −4
 - **B. Si la vaca estaba triste, al caldero** Pueblo +4 · Ejército −4
 
-### 24. El hijo
+### 25. El hijo
 
 **Personaje:** Ministro de Comercio  
-**Condición:** sorteo con peso 10.
+**Condición:** sorteo con peso 0.
 
 **Carta:** «Su hijo menor quiere dirigir el puerto. Dice que entiende de barcos porque tiene tres yates.»
 
 - **A. Dénselo, lleva el mar en la sangre** Élite +5 · Pueblo −4
 - **B. Que lo dirija alguien con méritos** Élite −3 · Crisis −1
 
-### 25. La cuenta en el extranjero
+### 26. La cuenta en el extranjero
 
 **Personaje:** Ministro de Economía  
 **Condición:** sorteo con peso 10.
@@ -256,7 +266,7 @@ Duración: entre 8 y 10 cartas. 34 cartas. Los efectos están en la escala peque
 - **A. Dimito si encuentran un dólar** Pueblo +3 · Crisis +1
 - **B. Calumnias pagadas por el imperio** Potencias −4 · Élite +2
 
-### 26. La memoria
+### 27. La memoria
 
 **Personaje:** Ministra de Educación  
 **Condición:** sorteo con peso 10; exige `mota_juzgado`.
@@ -266,7 +276,7 @@ Duración: entre 8 y 10 cartas. 34 cartas. Los efectos están en la escala peque
 - **A. Fueron héroes, aunque se desviaran** Pueblo +4 · Ejército −4
 - **B. Eran contrarrevolucionarios y punto** Élite +3 · Pueblo −4
 
-### 27. La revuelta
+### 28. La revuelta
 
 **Personaje:** Ministro del Interior  
 **Condición:** sorteo con peso 10.
@@ -274,9 +284,9 @@ Duración: entre 8 y 10 cartas. 34 cartas. Los efectos están en la escala peque
 **Carta:** «El paseo marítimo está lleno de gente que grita contra usted y de balsas hechas con neumáticos.»
 
 - **A. Bajaré con las tropas especiales** Ejército +6 · Pueblo −6
-- **B. Abran la costa al que quiera irse** Pueblo −5 · Potencias +4 · Crisis −3
+- **B. Bajaré yo solo a hablar con ellos** Pueblo +4 · Ejército −3
 
-### 28. El concierto
+### 29. El concierto
 
 **Personaje:** Ministra de Cultura  
 **Condición:** sorteo con peso 10.
@@ -286,7 +296,7 @@ Duración: entre 8 y 10 cartas. 34 cartas. Los efectos están en la escala peque
 - **A. Que toquen, que yo también tuve pelo** Pueblo +5 · Élite −3
 - **B. Que toque la orquesta del Ministerio** Élite +3 · Pueblo −5
 
-### 29. Las estatuas caen
+### 30. Las estatuas caen
 
 **Personaje:** Ministro del Interior  
 **Condición:** sorteo con peso 10.
@@ -296,17 +306,17 @@ Duración: entre 8 y 10 cartas. 34 cartas. Los efectos están en la escala peque
 - **A. Corten la señal, que es mal ejemplo** Élite +3 · Pueblo −5 · Crisis +1
 - **B. Que vigilen mis estatuas día y noche** Ejército +4 · Pueblo −2
 
-### 30. La sequía
+### 31. La sequía
 
 **Personaje:** Ministro de Trabajo  
-**Condición:** sorteo con peso 10.
+**Condición:** sorteo con peso 0.
 
 **Carta:** «La sequía arruinó la cosecha. El campo pasa hambre y los almacenes del Ejército están llenos.»
 
 - **A. Que los soldados repartan el arroz** Pueblo +6 · Ejército −6
 - **B. Ese grano es para defender la patria** Ejército +6 · Pueblo −5
 
-### 31. Los turistas
+### 32. Los turistas
 
 **Personaje:** Ministro de Comercio  
 **Condición:** sorteo con peso 10.
@@ -316,7 +326,7 @@ Duración: entre 8 y 10 cartas. 34 cartas. Los efectos están en la escala peque
 - **A. Que los turistas gocen el socialismo** Potencias +5 · Élite +3 · Pueblo −4
 - **B. Que los gusanos paguen la Revolución** Pueblo +4 · Potencias +3 · Élite −4
 
-### 32. Los cinco
+### 33. Los cinco
 
 **Personaje:** Embajador de la potencia del norte  
 **Condición:** sorteo con peso 14; exige `atentado_investigado`.
@@ -326,7 +336,7 @@ Duración: entre 8 y 10 cartas. 34 cartas. Los efectos están en la escala peque
 - **A. Volverán: eso se lo aseguro** Élite +4 · Potencias −4
 - **B. Hablemos de un canje discreto** Potencias +4 · Élite −2
 
-### 33. El general héroe
+### 34. El general héroe
 
 **Personaje:** Ministro del Interior  
 **Condición:** ancla de los años 1 a 3 de su era.
@@ -336,7 +346,7 @@ Duración: entre 8 y 10 cartas. 34 cartas. Los efectos están en la escala peque
 - **A. Que asuma toda la culpa en directo** Ejército −6 · Élite +3 · Pueblo −2
 - **B. Finca con vistas y boquita cerrada** Ejército +5 · Élite −2 · Crisis +1
 
-### 34. El parte médico
+### 35. El parte médico
 
 **Personaje:** Vicepresidente del Consejo de Ministros  
 **Condición:** ancla de los años 5 a 8 de su era.

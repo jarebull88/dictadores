@@ -36,6 +36,7 @@ Cada decisión puede dejar una bandera; las cartas posteriores se activan al ten
 | `juicios_publicos` | La casa vacía (A) | Las potencias se enfadan; Faltan técnicos | Las potencias endurecen su postura ante el régimen. (era 2) |
 | `matojos_libre` | El comandante que dimite (B) | Motos en la universidad | — |
 | `mausoleo_construido` | El mausoleo (A) | — | La roca eterna espera a su inquilino. (era 2) |
+| `mercado_diversificado` | El mercado del bloque (B) | El aliado se hunde | — |
 | `mercado_paralelo` | Las tiendas vacías (B) | El mercado mayor | Una economía que escapa a tu control. (era 3) |
 | `milfuegos_cerrado` | El avión de Milfuegos (B) | La leyenda de Milfuegos | — |
 | `milfuegos_investigado` | El avión de Milfuegos (A) | La investigación | — |

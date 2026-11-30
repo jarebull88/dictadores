@@ -507,7 +507,7 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 
 **El diálogo con el exilio** (Ministro de Comercio)  
 «Los exiliados quieren volver de visita a ver a sus familias, cargados de regalos y de dólares.»
-- A. Mis gusanos ahora son mariposas → sube Pueblo +4 · baja Partido -4
+- A. Mis gusanos ahora son mariposas → sube Pueblo +4, Potencias +2 · baja Partido -3
 - B. Los traidores no tienen familia → sube Partido +4 · baja Pueblo -4
 
 **El boicot** (Embajador del bloque oriental)  

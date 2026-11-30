@@ -91,7 +91,7 @@ Duración: entre 8 y 10 cartas. 26 cartas. Los efectos están en la escala peque
 
 **Carta:** «Los exiliados quieren volver de visita a ver a sus familias, cargados de regalos y de dólares.»
 
-- **A. Mis gusanos ahora son mariposas** Pueblo +4 · Élite −4
+- **A. Mis gusanos ahora son mariposas** Pueblo +4 · Potencias +2 · Élite −3
 - **B. Los traidores no tienen familia** Élite +4 · Pueblo −4
 
 ### 10. El boicot

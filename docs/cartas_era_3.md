@@ -257,7 +257,7 @@ Duración: entre 8 y 10 cartas. 26 cartas. Los efectos están en la escala peque
 
 **Carta:** «Hay opositores que brindaron por el atentado del avión. Proponemos detenerlos esta misma noche.»
 
-- **A. Que sigan la fiesta en un calabozo** Ejército +7 · Pueblo −6 · Bandera: `oposicion_culpada` · Encola: `la_investigacion` en 1 a 2 años
+- **A. Que sigan la fiesta en un calabozo** Ejército +7 · Pueblo −6 · Bandera: `oposicion_culpada`
 - **B. Que los vecinos les den la respuesta** Élite +4 · Pueblo −3
 
 **Consecuencia futura de `oposicion_culpada`:** La oposición recuerda al acusado injusto.

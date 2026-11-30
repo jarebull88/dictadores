@@ -930,11 +930,12 @@ const CARTAS = [
     id: "los_que_celebran", era: 3, tipo: "cola", titulo: "Los que celebran",
     personaje: "Ministro del Interior",
     texto: "Hay opositores que brindaron por el atentado del avión. Proponemos detenerlos esta misma noche.",
-    izq: { accion: "Que sigan la fiesta en un calabozo", efectos: { ejercito: 7, pueblo: -6 }, banderas: ["base.oposicion_culpada"], encolar: [{ carta: "la_investigacion", min: 1, max: 2 }] },
+    izq: { accion: "Que sigan la fiesta en un calabozo", efectos: { ejercito: 7, pueblo: -6 }, banderas: ["base.oposicion_culpada"] },
     der: { accion: "Que los vecinos les den la respuesta", efectos: { elite: 4, pueblo: -3 } }
   },
   {
-    id: "la_investigacion", era: 3, tipo: "cola", titulo: "La investigación",
+    id: "la_investigacion", era: 3, tipo: "cola", obsoleta: true,   // 30 nov, Jorge: fuera (poco fiel: los autores se supieron desde el principio)
+    titulo: "La investigación",
     personaje: "Ministro del Interior",
     texto: "Los acusados del atentado lo niegan todo. A uno de ellos lo enterraron hace dos años.",
     izq: { accion: "Que confiese también el difunto", efectos: { ejercito: 5, pueblo: -5 } },

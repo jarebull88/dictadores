@@ -753,9 +753,9 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - B. Ese grano es para defender la patria → sube Ejército +6 · baja Pueblo -5
 
 **Los turistas** (Ministro de Comercio)  
-«Hacen falta divisas. Podemos llenar las playas de turistas o dejar que los gusanos manden dólares.»
+«Sin un aliado no entran divisas. Podemos llenar las playas de turistas o dejar que los gusanos manden dólares.»
 - A. Que los turistas gocen el socialismo → sube Potencias +5, Partido +3 · baja Pueblo -4
-- B. Que los gusanos paguen la Revolución → sube Pueblo +4, Potencias +3 · baja Partido -4
+- B. Que mantengan a sus abuelas y a mí → sube Pueblo +4, Potencias +3 · baja Partido -4
 
 **Los cinco** (Embajador de la potencia del norte)  
 «Hemos detenido a cinco agentes suyos infiltrados en nuestro país. Los juzgaremos como espías.»

@@ -321,10 +321,10 @@ Duración: entre 8 y 10 cartas. 35 cartas. Los efectos están en la escala peque
 **Personaje:** Ministro de Comercio  
 **Condición:** sorteo con peso 10.
 
-**Carta:** «Hacen falta divisas. Podemos llenar las playas de turistas o dejar que los gusanos manden dólares.»
+**Carta:** «Sin un aliado no entran divisas. Podemos llenar las playas de turistas o dejar que los gusanos manden dólares.»
 
 - **A. Que los turistas gocen el socialismo** Potencias +5 · Élite +3 · Pueblo −4
-- **B. Que los gusanos paguen la Revolución** Pueblo +4 · Potencias +3 · Élite −4
+- **B. Que mantengan a sus abuelas y a mí** Pueblo +4 · Potencias +3 · Élite −4
 
 ### 33. Los cinco
 

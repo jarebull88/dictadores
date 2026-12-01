@@ -1069,9 +1069,9 @@ const CARTAS = [
     // 23 oct, Jorge: los Juegos Panamericanos de 1991, en pleno período especial
     id: "juegos_crisis", era: 4, tipo: "sorteo", peso: 10, cond: { turnoMin: 2 }, titulo: "Los Juegos",
     personaje: "Vicepresidente del Consejo de Ministros",
-    texto: "No hay petróleo ni comida, y nos toca construir los estadios de los Juegos del continente.",
-    izq: { accion: "Las medallas alimentarán al Pueblo", efectos: { elite: 4, pueblo: -4 } },
-    der: { accion: "Primero el plato y luego el podio", efectos: { pueblo: 4, elite: -4 } }
+    texto: "Hay hambre y apagones, pero unos Juegos bien organizados le dirán al mundo que aquí todo va de maravilla.",
+    izq: { accion: "Las medallas alimentarán al Pueblo", efectos: { elite: 4, potencias: 2, pueblo: -4 } },
+    der: { accion: "Con ese gasto comemos un año", efectos: { pueblo: 4, elite: -3, potencias: -1 } }
   },
   {
     // 23 oct, Jorge: la visita de Juan Pablo II (1998), con misa en la plaza de la Revolución

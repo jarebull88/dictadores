@@ -171,10 +171,10 @@ Duración: entre 8 y 10 cartas. 35 cartas. Los efectos están en la escala peque
 **Personaje:** Vicepresidente del Consejo de Ministros  
 **Condición:** sorteo con peso 10; a partir del año 2 de la era.
 
-**Carta:** «No hay petróleo ni comida, y nos toca construir los estadios de los Juegos del continente.»
+**Carta:** «Hay hambre y apagones, pero unos Juegos bien organizados le dirán al mundo que aquí todo va de maravilla.»
 
-- **A. Las medallas alimentarán al Pueblo** Élite +4 · Pueblo −4
-- **B. Primero el plato y luego el podio** Pueblo +4 · Élite −4
+- **A. Las medallas alimentarán al Pueblo** Élite +4 · Potencias +2 · Pueblo −4
+- **B. Con ese gasto comemos un año** Pueblo +4 · Élite −3 · Potencias −1
 
 ### 18. La visita del Papa
 

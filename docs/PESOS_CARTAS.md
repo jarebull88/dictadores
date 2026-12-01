@@ -678,9 +678,9 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - B. No tengo tiempo, hay que gobernar → baja Partido -2
 
 **Los Juegos** (Vicepresidente del Consejo de Ministros)  
-«No hay petróleo ni comida, y nos toca construir los estadios de los Juegos del continente.»
-- A. Las medallas alimentarán al Pueblo → sube Partido +4 · baja Pueblo -4
-- B. Primero el plato y luego el podio → sube Pueblo +4 · baja Partido -4
+«Hay hambre y apagones, pero unos Juegos bien organizados le dirán al mundo que aquí todo va de maravilla.»
+- A. Las medallas alimentarán al Pueblo → sube Partido +4, Potencias +2 · baja Pueblo -4
+- B. Con ese gasto comemos un año → sube Pueblo +4 · baja Partido -3, Potencias -1
 
 **La visita del Papa** (Vicepresidente del Consejo de Ministros)  
 «El Papa vendría si le dejamos la plaza para una misa. Nos vendría bien un amigo de su tamaño.»

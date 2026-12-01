@@ -708,8 +708,8 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - B. Que las venda el Ejército en dólares → sube Ejército +4 · baja Pueblo -4
 
 **El niño de la balsa** (Vicepresidente del Consejo de Ministros)  
-«Un niño llegó en balsa a la otra orilla sin su madre. Su padre lo reclama: podría ser una causa.»
-- A. Este niño vale por diez discursos → sube Partido +4 · baja Pueblo -3
+«Un niño llegó en balsa al norte y su padre lo reclama. Es la causa que llevamos años esperando.»
+- A. Que todo el país marche por el niño → sube Partido +4 · baja Pueblo -3
 - B. Un niño no es una bandera → sube Pueblo +3 · baja Partido -4
 
 **Las vacas del Estado** (Ministro del Interior)  

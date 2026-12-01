@@ -231,9 +231,9 @@ Duración: entre 8 y 10 cartas. 35 cartas. Los efectos están en la escala peque
 **Personaje:** Vicepresidente del Consejo de Ministros  
 **Condición:** sorteo con peso 10; a partir del año 4 de la era.
 
-**Carta:** «Un niño llegó en balsa a la otra orilla sin su madre. Su padre lo reclama: podría ser una causa.»
+**Carta:** «Un niño llegó en balsa al norte y su padre lo reclama. Es la causa que llevamos años esperando.»
 
-- **A. Este niño vale por diez discursos** Élite +4 · Pueblo −3 · Encola: `la_tribuna` en 1 a 2 años
+- **A. Que todo el país marche por el niño** Élite +4 · Pueblo −3 · Encola: `la_tribuna` en 1 a 2 años
 - **B. Un niño no es una bandera** Pueblo +3 · Élite −4 · Encola: `el_regreso` en 2 a 3 años
 
 ### 24. Las vacas del Estado

@@ -281,10 +281,10 @@ Duración: entre 8 y 10 cartas. 35 cartas. Los efectos están en la escala peque
 **Personaje:** Ministro del Interior  
 **Condición:** sorteo con peso 10.
 
-**Carta:** «El paseo marítimo está lleno de gente que grita contra usted y de balsas hechas con neumáticos.»
+**Carta:** «Hay una protesta en el paseo marítimo. Nuestros policías vestidos de civil ya están repartiendo palos con discreción.»
 
-- **A. Bajaré con las tropas especiales** Ejército +6 · Pueblo −6
-- **B. Bajaré yo solo a hablar con ellos** Pueblo +4 · Ejército −3
+- **A. Que entren los tanques si hace falta** Ejército +6 · Pueblo −6 · Potencias −2
+- **B. Hablaré cuando ya esté todo calmado** Pueblo +3 · Élite +2 · Ejército −2
 
 ### 29. El concierto
 

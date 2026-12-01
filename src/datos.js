@@ -1153,9 +1153,9 @@ const CARTAS = [
   {
     id: "huelga_general", era: 4, tipo: "sorteo", peso: 10, titulo: "La revuelta",
     personaje: "Ministro del Interior",
-    texto: "El paseo marítimo está lleno de gente que grita contra usted y de balsas hechas con neumáticos.",
-    izq: { accion: "Bajaré con las tropas especiales", efectos: { ejercito: 6, pueblo: -6 } },
-    der: { accion: "Bajaré yo solo a hablar con ellos", efectos: { pueblo: 4, ejercito: -3 } }
+    texto: "Hay una protesta en el paseo marítimo. Nuestros policías vestidos de civil ya están repartiendo palos con discreción.",
+    izq: { accion: "Que entren los tanques si hace falta", efectos: { ejercito: 6, pueblo: -6, potencias: -2 } },
+    der: { accion: "Hablaré cuando ya esté todo calmado", efectos: { pueblo: 3, elite: 2, ejercito: -2 } }
   },
   {
     id: "el_concierto", era: 4, tipo: "sorteo", peso: 10, titulo: "El concierto",

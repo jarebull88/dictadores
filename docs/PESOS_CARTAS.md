@@ -733,9 +733,9 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - B. Eran contrarrevolucionarios y punto → sube Partido +3 · baja Pueblo -4
 
 **La revuelta** (Ministro del Interior)  
-«El paseo marítimo está lleno de gente que grita contra usted y de balsas hechas con neumáticos.»
-- A. Bajaré con las tropas especiales → sube Ejército +6 · baja Pueblo -6
-- B. Bajaré yo solo a hablar con ellos → sube Pueblo +4 · baja Ejército -3
+«Hay una protesta en el paseo marítimo. Nuestros policías vestidos de civil ya están repartiendo palos con discreción.»
+- A. Que entren los tanques si hace falta → sube Ejército +6 · baja Pueblo -6, Potencias -2
+- B. Hablaré cuando ya esté todo calmado → sube Pueblo +3, Partido +2 · baja Ejército -2
 
 **El concierto** (Ministra de Cultura)  
 «Una banda de rock extranjera pide tocar en el estadio. Hace treinta años sus discos eran delito.»

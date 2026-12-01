@@ -638,9 +638,9 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - B. Juicio para que lo vea el mundo → sube Partido +3 · baja Potencias -5 · crisis +1
 
 **Los militares empresarios** (Ministro de las Fuerzas Armadas)  
-«Los generales ya saben de tanques. Ahora quieren aprender de hoteles, tiendas y divisas.»
-- A. Que cada general tenga su hotel → sube Ejército +6 · baja Partido -4
-- B. Los negocios son cosa de ministros → sube Partido +4 · baja Ejército -3
+«Hermanito, mis generales ya saben mandar. Ahora quieren aprender de hoteles, tiendas y divisas.»
+- A. Que cada general tenga su hotel → sube Ejército +6 · baja Partido -4, Pueblo -1
+- B. Los negocios son cosa de ministros → sube Partido +4 · baja Ejército -4
 
 **El batallón** (Ministro del Interior)  
 «El batallón especial ya ha llenado las cárceles. Pedimos más celdas y más sueldo para seguir así.»

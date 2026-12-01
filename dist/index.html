@@ -2012,9 +2012,9 @@ const CARTAS = [
   {
     id: "dos_ejercitos", era: 4, tipo: "sorteo", peso: 14, titulo: "Los militares empresarios",
     personaje: "Ministro de las Fuerzas Armadas",
-    texto: "Los generales ya saben de tanques. Ahora quieren aprender de hoteles, tiendas y divisas.",
-    izq: { accion: "Que cada general tenga su hotel", efectos: { ejercito: 6, elite: -4 } },
-    der: { accion: "Los negocios son cosa de ministros", efectos: { elite: 4, ejercito: -3 } }
+    texto: "Hermanito, mis generales ya saben mandar. Ahora quieren aprender de hoteles, tiendas y divisas.",
+    izq: { accion: "Que cada general tenga su hotel", efectos: { ejercito: 6, elite: -4, pueblo: -1 } },
+    der: { accion: "Los negocios son cosa de ministros", efectos: { elite: 4, ejercito: -4 } }
   },
   {
     id: "el_batallon", era: 4, tipo: "sorteo", obsoleta: true, peso: 0, cond: { requiere: ["base.estado_policial"] }, titulo: "El batallón",

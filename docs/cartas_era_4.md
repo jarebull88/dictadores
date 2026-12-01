@@ -91,10 +91,10 @@ Duración: entre 8 y 10 cartas. 35 cartas. Los efectos están en la escala peque
 **Personaje:** Ministro de las Fuerzas Armadas  
 **Condición:** sorteo con peso 14.
 
-**Carta:** «Los generales ya saben de tanques. Ahora quieren aprender de hoteles, tiendas y divisas.»
+**Carta:** «Hermanito, mis generales ya saben mandar. Ahora quieren aprender de hoteles, tiendas y divisas.»
 
-- **A. Que cada general tenga su hotel** Ejército +6 · Élite −4
-- **B. Los negocios son cosa de ministros** Élite +4 · Ejército −3
+- **A. Que cada general tenga su hotel** Ejército +6 · Élite −4 · Pueblo −1
+- **B. Los negocios son cosa de ministros** Élite +4 · Ejército −4
 
 ### 10. El batallón
 

@@ -633,7 +633,7 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - B. Pruebas fabricadas por su espionaje → sube Ejército +4 · baja Potencias -5, Pueblo -3
 
 **Las bombas de los hoteles** (Ministro del Interior)  
-«Han estallado bombas en tres hoteles. El detenido confiesa que le pagaban desde el extranjero por cada bomba.»
+«Han estallado bombas en tres hoteles. El detenido dice que le pagaban desde el exilio.»
 - A. Que los turistas no se enteren → sube Ejército +3, Potencias +3 · baja Pueblo -2
 - B. Juicio para que lo vea el mundo → sube Partido +3 · baja Potencias -5 · crisis +1
 

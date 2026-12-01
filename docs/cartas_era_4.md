@@ -81,7 +81,7 @@ Duración: entre 8 y 10 cartas. 35 cartas. Los efectos están en la escala peque
 **Personaje:** Ministro del Interior  
 **Condición:** sorteo con peso 10.
 
-**Carta:** «Han estallado bombas en tres hoteles. El detenido confiesa que le pagaban desde el extranjero por cada bomba.»
+**Carta:** «Han estallado bombas en tres hoteles. El detenido dice que le pagaban desde el exilio.»
 
 - **A. Que los turistas no se enteren** Ejército +3 · Potencias +3 · Pueblo −2
 - **B. Juicio para que lo vea el mundo** Potencias −5 · Élite +3 · Crisis +1

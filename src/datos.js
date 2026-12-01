@@ -102,9 +102,9 @@ const CARTAS = [
     // 23 oct, Jorge: la tribuna antiimperialista (2000), frente a la oficina de intereses del norte
     id: "la_tribuna", era: 4, tipo: "cola", titulo: "La tribuna",
     personaje: "Vicepresidente del Consejo de Ministros",
-    texto: "Llevamos meses marchando por el niño. Proponemos una tribuna fija frente a la embajada occidental.",
+    texto: "Las marchas por el niño gastan zapatos y gasolina. Proponemos una tribuna frente a la embajada del norte para gritar sin moverse.",
     izq: { accion: "Una tribuna para gritar siempre", efectos: { elite: 4, pueblo: -4 }, encolar: [{ carta: "el_regreso", min: 1, max: 2 }] },
-    der: { accion: "Ya gritaron bastante, a trabajar", efectos: { pueblo: 4, elite: -4 }, encolar: [{ carta: "el_regreso", min: 1, max: 2 }] }
+    der: { accion: "Quizás toca que se trabaje un poco", efectos: { pueblo: 4, elite: -4 }, encolar: [{ carta: "el_regreso", min: 1, max: 2 }] }
   },
   {
     // 23 oct, Jorge: el regreso del niño con su padre (junio de 2000)

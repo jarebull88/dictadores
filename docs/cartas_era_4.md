@@ -19,10 +19,10 @@ Duración: entre 8 y 10 cartas. 35 cartas. Los efectos están en la escala peque
 **Personaje:** Vicepresidente del Consejo de Ministros  
 **Condición:** carta de cola: solo sale si una decisión anterior la encola.
 
-**Carta:** «Llevamos meses marchando por el niño. Proponemos una tribuna fija frente a la embajada occidental.»
+**Carta:** «Las marchas por el niño gastan zapatos y gasolina. Proponemos una tribuna frente a la embajada del norte para gritar sin moverse.»
 
 - **A. Una tribuna para gritar siempre** Élite +4 · Pueblo −4 · Encola: `el_regreso` en 1 a 2 años
-- **B. Ya gritaron bastante, a trabajar** Pueblo +4 · Élite −4 · Encola: `el_regreso` en 1 a 2 años
+- **B. Quizás toca que se trabaje un poco** Pueblo +4 · Élite −4 · Encola: `el_regreso` en 1 a 2 años
 
 ### 3. El regreso
 

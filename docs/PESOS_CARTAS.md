@@ -603,9 +603,9 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - B. Es solo un apagón, volveré → nada
 
 **La tribuna** (Vicepresidente del Consejo de Ministros)  
-«Llevamos meses marchando por el niño. Proponemos una tribuna fija frente a la embajada occidental.»
+«Las marchas por el niño gastan zapatos y gasolina. Proponemos una tribuna frente a la embajada del norte para gritar sin moverse.»
 - A. Una tribuna para gritar siempre → sube Partido +4 · baja Pueblo -4
-- B. Ya gritaron bastante, a trabajar → sube Pueblo +4 · baja Partido -4
+- B. Quizás toca que se trabaje un poco → sube Pueblo +4 · baja Partido -4
 
 **El regreso** (Embajador de la potencia del norte)  
 «El niño volverá con su padre. Nuestro gobierno espera que no lo convierta en un trofeo.»

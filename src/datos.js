@@ -1077,9 +1077,9 @@ const CARTAS = [
     // 23 oct, Jorge: la visita de Juan Pablo II (1998), con misa en la plaza de la Revolución
     id: "visita_papa", era: 4, tipo: "sorteo", peso: 10, cond: { turnoMin: 3 }, titulo: "La visita del Papa",
     personaje: "Vicepresidente del Consejo de Ministros",
-    texto: "El Papa vendría si le dejamos la plaza para una misa. Nos vendría bien un amigo de su tamaño.",
+    texto: "El Papa pide dar una misa en la plaza. Nos vendría bien un amigo de su tamaño ahora que estamos solos.",
     izq: { accion: "Dios también cabe en la Revolución", efectos: { pueblo: 4, elite: -3 } },
-    der: { accion: "La plaza es solo para mí", efectos: { elite: 3, pueblo: -4 } }
+    der: { accion: "En la plaza solo predico yo", efectos: { elite: 3, potencias: -3 } }
   },
   {
     // 23 oct, Jorge: el hijo mayor del Comandante dirigió el programa nuclear y fue destituido en 1992; la central nunca se terminó

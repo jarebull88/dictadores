@@ -181,10 +181,10 @@ Duración: entre 8 y 10 cartas. 35 cartas. Los efectos están en la escala peque
 **Personaje:** Vicepresidente del Consejo de Ministros  
 **Condición:** sorteo con peso 10; a partir del año 3 de la era.
 
-**Carta:** «El Papa vendría si le dejamos la plaza para una misa. Nos vendría bien un amigo de su tamaño.»
+**Carta:** «El Papa pide dar una misa en la plaza. Nos vendría bien un amigo de su tamaño ahora que estamos solos.»
 
 - **A. Dios también cabe en la Revolución** Pueblo +4 · Élite −3
-- **B. La plaza es solo para mí** Élite +3 · Pueblo −4
+- **B. En la plaza solo predico yo** Élite +3 · Potencias −3
 
 ### 19. La central del hijo
 

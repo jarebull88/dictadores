@@ -683,9 +683,9 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - B. Con ese gasto comemos un año → sube Pueblo +4 · baja Partido -3, Potencias -1
 
 **La visita del Papa** (Vicepresidente del Consejo de Ministros)  
-«El Papa vendría si le dejamos la plaza para una misa. Nos vendría bien un amigo de su tamaño.»
+«El Papa pide dar una misa en la plaza. Nos vendría bien un amigo de su tamaño ahora que estamos solos.»
 - A. Dios también cabe en la Revolución → sube Pueblo +4 · baja Partido -3
-- B. La plaza es solo para mí → sube Partido +3 · baja Pueblo -4
+- B. En la plaza solo predico yo → sube Partido +3 · baja Potencias -3
 
 **La central del hijo** (Ministro de Economía)  
 «Su hijo mayor dirige la central nuclear del aliado, pero el aliado se ha hundido y no hay uranio.»

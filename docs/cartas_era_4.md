@@ -241,10 +241,10 @@ Duración: entre 8 y 10 cartas. 35 cartas. Los efectos están en la escala peque
 **Personaje:** Ministro del Interior  
 **Condición:** sorteo con peso 10.
 
-**Carta:** «Cada semana desaparecen vacas del Estado. Los campesinos dicen que se tiran solas a la vía del tren.»
+**Carta:** «Cada semana están desapareciendo más vacas. Los campesinos juran que se tiran solas a la vía del tren. Proponemos endurecer las penas.»
 
 - **A. Más años por vaca que por persona** Ejército +4 · Pueblo −4
-- **B. Si la vaca estaba triste, al caldero** Pueblo +4 · Ejército −4
+- **B. Pongan un psicólogo para las vacas** Pueblo +4 · Ejército −3
 
 ### 25. El hijo
 

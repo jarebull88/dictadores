@@ -713,9 +713,9 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - B. Un niño no es una bandera → sube Pueblo +3 · baja Partido -4
 
 **Las vacas del Estado** (Ministro del Interior)  
-«Cada semana desaparecen vacas del Estado. Los campesinos dicen que se tiran solas a la vía del tren.»
+«Cada semana están desapareciendo más vacas. Los campesinos juran que se tiran solas a la vía del tren. Proponemos endurecer las penas.»
 - A. Más años por vaca que por persona → sube Ejército +4 · baja Pueblo -4
-- B. Si la vaca estaba triste, al caldero → sube Pueblo +4 · baja Ejército -4
+- B. Pongan un psicólogo para las vacas → sube Pueblo +4 · baja Ejército -3
 
 **El hijo** (Ministro de Comercio)  
 «Su hijo menor quiere dirigir el puerto. Dice que entiende de barcos porque tiene tres yates.»

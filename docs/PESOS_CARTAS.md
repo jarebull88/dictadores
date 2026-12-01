@@ -664,12 +664,12 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 
 **El aliado se hunde** (Embajador del bloque oriental)  
 «Nuestro país se disuelve. Le dejo el último barril de petróleo y mi abrigo de piel.»
-- A. Lo llamaré... «período especial» → sube Partido +3 · baja Potencias -6, Pueblo -5 · crisis +2
+- A. Lo llamaremos... «período especial» → sube Partido +3 · baja Potencias -6, Pueblo -5 · crisis +2
 - B. Ya me buscaré un amigo con dólares → sube Potencias +5 · baja Partido -4
 
 **El aliado se hunde** (Embajador del bloque oriental)  
 «Nuestro país se disuelve. Le dejo el último barril de petróleo y mi abrigo de piel.»
-- A. Lo llamaré... «período especial» → sube Partido +2 · baja Potencias -3, Pueblo -2 · crisis +1
+- A. Lo llamaremos... «período especial» → sube Partido +2 · baja Potencias -3, Pueblo -2 · crisis +1
 - B. Ya me buscaré un amigo con dólares → sube Potencias +3 · baja Partido -2
 
 **Las memorias** (Ministra de Cultura)  

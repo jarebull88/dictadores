@@ -143,7 +143,7 @@ Duración: entre 8 y 10 cartas. 35 cartas. Los efectos están en la escala peque
 
 **Carta:** «Nuestro país se disuelve. Le dejo el último barril de petróleo y mi abrigo de piel.»
 
-- **A. Lo llamaré... «período especial»** Potencias −6 · Pueblo −5 · Élite +3 · Crisis +2
+- **A. Lo llamaremos... «período especial»** Potencias −6 · Pueblo −5 · Élite +3 · Crisis +2
 - **B. Ya me buscaré un amigo con dólares** Potencias +5 · Élite −4
 
 ### 15. El aliado se hunde
@@ -153,7 +153,7 @@ Duración: entre 8 y 10 cartas. 35 cartas. Los efectos están en la escala peque
 
 **Carta:** «Nuestro país se disuelve. Le dejo el último barril de petróleo y mi abrigo de piel.»
 
-- **A. Lo llamaré... «período especial»** Potencias −3 · Pueblo −2 · Élite +2 · Crisis +1
+- **A. Lo llamaremos... «período especial»** Potencias −3 · Pueblo −2 · Élite +2 · Crisis +1
 - **B. Ya me buscaré un amigo con dólares** Potencias +3 · Élite −2
 
 ### 16. Las memorias

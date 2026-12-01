@@ -1047,7 +1047,7 @@ const CARTAS = [
     id: "aliado_se_hunde", era: 4, tipo: "sorteo", peso: 10, grupo: "hundimiento", cond: { sin: ["base.mercado_diversificado"] }, titulo: "El aliado se hunde",
     personaje: "Embajador del bloque oriental",
     texto: "Nuestro país se disuelve. Le dejo el último barril de petróleo y mi abrigo de piel.",
-    izq: { accion: "Lo llamaré... «período especial»", efectos: { potencias: -6, pueblo: -5, elite: 3, crisis: 2 } },
+    izq: { accion: "Lo llamaremos... «período especial»", efectos: { potencias: -6, pueblo: -5, elite: 3, crisis: 2 } },
     der: { accion: "Ya me buscaré un amigo con dólares", efectos: { potencias: 5, elite: -4 } }
   },
   {
@@ -1055,7 +1055,7 @@ const CARTAS = [
     id: "aliado_se_hunde_leve", era: 4, tipo: "sorteo", peso: 10, grupo: "hundimiento", cond: { requiere: ["base.mercado_diversificado"] }, titulo: "El aliado se hunde",
     personaje: "Embajador del bloque oriental",
     texto: "Nuestro país se disuelve. Le dejo el último barril de petróleo y mi abrigo de piel.",
-    izq: { accion: "Lo llamaré... «período especial»", efectos: { potencias: -3, pueblo: -2, elite: 2, crisis: 1 } },
+    izq: { accion: "Lo llamaremos... «período especial»", efectos: { potencias: -3, pueblo: -2, elite: 2, crisis: 1 } },
     der: { accion: "Ya me buscaré un amigo con dólares", efectos: { potencias: 3, elite: -2 } }
   },
   {

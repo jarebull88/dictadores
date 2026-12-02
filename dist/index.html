@@ -2035,11 +2035,12 @@ const CARTAS = [
     id: "el_plebiscito", era: 4, tipo: "sorteo", peso: 10, titulo: "El plebiscito",
     personaje: "Vicepresidente del Consejo de Ministros",
     texto: "La oposición quiere votar si hay elecciones libres. Y la Constitución se lo permite, por desgracia.",
-    izq: { accion: "Adelante, que el Pueblo decida", efectos: { pueblo: 6, elite: -4 }, encolar: [{ carta: "el_escrutinio", min: 1, max: 2 }] },
+    izq: { accion: "Adelante, que el Pueblo decida", efectos: { pueblo: 6, elite: -4 } },
     der: { accion: "Pues que el 99 % firme lo contrario", efectos: { elite: 5, pueblo: -5 } }
   },
   {
-    id: "el_escrutinio", era: 4, tipo: "cola", titulo: "El escrutinio",
+    id: "el_escrutinio", era: 4, tipo: "cola", obsoleta: true,   // 2 dic, Jorge: fuera (repetía la lista única de la era 3)
+    titulo: "El escrutinio",
     personaje: "Vicepresidente del Consejo de Ministros",
     texto: "Ha ganado el «Sí» a las elecciones libres, pero el resultado aún no es oficial.",
     izq: { accion: "Elecciones con un solo candidato", efectos: { pueblo: 3, elite: 2, crisis: 2 }, banderas: ["base.derrota_aceptada"] },

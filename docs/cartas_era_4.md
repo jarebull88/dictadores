@@ -123,7 +123,7 @@ Duración: entre 8 y 10 cartas. 35 cartas. Los efectos están en la escala peque
 
 **Carta:** «La oposición quiere votar si hay elecciones libres. Y la Constitución se lo permite, por desgracia.»
 
-- **A. Adelante, que el Pueblo decida** Pueblo +6 · Élite −4 · Encola: `el_escrutinio` en 1 a 2 años
+- **A. Adelante, que el Pueblo decida** Pueblo +6 · Élite −4
 - **B. Pues que el 99 % firme lo contrario** Élite +5 · Pueblo −5
 
 ### 13. El escrutinio

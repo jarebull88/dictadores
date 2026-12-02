@@ -291,10 +291,10 @@ Duración: entre 8 y 10 cartas. 35 cartas. Los efectos están en la escala peque
 **Personaje:** Ministra de Cultura  
 **Condición:** sorteo con peso 10.
 
-**Carta:** «Una banda de rock extranjera pide tocar en el estadio. Hace treinta años sus discos eran delito.»
+**Carta:** «Una banda de rock extranjera quiere tocar en el estadio. Hace treinta años escuchar sus discos era delito.»
 
-- **A. Que toquen, que yo también tuve pelo** Pueblo +5 · Élite −3
-- **B. Que toque la orquesta del Ministerio** Élite +3 · Pueblo −5
+- **A. Iré a verlos en primera fila** Pueblo +4 · Potencias +2 · Élite −2
+- **B. El rock sigue siendo sospechoso** Élite +3 · Pueblo −3
 
 ### 30. Las estatuas caen
 

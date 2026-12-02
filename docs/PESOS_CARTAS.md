@@ -738,9 +738,9 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - B. Hablaré cuando ya esté todo calmado → sube Pueblo +3, Partido +2 · baja Ejército -2
 
 **El concierto** (Ministra de Cultura)  
-«Una banda de rock extranjera pide tocar en el estadio. Hace treinta años sus discos eran delito.»
-- A. Que toquen, que yo también tuve pelo → sube Pueblo +5 · baja Partido -3
-- B. Que toque la orquesta del Ministerio → sube Partido +3 · baja Pueblo -5
+«Una banda de rock extranjera quiere tocar en el estadio. Hace treinta años escuchar sus discos era delito.»
+- A. Iré a verlos en primera fila → sube Pueblo +4, Potencias +2 · baja Partido -2
+- B. El rock sigue siendo sospechoso → sube Partido +3 · baja Pueblo -3
 
 **Las estatuas caen** (Ministro del Interior)  
 «En la televisión extranjera derriban estatuas de dirigentes como usted. El Pueblo lo está viendo.»

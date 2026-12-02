@@ -653,9 +653,9 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - B. Que me graben corriendo en chándal → sube Partido +3 · crisis -1
 
 **El plebiscito** (Vicepresidente del Consejo de Ministros)  
-«La oposición quiere votar si hay elecciones libres. Y la Constitución se lo permite, por desgracia.»
-- A. Adelante, que el Pueblo decida → sube Pueblo +6 · baja Partido -4
-- B. Pues que el 99 % firme lo contrario → sube Partido +5 · baja Pueblo -5
+«Unos opositores han juntado once mil firmas para pedir elecciones libres. Por desgracia la Constitución lo permite.»
+- A. OK, guarden esas firmas en un cajón → sube Partido +3 · baja Pueblo -2
+- B. Lo de siempre: que firme el 99 % → sube Partido +5 · baja Pueblo -4
 
 **El escrutinio** (Vicepresidente del Consejo de Ministros)  
 «Ha ganado el «Sí» a las elecciones libres, pero el resultado aún no es oficial.»

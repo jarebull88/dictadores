@@ -121,10 +121,10 @@ Duración: entre 8 y 10 cartas. 35 cartas. Los efectos están en la escala peque
 **Personaje:** Vicepresidente del Consejo de Ministros  
 **Condición:** sorteo con peso 10.
 
-**Carta:** «La oposición quiere votar si hay elecciones libres. Y la Constitución se lo permite, por desgracia.»
+**Carta:** «Unos opositores han juntado once mil firmas para pedir elecciones libres. Por desgracia la Constitución lo permite.»
 
-- **A. Adelante, que el Pueblo decida** Pueblo +6 · Élite −4
-- **B. Pues que el 99 % firme lo contrario** Élite +5 · Pueblo −5
+- **A. OK, guarden esas firmas en un cajón** Élite +3 · Pueblo −2
+- **B. Lo de siempre: que firme el 99 %** Élite +5 · Pueblo −4
 
 ### 13. El escrutinio
 

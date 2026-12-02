@@ -698,9 +698,9 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - B. No, los mártires salen caros → sube Pueblo +4 · baja Ejército -5
 
 **El amigo del sur** (Ministro de Comercio)  
-«Un coronel del sur que lo admira quiere ser presidente. Ofrece petróleo si le ayudamos.»
-- A. Le prestaré asesores y algunos tips → sube Potencias +5, Ejército +2
-- B. Que gane solo, como gané yo → baja Potencias -5, Ejército -2
+«Un coronel del sur quiere hacer en su país lo mismo que usted. Si le ayudamos nos pagará en petróleo.»
+- A. Le daré asesores y algunos pro tips → sube Potencias +5, Ejército +2 · baja Pueblo -1
+- B. Que aprenda solo como aprendí yo → baja Potencias -4, Ejército -1
 
 **La revolución energética** (Ministro de Economía)  
 «Tenemos bombillas que ahorran luz y ollas que ahorran arroz. Podemos regalarlas o venderlas.»

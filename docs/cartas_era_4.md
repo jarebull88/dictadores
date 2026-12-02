@@ -211,10 +211,10 @@ Duración: entre 8 y 10 cartas. 35 cartas. Los efectos están en la escala peque
 **Personaje:** Ministro de Comercio  
 **Condición:** sorteo con peso 10; a partir del año 4 de la era.
 
-**Carta:** «Un coronel del sur que lo admira quiere ser presidente. Ofrece petróleo si le ayudamos.»
+**Carta:** «Un coronel del sur quiere hacer en su país lo mismo que usted. Si le ayudamos nos pagará en petróleo.»
 
-- **A. Le prestaré asesores y algunos tips** Potencias +5 · Ejército +2
-- **B. Que gane solo, como gané yo** Potencias −5 · Ejército −2
+- **A. Le daré asesores y algunos pro tips** Potencias +5 · Ejército +2 · Pueblo −1
+- **B. Que aprenda solo como aprendí yo** Potencias −4 · Ejército −1
 
 ### 22. La revolución energética
 

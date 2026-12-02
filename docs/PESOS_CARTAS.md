@@ -608,7 +608,7 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - B. Quizás toca que se trabaje un poco → sube Pueblo +4 · baja Partido -4
 
 **El regreso** (Embajador de la potencia del norte)  
-«El niño volverá con su padre. Nuestro gobierno espera que no lo convierta en un trofeo.»
+«Nuestro país devolverá al niño a su padre. Esperamos que no lo convierta en un trofeo.»
 - A. Algo sencillo: un millón en la plaza → sube Partido +4 · baja Pueblo -3
 - B. Lo recibirá su padre y nadie más → sube Pueblo +3 · baja Partido -4
 

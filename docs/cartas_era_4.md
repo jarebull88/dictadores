@@ -29,7 +29,7 @@ Duración: entre 8 y 10 cartas. 35 cartas. Los efectos están en la escala peque
 **Personaje:** Embajador de la potencia del norte  
 **Condición:** carta de cola: solo sale si una decisión anterior la encola.
 
-**Carta:** «El niño volverá con su padre. Nuestro gobierno espera que no lo convierta en un trofeo.»
+**Carta:** «Nuestro país devolverá al niño a su padre. Esperamos que no lo convierta en un trofeo.»
 
 - **A. Algo sencillo: un millón en la plaza** Élite +4 · Pueblo −3
 - **B. Lo recibirá su padre y nadie más** Pueblo +3 · Élite −4

@@ -115,3 +115,4 @@ Para cada carta, antes de proponerla o al revisarla:
 - **Nada de contraposiciones** (30 nov, Jorge lo ha repetido muchas veces): ni «X no, Y sí», ni «menos X y más Y», ni variantes de la misma fórmula. Cada respuesta se sostiene sola y no se apoya en algo que la pregunta no ha dicho.
 - **Dos caminos de verdad** (30 nov): cuando cada respuesta lleva a una carta distinta, tienen que sonar a decisiones distintas, no a dos cosas que se pueden hacer a la vez.
 - **En cada carta, primero** (1 dic): comprobar si es fija o suelta (para saber si puede no pasar) y asumir que los pesos y la redacción están por revisar, aunque la carta parezca buena. No dar por buenas las respuestas antiguas.
+- **Nada se guarda sin su sí** (2 dic, Jorge): si un texto de Jorge no cabe, se le propone la versión corta y no se guarda ni se sube nada hasta que la confirme.

@@ -1034,7 +1034,7 @@ const CARTAS = [
     personaje: "Vicepresidente del Consejo de Ministros",
     texto: "Unos opositores han juntado once mil firmas para pedir elecciones libres. Por desgracia la Constitución lo permite.",
     izq: { accion: "OK, guarden esas firmas en un cajón", efectos: { elite: 3, pueblo: -2 } },
-    der: { accion: "Lo de siempre: que firme el 99 %", efectos: { elite: 5, pueblo: -4 } }
+    der: { accion: "Que el 99 % firme lo contrario", efectos: { elite: 5, pueblo: -4 } }
   },
   {
     id: "el_escrutinio", era: 4, tipo: "cola", obsoleta: true,   // 2 dic, Jorge: fuera (repetía la lista única de la era 3)

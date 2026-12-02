@@ -201,10 +201,10 @@ Duración: entre 8 y 10 cartas. 35 cartas. Los efectos están en la escala peque
 **Personaje:** Ministro del Interior  
 **Condición:** sorteo con peso 10; a partir del año 4 de la era.
 
-**Carta:** «El mundo está pendiente de una guerra lejana. Es un buen momento para detener opositores.»
+**Carta:** «El mundo está pendiente de la guerra de Iraq. Es un buen momento para detener opositores.»
 
-- **A. Aprovechemos que el mundo no mira** Ejército +5 · Pueblo −4
-- **B. No, los mártires salen caros** Pueblo +4 · Ejército −5
+- **A. Aprovechemos que nadie mira** Ejército +5 · Pueblo −3 · Potencias −2
+- **B. Ya los detendremos otro día** Pueblo +2 · Potencias +2 · Ejército −4
 
 ### 21. El amigo del sur
 

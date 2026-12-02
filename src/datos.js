@@ -1094,9 +1094,9 @@ const CARTAS = [
     // 23 oct, Jorge: la primavera negra (2003), 75 opositores detenidos mientras el mundo miraba a otra guerra
     id: "los_75", era: 4, tipo: "sorteo", peso: 10, cond: { turnoMin: 4 }, titulo: "Los setenta y cinco",
     personaje: "Ministro del Interior",
-    texto: "El mundo está pendiente de una guerra lejana. Es un buen momento para detener opositores.",
-    izq: { accion: "Aprovechemos que el mundo no mira", efectos: { ejercito: 5, pueblo: -4 } },
-    der: { accion: "No, los mártires salen caros", efectos: { pueblo: 4, ejercito: -5 } }
+    texto: "El mundo está pendiente de la guerra de Iraq. Es un buen momento para detener opositores.",
+    izq: { accion: "Aprovechemos que nadie mira", efectos: { ejercito: 5, pueblo: -3, potencias: -2 } },
+    der: { accion: "Ya los detendremos otro día", efectos: { pueblo: 2, potencias: 2, ejercito: -4 } }
   },
   {
     // 23 oct, Jorge: el presidente del sur que admira al Comandante (1994-99): petróleo a cambio de asesores y médicos

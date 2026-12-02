@@ -693,9 +693,9 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - B. Quiten de donde sea para su central → sube Partido +3 · baja Pueblo -4
 
 **Los setenta y cinco** (Ministro del Interior)  
-«El mundo está pendiente de una guerra lejana. Es un buen momento para detener opositores.»
-- A. Aprovechemos que el mundo no mira → sube Ejército +5 · baja Pueblo -4
-- B. No, los mártires salen caros → sube Pueblo +4 · baja Ejército -5
+«El mundo está pendiente de la guerra de Iraq. Es un buen momento para detener opositores.»
+- A. Aprovechemos que nadie mira → sube Ejército +5 · baja Pueblo -3, Potencias -2
+- B. Ya los detendremos otro día → sube Pueblo +2, Potencias +2 · baja Ejército -4
 
 **El amigo del sur** (Ministro de Comercio)  
 «Un coronel del sur quiere hacer en su país lo mismo que usted. Si le ayudamos nos pagará en petróleo.»

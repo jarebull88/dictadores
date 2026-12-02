@@ -191,10 +191,10 @@ Duración: entre 8 y 10 cartas. 35 cartas. Los efectos están en la escala peque
 **Personaje:** Ministro de Economía  
 **Condición:** sorteo con peso 10.
 
-**Carta:** «Su hijo mayor dirige la central nuclear del aliado, pero el aliado se ha hundido y no hay uranio.»
+**Carta:** «La central nuclear que dirige su hijo mayor se ha quedado a medias. Sin un aliado no hay con qué acabarla.»
 
-- **A. Destitúyanlo: el fracaso es suyo** Élite −3 · Crisis −1
-- **B. Quiten de donde sea para su central** Élite +3 · Pueblo −4
+- **A. Destitúyanlo: el fracaso es suyo** Pueblo +2 · Élite −3 · Crisis −1
+- **B. Que le den otro juguete al niño** Élite +3 · Pueblo −3
 
 ### 20. Los setenta y cinco
 

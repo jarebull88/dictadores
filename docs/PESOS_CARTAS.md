@@ -688,9 +688,9 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - B. En la plaza solo predico yo → sube Partido +3 · baja Potencias -3
 
 **La central del hijo** (Ministro de Economía)  
-«Su hijo mayor dirige la central nuclear del aliado, pero el aliado se ha hundido y no hay uranio.»
-- A. Destitúyanlo: el fracaso es suyo → baja Partido -3 · crisis -1
-- B. Quiten de donde sea para su central → sube Partido +3 · baja Pueblo -4
+«La central nuclear que dirige su hijo mayor se ha quedado a medias. Sin un aliado no hay con qué acabarla.»
+- A. Destitúyanlo: el fracaso es suyo → sube Pueblo +2 · baja Partido -3 · crisis -1
+- B. Que le den otro juguete al niño → sube Partido +3 · baja Pueblo -3
 
 **Los setenta y cinco** (Ministro del Interior)  
 «El mundo está pendiente de la guerra de Iraq. Es un buen momento para detener opositores.»

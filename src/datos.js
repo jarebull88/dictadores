@@ -1110,9 +1110,9 @@ const CARTAS = [
     // 23 oct, Jorge: la revolución energética (2005-06): bombillas y ollas arroceras casa por casa
     id: "revolucion_energetica", era: 4, tipo: "sorteo", peso: 10, cond: { turnoMin: 5 }, titulo: "La revolución energética",
     personaje: "Ministro de Economía",
-    texto: "Tenemos bombillas que ahorran luz y ollas que ahorran arroz. Podemos regalarlas o venderlas.",
-    izq: { accion: "Regálenlas y enseñaré a hacer arroz", efectos: { pueblo: 4, ejercito: -4 } },
-    der: { accion: "Que las venda el Ejército en dólares", efectos: { ejercito: 4, pueblo: -4 } }
+    texto: "Hemos comprado bombillas para ahorrar luz y ollas eléctricas para cada casa. Falta decidir si se regalan.",
+    izq: { accion: "Regálenlas y haré arroz en la TV", efectos: { pueblo: 4, elite: -2 } },
+    der: { accion: "Que las paguen a plazos", efectos: { elite: 3, pueblo: -2 } }
   },
   {
     // 23 oct, Jorge: el niño balsero (1999-2000), una oportunidad política: meses de marchas, la tribuna y el regreso

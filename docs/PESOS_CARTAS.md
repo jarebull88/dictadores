@@ -703,9 +703,9 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - B. Que aprenda solo como aprendí yo → baja Potencias -4, Ejército -1
 
 **La revolución energética** (Ministro de Economía)  
-«Tenemos bombillas que ahorran luz y ollas que ahorran arroz. Podemos regalarlas o venderlas.»
-- A. Regálenlas y enseñaré a hacer arroz → sube Pueblo +4 · baja Ejército -4
-- B. Que las venda el Ejército en dólares → sube Ejército +4 · baja Pueblo -4
+«Hemos comprado bombillas para ahorrar luz y ollas eléctricas para cada casa. Falta decidir si se regalan.»
+- A. Regálenlas y haré arroz en la TV → sube Pueblo +4 · baja Partido -2
+- B. Que las paguen a plazos → sube Partido +3 · baja Pueblo -2
 
 **El niño de la balsa** (Vicepresidente del Consejo de Ministros)  
 «Un niño llegó en balsa al norte y su padre lo reclama. Es la causa que llevamos años esperando.»

@@ -221,10 +221,10 @@ Duración: entre 8 y 10 cartas. 35 cartas. Los efectos están en la escala peque
 **Personaje:** Ministro de Economía  
 **Condición:** sorteo con peso 10; a partir del año 5 de la era.
 
-**Carta:** «Tenemos bombillas que ahorran luz y ollas que ahorran arroz. Podemos regalarlas o venderlas.»
+**Carta:** «Hemos comprado bombillas para ahorrar luz y ollas eléctricas para cada casa. Falta decidir si se regalan.»
 
-- **A. Regálenlas y enseñaré a hacer arroz** Pueblo +4 · Ejército −4
-- **B. Que las venda el Ejército en dólares** Ejército +4 · Pueblo −4
+- **A. Regálenlas y haré arroz en la TV** Pueblo +4 · Élite −2
+- **B. Que las paguen a plazos** Élite +3 · Pueblo −2
 
 ### 23. El niño de la balsa
 

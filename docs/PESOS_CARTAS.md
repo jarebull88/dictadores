@@ -768,6 +768,6 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - B. Que se retire a pescar muy callado → sube Ejército +5 · baja Partido -2 · crisis +1
 
 **El parte médico** (Vicepresidente del Consejo de Ministros)  
-«Los médicos ordenan reposo absoluto. Alguien tiene que firmar los decretos mientras se recupera.»
-- A. Firmaré los decretos desde la cama → baja Partido -4 · crisis +2
+«Los médicos le ordenan reposo absoluto. Alguien tendrá que firmar por usted mientras se recupera.»
+- A. Un Comandante firma hasta dormido → baja Partido -4 · crisis +2
 - B. Que firme mi hermano de momento → sube Ejército +4 · baja Partido -2

@@ -1203,8 +1203,8 @@ const CARTAS = [
   {
     id: "el_parte_medico", era: 4, tipo: "ancla", ventana: [5, 8], titulo: "El parte médico",
     personaje: "Vicepresidente del Consejo de Ministros",
-    texto: "Los médicos ordenan reposo absoluto. Alguien tiene que firmar los decretos mientras se recupera.",
-    izq: { accion: "Firmaré los decretos desde la cama", efectos: { elite: -4, crisis: 2 } },
+    texto: "Los médicos le ordenan reposo absoluto. Alguien tendrá que firmar por usted mientras se recupera.",
+    izq: { accion: "Un Comandante firma hasta dormido", efectos: { elite: -4, crisis: 2 } },
     der: { accion: "Que firme mi hermano de momento", efectos: { ejercito: 4, elite: -2 }, banderas: ["base.sucesor_designado"] }
   }
 ];

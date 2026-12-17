@@ -351,9 +351,9 @@ Duración: entre 8 y 10 cartas. 35 cartas. Los efectos están en la escala peque
 **Personaje:** Vicepresidente del Consejo de Ministros  
 **Condición:** ancla de los años 5 a 8 de su era.
 
-**Carta:** «Los médicos ordenan reposo absoluto. Alguien tiene que firmar los decretos mientras se recupera.»
+**Carta:** «Los médicos le ordenan reposo absoluto. Alguien tendrá que firmar por usted mientras se recupera.»
 
-- **A. Firmaré los decretos desde la cama** Élite −4 · Crisis +2
+- **A. Un Comandante firma hasta dormido** Élite −4 · Crisis +2
 - **B. Que firme mi hermano de momento** Ejército +4 · Élite −2 · Bandera: `sucesor_designado`
 
 **Consecuencia futura de `sucesor_designado`:** El sucesor empieza a hacerse notar.

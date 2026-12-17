@@ -2143,8 +2143,8 @@ const CARTAS = [
     id: "la_cuenta", era: 4, tipo: "sorteo", peso: 10, titulo: "La cuenta en el extranjero",
     personaje: "Ministro de Economía",
     texto: "Una revista extranjera dice que es usted de los más ricos del mundo.",
-    izq: { accion: "Dimito si encuentran un dólar", efectos: { pueblo: 3, crisis: 1 } },
-    der: { accion: "Calumnias pagadas por el imperio", efectos: { potencias: -4, elite: 2 } }
+    izq: { accion: "Dimito si encuentran un dólar", efectos: { pueblo: 4, elite: -3 } },
+    der: { accion: "Calumnias pagadas por el imperio", efectos: { elite: 3, potencias: -3, pueblo: -1 } }
   },
   {
     id: "la_memoria", era: 4, tipo: "sorteo", peso: 10, cond: { requiere: ["base.mota_juzgado"] }, titulo: "La memoria",

@@ -724,8 +724,8 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 
 **La cuenta en el extranjero** (Ministro de Economía)  
 «Una revista extranjera dice que es usted de los más ricos del mundo.»
-- A. Dimito si encuentran un dólar → sube Pueblo +3 · crisis +1
-- B. Calumnias pagadas por el imperio → sube Partido +2 · baja Potencias -4
+- A. Dimito si encuentran un dólar → sube Pueblo +4 · baja Partido -3
+- B. Calumnias pagadas por el imperio → sube Partido +3 · baja Potencias -3, Pueblo -1
 
 **La memoria** (Ministra de Educación)  
 «Los nietos de los compañeros de la sierra que encarceló quieren que los libros hablen de ellos.»

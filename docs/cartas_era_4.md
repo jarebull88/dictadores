@@ -263,8 +263,8 @@ Duración: entre 8 y 10 cartas. 35 cartas. Los efectos están en la escala peque
 
 **Carta:** «Una revista extranjera dice que es usted de los más ricos del mundo.»
 
-- **A. Dimito si encuentran un dólar** Pueblo +3 · Crisis +1
-- **B. Calumnias pagadas por el imperio** Potencias −4 · Élite +2
+- **A. Dimito si encuentran un dólar** Pueblo +4 · Élite −3
+- **B. Calumnias pagadas por el imperio** Élite +3 · Potencias −3 · Pueblo −1
 
 ### 27. La memoria
 

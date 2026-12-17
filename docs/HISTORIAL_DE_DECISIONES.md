@@ -808,3 +808,4 @@ Lo que se ha decidido hasta el **10 de octubre de 2026**, agrupado por tema. «V
 - **17 dic — Textos (Jorge):** «El mausoleo»: «Pensando en la posteridad, el Partido propone que su descanso eterno sea una roca enorme con su nombre.» (las respuestas, por decidir).
 - **17 dic — Textos (Jorge):** «El mausoleo»: se quedan «Seré una piedra eterna» / «Entiérrenme como viví: con humildad» (ahora sube algo el Pueblo).
 - **17 dic — Textos (Jorge):** «La memoria»: «Los nietos de Motos quieren que los libros de historia hablen de su abuelo.» — «Fue un héroe aunque se desviara» (Pueblo +4, Partido −3) / «Los traidores no tienen capítulo» (Partido +3, Pueblo −3).
+- **17 dic — Textos (Jorge):** «La salud»: «La radio del exilio lo ha dado por muerto otra vez. En el Consejo ya hay quien ensaya el pésame.» — «Que me pasen la lista de llorones» (Ejército +4, Partido −4) / «Que me graben corriendo en chándal» (Pueblo +2, Partido +2, crisis −1).

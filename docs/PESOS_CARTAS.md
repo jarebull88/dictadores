@@ -648,9 +648,9 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - B. Que el Partido mande a sus brigadas → sube Partido +5 · baja Ejército -4, Pueblo -2
 
 **La salud** (Vicepresidente del Consejo de Ministros)  
-«La radio del exilio lo ha dado por muerto tres veces este mes. Algunos se pelean por su despacho.»
-- A. Apunten quién se pelea por mi silla → sube Ejército +4 · baja Partido -5
-- B. Que me graben corriendo en chándal → sube Partido +3 · crisis -1
+«La radio del exilio lo ha dado por muerto otra vez. En el Consejo ya hay quien ensaya el pésame.»
+- A. Que me pasen la lista de llorones → sube Ejército +4 · baja Partido -4
+- B. Que me graben corriendo en chándal → sube Pueblo +2, Partido +2 · crisis -1
 
 **El plebiscito** (Vicepresidente del Consejo de Ministros)  
 «Unos opositores han juntado once mil firmas para pedir elecciones libres. Por desgracia la Constitución lo permite.»

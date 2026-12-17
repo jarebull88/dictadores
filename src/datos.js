@@ -1025,9 +1025,9 @@ const CARTAS = [
   {
     id: "la_salud", era: 4, tipo: "ancla", ventana: [1, 3], titulo: "La salud",
     personaje: "Vicepresidente del Consejo de Ministros",
-    texto: "La radio del exilio lo ha dado por muerto tres veces este mes. Algunos se pelean por su despacho.",
-    izq: { accion: "Apunten quién se pelea por mi silla", efectos: { ejercito: 4, elite: -5 } },
-    der: { accion: "Que me graben corriendo en chándal", efectos: { elite: 3, crisis: -1 } }
+    texto: "La radio del exilio lo ha dado por muerto otra vez. En el Consejo ya hay quien ensaya el pésame.",
+    izq: { accion: "Que me pasen la lista de llorones", efectos: { ejercito: 4, elite: -4 } },
+    der: { accion: "Que me graben corriendo en chándal", efectos: { pueblo: 2, elite: 2, crisis: -1 } }
   },
   {
     id: "el_plebiscito", era: 4, tipo: "sorteo", peso: 10, titulo: "El plebiscito",

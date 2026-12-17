@@ -111,10 +111,10 @@ Duración: entre 8 y 10 cartas. 35 cartas. Los efectos están en la escala peque
 **Personaje:** Vicepresidente del Consejo de Ministros  
 **Condición:** ancla de los años 1 a 3 de su era.
 
-**Carta:** «La radio del exilio lo ha dado por muerto tres veces este mes. Algunos se pelean por su despacho.»
+**Carta:** «La radio del exilio lo ha dado por muerto otra vez. En el Consejo ya hay quien ensaya el pésame.»
 
-- **A. Apunten quién se pelea por mi silla** Ejército +4 · Élite −5
-- **B. Que me graben corriendo en chándal** Élite +3 · Crisis −1
+- **A. Que me pasen la lista de llorones** Ejército +4 · Élite −4
+- **B. Que me graben corriendo en chándal** Pueblo +2 · Élite +2 · Crisis −1
 
 ### 12. El plebiscito
 

@@ -813,3 +813,4 @@ Lo que se ha decidido hasta el **10 de octubre de 2026**, agrupado por tema. «V
 - **17 dic — Textos (Jorge):** «El parte médico» (2006): «Los médicos le ordenan reposo absoluto. Alguien tendrá que firmar por usted mientras se recupera.» — «Un Comandante firma hasta dormido» / «Que firme mi hermano de momento».
 - **17 dic — Textos (Jorge):** «Últimas palabras»: misma pregunta; «No me iré nunca del todo» / «Es solo un apagón y volveré» (también en su línea de la esquela). Termina la revisión de las preguntas de la era 4.
 - **17 dic — Textos (Jorge):** fuera los avisos de la era 3 de `base.critica_abierta` y `base.campos_trabajo` (en `FUTURO_ERA` y en los textos de previsión): su carta se había quitado y anunciaban algo que no pasaba.
+- **17 dic — Textos (Jorge):** «El parte médico» se queda con «Un Comandante firma hasta dormido». Los atentados se aparcan (relleno para luego; propuestas en PENDIENTES): primero, pulir la trama principal.

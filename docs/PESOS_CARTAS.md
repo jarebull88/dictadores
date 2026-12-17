@@ -600,7 +600,7 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 **Últimas palabras** (Vicepresidente del Consejo de Ministros)  
 «Los médicos dicen que es el final. El país entero espera sus últimas palabras.»
 - A. No me iré nunca del todo → nada
-- B. Es solo un apagón, volveré → nada
+- B. Es solo un apagón y volveré → nada
 
 **La tribuna** (Vicepresidente del Consejo de Ministros)  
 «Las marchas por el niño gastan zapatos y gasolina. Proponemos una tribuna frente a la embajada del norte para gritar sin moverse.»

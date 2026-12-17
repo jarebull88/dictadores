@@ -12,7 +12,7 @@ Duración: entre 8 y 10 cartas. 35 cartas. Los efectos están en la escala peque
 **Carta:** «Los médicos dicen que es el final. El país entero espera sus últimas palabras.»
 
 - **A. No me iré nunca del todo**  · Bandera: `ultimas_eterno`
-- **B. Es solo un apagón, volveré**  · Bandera: `ultimas_apagon`
+- **B. Es solo un apagón y volveré**  · Bandera: `ultimas_apagon`
 
 ### 2. La tribuna
 

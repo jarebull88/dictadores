@@ -808,7 +808,7 @@ const CARTAS = [
     personaje: "Vicepresidente del Consejo de Ministros",
     texto: "Pensando en la posteridad, el Partido propone que su descanso eterno sea una roca enorme con su nombre.",
     izq: { accion: "Seré una piedra eterna", efectos: { elite: 4, pueblo: -4, crisis: 2 }, banderas: ["base.mausoleo_construido"] },
-    der: { accion: "Entiérrenme como viví: con humildad", efectos: { elite: -3, crisis: -1 } }
+    der: { accion: "Entiérrenme como viví: con humildad", efectos: { pueblo: 2, elite: -3, crisis: -1 } }
   },
   {
     id: "zafra_diez_millones", era: 2, tipo: "sorteo", peso: 10, cond: { turnoMin: 4 }, titulo: "La zafra de los diez millones",

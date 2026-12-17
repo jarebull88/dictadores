@@ -620,7 +620,7 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 **El mausoleo** (Vicepresidente del Consejo de Ministros)  
 «Pensando en la posteridad, el Partido propone que su descanso eterno sea una roca enorme con su nombre.»
 - A. Seré una piedra eterna → sube Partido +4 · baja Pueblo -4 · crisis +2
-- B. Entiérrenme como viví: con humildad → baja Partido -3 · crisis -1
+- B. Entiérrenme como viví: con humildad → sube Pueblo +2 · baja Partido -3 · crisis -1
 
 **El delfín impaciente** (Vicepresidente del Consejo de Ministros)  
 «Su hermano ya se sienta en su sillón cuando usted no está. Dice que solo se lo está calentando.»

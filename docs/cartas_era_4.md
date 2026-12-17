@@ -52,7 +52,7 @@ Duración: entre 8 y 10 cartas. 35 cartas. Los efectos están en la escala peque
 **Carta:** «Pensando en la posteridad, el Partido propone que su descanso eterno sea una roca enorme con su nombre.»
 
 - **A. Seré una piedra eterna** Élite +4 · Pueblo −4 · Crisis +2 · Bandera: `mausoleo_construido`
-- **B. Entiérrenme como viví: con humildad** Élite −3 · Crisis −1
+- **B. Entiérrenme como viví: con humildad** Pueblo +2 · Élite −3 · Crisis −1
 
 **Consecuencia futura de `mausoleo_construido`:** La roca eterna espera a su inquilino.
 

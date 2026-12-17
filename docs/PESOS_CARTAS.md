@@ -613,9 +613,9 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - B. Lo recibirá su padre y nadie más → sube Pueblo +3 · baja Partido -4
 
 **El acreedor pide favores** (Ministro de Economía)  
-«El acreedor perdonará los intereses si en los foros internacionales votamos siempre con él.»
-- A. Mi delegado levantará las dos manos → sube Potencias +7 · baja Partido -2 · crisis -2
-- B. Pagaremos apretando el cinturón → sube Partido +3 · baja Potencias -7, Pueblo -5 · crisis +1
+«Los acreedores nos perdonan los intereses de la deuda si votamos con ellos en los foros internacionales.»
+- A. Mi delegado levantará las dos manos → sube Potencias +5 · baja Partido -2 · crisis -2
+- B. Esa deuda no se paga y punto → sube Pueblo +2, Partido +2 · baja Potencias -6 · crisis +1
 
 **El mausoleo** (Vicepresidente del Consejo de Ministros)  
 «El Partido ya diseña su tumba: un cacho de roca gigante que dicen que se parece a usted.»

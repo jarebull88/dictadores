@@ -39,10 +39,10 @@ Duración: entre 8 y 10 cartas. 35 cartas. Los efectos están en la escala peque
 **Personaje:** Ministro de Economía  
 **Condición:** sorteo con peso 14; exige alguna de `deuda_externa`, `compensaciones`.
 
-**Carta:** «El acreedor perdonará los intereses si en los foros internacionales votamos siempre con él.»
+**Carta:** «Los acreedores nos perdonan los intereses de la deuda si votamos con ellos en los foros internacionales.»
 
-- **A. Mi delegado levantará las dos manos** Potencias +7 · Élite −2 · Crisis −2
-- **B. Pagaremos apretando el cinturón** Potencias −7 · Pueblo −5 · Élite +3 · Crisis +1
+- **A. Mi delegado levantará las dos manos** Potencias +5 · Élite −2 · Crisis −2
+- **B. Esa deuda no se paga y punto** Potencias −6 · Pueblo +2 · Élite +2 · Crisis +1
 
 ### 5. El mausoleo
 

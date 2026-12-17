@@ -784,9 +784,9 @@ const CARTAS = [
   {
     id: "acreedor_favores", era: 4, tipo: "sorteo", peso: 14, cond: { alguna: ["base.deuda_externa", "base.compensaciones"] }, titulo: "El acreedor pide favores",
     personaje: "Ministro de Economía",
-    texto: "El acreedor perdonará los intereses si en los foros internacionales votamos siempre con él.",
-    izq: { accion: "Mi delegado levantará las dos manos", efectos: { potencias: 7, elite: -2, crisis: -2 } },
-    der: { accion: "Pagaremos apretando el cinturón", efectos: { potencias: -7, pueblo: -5, elite: 3, crisis: 1 } }
+    texto: "Los acreedores nos perdonan los intereses de la deuda si votamos con ellos en los foros internacionales.",
+    izq: { accion: "Mi delegado levantará las dos manos", efectos: { potencias: 5, elite: -2, crisis: -2 } },
+    der: { accion: "Esa deuda no se paga y punto", efectos: { potencias: -6, pueblo: 2, elite: 2, crisis: 1 } }
   },
   {
     id: "mercado_mayor", era: 3, tipo: "sorteo", peso: 14, cond: { requiere: ["base.mercado_paralelo"] }, titulo: "El mercado mayor",

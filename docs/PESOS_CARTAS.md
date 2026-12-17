@@ -623,9 +623,9 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - B. Entiérrenme como viví: con humildad → baja Partido -3 · crisis -1
 
 **El delfín impaciente** (Vicepresidente del Consejo de Ministros)  
-«Su hermano ya recibe embajadores en su despacho y reparte sus propios retratos por las escuelas.»
-- A. En los retratos solo salgo yo → baja Ejército -5 · crisis +1
-- B. Que gobierne él y yo le corrijo → sube Ejército +5 · baja Partido -3
+«Su hermano ya se sienta en su sillón cuando usted no está. Dice que solo se lo está calentando.»
+- A. Mi sillón ya está bastante caliente → sube Partido +3 · baja Ejército -4 · crisis +1
+- B. Que se vaya acostumbrando → sube Ejército +4 · baja Partido -3
 
 **Los inocentes** (Embajador de la potencia del norte)  
 «Tenemos pruebas de que la oposición de dentro no tuvo nada que ver con lo del avión. Pedimos que se libere a los presos.»

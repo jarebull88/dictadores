@@ -1991,9 +1991,9 @@ const CARTAS = [
   {
     id: "delfin_impaciente", era: 4, tipo: "sorteo", peso: 14, cond: { requiere: ["base.sucesor_designado"] }, titulo: "El delfín impaciente",
     personaje: "Vicepresidente del Consejo de Ministros",
-    texto: "Su hermano ya recibe embajadores en su despacho y reparte sus propios retratos por las escuelas.",
-    izq: { accion: "En los retratos solo salgo yo", efectos: { ejercito: -5, crisis: 1 } },
-    der: { accion: "Que gobierne él y yo le corrijo", efectos: { ejercito: 5, elite: -3 } }
+    texto: "Su hermano ya se sienta en su sillón cuando usted no está. Dice que solo se lo está calentando.",
+    izq: { accion: "Mi sillón ya está bastante caliente", efectos: { elite: 3, ejercito: -4, crisis: 1 } },
+    der: { accion: "Que se vaya acostumbrando", efectos: { ejercito: 4, elite: -3 } }
   },
   {
     id: "los_inocentes", era: 4, tipo: "sorteo", obsoleta: true, peso: 0, cond: { requiere: ["base.oposicion_culpada"] }, titulo: "Los inocentes",

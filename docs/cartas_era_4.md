@@ -61,10 +61,10 @@ Duración: entre 8 y 10 cartas. 35 cartas. Los efectos están en la escala peque
 **Personaje:** Vicepresidente del Consejo de Ministros  
 **Condición:** sorteo con peso 14; exige `sucesor_designado`.
 
-**Carta:** «Su hermano ya recibe embajadores en su despacho y reparte sus propios retratos por las escuelas.»
+**Carta:** «Su hermano ya se sienta en su sillón cuando usted no está. Dice que solo se lo está calentando.»
 
-- **A. En los retratos solo salgo yo** Ejército −5 · Crisis +1
-- **B. Que gobierne él y yo le corrijo** Ejército +5 · Élite −3
+- **A. Mi sillón ya está bastante caliente** Élite +3 · Ejército −4 · Crisis +1
+- **B. Que se vaya acostumbrando** Ejército +4 · Élite −3
 
 ### 7. Los inocentes
 

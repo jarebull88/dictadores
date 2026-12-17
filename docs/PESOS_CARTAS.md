@@ -618,7 +618,7 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - B. Esa deuda no se paga y punto → sube Pueblo +2, Partido +2 · baja Potencias -6 · crisis +1
 
 **El mausoleo** (Vicepresidente del Consejo de Ministros)  
-«El Partido ya diseña su tumba: un cacho de roca gigante que dicen que se parece a usted.»
+«Pensando en la posteridad, el Partido propone que su descanso eterno sea una roca enorme con su nombre.»
 - A. Seré una piedra eterna → sube Partido +4 · baja Pueblo -4 · crisis +2
 - B. Entiérrenme como viví: con humildad → baja Partido -3 · crisis -1
 

@@ -49,7 +49,7 @@ Duración: entre 8 y 10 cartas. 35 cartas. Los efectos están en la escala peque
 **Personaje:** Vicepresidente del Consejo de Ministros  
 **Condición:** sorteo con peso 8.
 
-**Carta:** «El Partido ya diseña su tumba: un cacho de roca gigante que dicen que se parece a usted.»
+**Carta:** «Pensando en la posteridad, el Partido propone que su descanso eterno sea una roca enorme con su nombre.»
 
 - **A. Seré una piedra eterna** Élite +4 · Pueblo −4 · Crisis +2 · Bandera: `mausoleo_construido`
 - **B. Entiérrenme como viví: con humildad** Élite −3 · Crisis −1

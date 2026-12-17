@@ -806,7 +806,7 @@ const CARTAS = [
   {
     id: "mausoleo", era: 4, tipo: "sorteo", peso: 8, titulo: "El mausoleo",
     personaje: "Vicepresidente del Consejo de Ministros",
-    texto: "El Partido ya diseña su tumba: un cacho de roca gigante que dicen que se parece a usted.",
+    texto: "Pensando en la posteridad, el Partido propone que su descanso eterno sea una roca enorme con su nombre.",
     izq: { accion: "Seré una piedra eterna", efectos: { elite: 4, pueblo: -4, crisis: 2 }, banderas: ["base.mausoleo_construido"] },
     der: { accion: "Entiérrenme como viví: con humildad", efectos: { elite: -3, crisis: -1 } }
   },

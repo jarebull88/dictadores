@@ -728,9 +728,9 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - B. Calumnias pagadas por el imperio → sube Partido +3 · baja Potencias -3, Pueblo -1
 
 **La memoria** (Ministra de Educación)  
-«Los nietos de los compañeros de la sierra que encarceló quieren que los libros hablen de ellos.»
-- A. Fueron héroes, aunque se desviaran → sube Pueblo +4 · baja Ejército -4
-- B. Eran contrarrevolucionarios y punto → sube Partido +3 · baja Pueblo -4
+«Los nietos de Motos quieren que los libros de historia hablen de su abuelo.»
+- A. Fue un héroe aunque se desviara → sube Pueblo +4 · baja Partido -3
+- B. Los traidores no tienen capítulo → sube Partido +3 · baja Pueblo -3
 
 **La revuelta** (Ministro del Interior)  
 «Hay una protesta en el paseo marítimo. Nuestros policías vestidos de civil ya están repartiendo palos con discreción.»

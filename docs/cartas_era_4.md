@@ -271,10 +271,10 @@ Duración: entre 8 y 10 cartas. 35 cartas. Los efectos están en la escala peque
 **Personaje:** Ministra de Educación  
 **Condición:** sorteo con peso 10; exige `mota_juzgado`.
 
-**Carta:** «Los nietos de los compañeros de la sierra que encarceló quieren que los libros hablen de ellos.»
+**Carta:** «Los nietos de Motos quieren que los libros de historia hablen de su abuelo.»
 
-- **A. Fueron héroes, aunque se desviaran** Pueblo +4 · Ejército −4
-- **B. Eran contrarrevolucionarios y punto** Élite +3 · Pueblo −4
+- **A. Fue un héroe aunque se desviara** Pueblo +4 · Élite −3
+- **B. Los traidores no tienen capítulo** Élite +3 · Pueblo −3
 
 ### 28. La revuelta
 

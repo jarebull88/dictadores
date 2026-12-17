@@ -807,3 +807,4 @@ Lo que se ha decidido hasta el **10 de octubre de 2026**, agrupado por tema. «V
 - **17 dic — Textos (Jorge):** «El delfín impaciente»: «Su hermano ya se sienta en su sillón cuando usted no está. Dice que solo se lo está calentando.» — «Mi sillón ya está bastante caliente» (Partido +3, Ejército −4, crisis +1) / «Que se vaya acostumbrando» (Ejército +4, Partido −3).
 - **17 dic — Textos (Jorge):** «El mausoleo»: «Pensando en la posteridad, el Partido propone que su descanso eterno sea una roca enorme con su nombre.» (las respuestas, por decidir).
 - **17 dic — Textos (Jorge):** «El mausoleo»: se quedan «Seré una piedra eterna» / «Entiérrenme como viví: con humildad» (ahora sube algo el Pueblo).
+- **17 dic — Textos (Jorge):** «La memoria»: «Los nietos de Motos quieren que los libros de historia hablen de su abuelo.» — «Fue un héroe aunque se desviara» (Pueblo +4, Partido −3) / «Los traidores no tienen capítulo» (Partido +3, Pueblo −3).

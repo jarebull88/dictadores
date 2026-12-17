@@ -410,7 +410,7 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 
 **El servicio militar** (Ministro de las Fuerzas Armadas)  
 «Hermanito, propongo tres años de servicio militar para todos los jóvenes. Les sentará bien el uniforme.»
-- A. Y cuando se aburran que corten caña → sube Partido +3, Ejército +2 · baja Pueblo -5
+- A. Y cuando se aburran que corten caña → sube Partido +4 · baja Ejército -2, Pueblo -4
 - B. Así tendremos soldados para exportar → sube Ejército +6 · baja Pueblo -3, Potencias -2
 
 **La invasión del aliado** (Embajador del bloque oriental)  
@@ -498,11 +498,11 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 **La guerra lejana** (Ministro de las Fuerzas Armadas)  
 «Hermanito, nos piden soldados para una guerra de liberación al otro lado del mar. Los muchachos están listos.»
 - A. Mandemos todos los que hagan falta → sube Ejército +6, Potencias +2 · baja Pueblo -4
-- B. Pocos y que no salga en la prensa → sube Ejército +2 · baja Pueblo -1
+- B. Pocos y que no salga en la prensa → sube Pueblo +1 · baja Ejército -3, Potencias -1
 
 **Diez mil en una embajada** (Ministro del Interior)  
 «Diez mil personas se han metido en una embajada para irse del país. ¿Les abrimos el puerto?»
-- A. Ábranlo y que se lleven a los presos → sube Ejército +3 · baja Potencias -3 · crisis -2
+- A. Ábranlo y que se lleven a los presos → sube Pueblo +3 · baja Potencias -3 · crisis -2
 - B. De aquí no sale ni un barco → sube Ejército +4 · baja Pueblo -4 · crisis +1
 
 **El diálogo con el exilio** (Ministro de Comercio)  
@@ -587,7 +587,7 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 
 **Los que celebran** (Ministro del Interior)  
 «Hay opositores que brindaron por el atentado del avión. Proponemos detenerlos esta misma noche.»
-- A. Que sigan la fiesta en un calabozo → sube Ejército +7 · baja Pueblo -6
+- A. Que sigan la fiesta en un calabozo → sube Ejército +4 · baja Pueblo -5
 - B. Que los vecinos les den la respuesta → sube Partido +4 · baja Pueblo -3
 
 **La investigación** (Ministro del Interior)  

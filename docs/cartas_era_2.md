@@ -249,7 +249,7 @@ Duración: entre 8 y 10 cartas. 34 cartas. Los efectos están en la escala peque
 
 **Carta:** «Hermanito, propongo tres años de servicio militar para todos los jóvenes. Les sentará bien el uniforme.»
 
-- **A. Y cuando se aburran que corten caña** Élite +3 · Ejército +2 · Pueblo −5
+- **A. Y cuando se aburran que corten caña** Élite +4 · Ejército −2 · Pueblo −4
 - **B. Así tendremos soldados para exportar** Ejército +6 · Pueblo −3 · Potencias −2
 
 ### 25. La invasión del aliado

@@ -1651,14 +1651,14 @@ const CARTAS = [
     personaje: "Ministro de las Fuerzas Armadas",
     texto: "Hermanito, nos piden soldados para una guerra de liberación al otro lado del mar. Los muchachos están listos.",
     izq: { accion: "Mandemos todos los que hagan falta", efectos: { ejercito: 6, potencias: 2, pueblo: -4 } },
-    der: { accion: "Pocos y que no salga en la prensa", efectos: { ejercito: 2, pueblo: -1 } }
+    der: { accion: "Pocos y que no salga en la prensa", efectos: { ejercito: -3, pueblo: 1, potencias: -1 } }
   },
   {
     // 23 oct, Jorge: la embajada asaltada y el éxodo del Mariel (1980)
     id: "diez_mil_embajada", era: 3, tipo: "sorteo", peso: 10, cond: { turnoMin: 4 }, titulo: "Diez mil en una embajada",
     personaje: "Ministro del Interior",
     texto: "Diez mil personas se han metido en una embajada para irse del país. ¿Les abrimos el puerto?",
-    izq: { accion: "Ábranlo y que se lleven a los presos", efectos: { ejercito: 3, potencias: -3, crisis: -2 } },   // 30 nov, Jorge: el éxodo de 1980; el giro es mandar en los barcos a presos y locos,
+    izq: { accion: "Ábranlo y que se lleven a los presos", efectos: { pueblo: 3, potencias: -3, crisis: -2 } },   // 30 nov, Jorge: el éxodo de 1980; el giro es mandar en los barcos a presos y locos,
     der: { accion: "De aquí no sale ni un barco", efectos: { ejercito: 4, pueblo: -4, crisis: 1 } }
   },
   {
@@ -1865,7 +1865,7 @@ const CARTAS = [
     id: "servicio_militar", era: 2, tipo: "sorteo", peso: 10, titulo: "El servicio militar",
     personaje: "Ministro de las Fuerzas Armadas",
     texto: "Hermanito, propongo tres años de servicio militar para todos los jóvenes. Les sentará bien el uniforme.",
-    izq: { accion: "Y cuando se aburran que corten caña", efectos: { elite: 3, ejercito: 2, pueblo: -5 } },
+    izq: { accion: "Y cuando se aburran que corten caña", efectos: { elite: 4, ejercito: -2, pueblo: -4 } },
     der: { accion: "Así tendremos soldados para exportar", efectos: { ejercito: 6, pueblo: -3, potencias: -2 } }
   },
   {
@@ -1932,7 +1932,7 @@ const CARTAS = [
     id: "los_que_celebran", era: 3, tipo: "cola", titulo: "Los que celebran",
     personaje: "Ministro del Interior",
     texto: "Hay opositores que brindaron por el atentado del avión. Proponemos detenerlos esta misma noche.",
-    izq: { accion: "Que sigan la fiesta en un calabozo", efectos: { ejercito: 7, pueblo: -6 }, banderas: ["base.oposicion_culpada"] },
+    izq: { accion: "Que sigan la fiesta en un calabozo", efectos: { ejercito: 4, pueblo: -5 }, banderas: ["base.oposicion_culpada"] },
     der: { accion: "Que los vecinos les den la respuesta", efectos: { elite: 4, pueblo: -3 } }
   },
   {

@@ -72,7 +72,7 @@ Duración: entre 8 y 10 cartas. 26 cartas. Los efectos están en la escala peque
 **Carta:** «Hermanito, nos piden soldados para una guerra de liberación al otro lado del mar. Los muchachos están listos.»
 
 - **A. Mandemos todos los que hagan falta** Ejército +6 · Potencias +2 · Pueblo −4
-- **B. Pocos y que no salga en la prensa** Ejército +2 · Pueblo −1
+- **B. Pocos y que no salga en la prensa** Ejército −3 · Pueblo +1 · Potencias −1
 
 ### 8. Diez mil en una embajada
 
@@ -81,7 +81,7 @@ Duración: entre 8 y 10 cartas. 26 cartas. Los efectos están en la escala peque
 
 **Carta:** «Diez mil personas se han metido en una embajada para irse del país. ¿Les abrimos el puerto?»
 
-- **A. Ábranlo y que se lleven a los presos** Ejército +3 · Potencias −3 · Crisis −2
+- **A. Ábranlo y que se lleven a los presos** Pueblo +3 · Potencias −3 · Crisis −2
 - **B. De aquí no sale ni un barco** Ejército +4 · Pueblo −4 · Crisis +1
 
 ### 9. El diálogo con el exilio
@@ -257,7 +257,7 @@ Duración: entre 8 y 10 cartas. 26 cartas. Los efectos están en la escala peque
 
 **Carta:** «Hay opositores que brindaron por el atentado del avión. Proponemos detenerlos esta misma noche.»
 
-- **A. Que sigan la fiesta en un calabozo** Ejército +7 · Pueblo −6 · Bandera: `oposicion_culpada`
+- **A. Que sigan la fiesta en un calabozo** Ejército +4 · Pueblo −5 · Bandera: `oposicion_culpada`
 - **B. Que los vecinos les den la respuesta** Élite +4 · Pueblo −3
 
 **Consecuencia futura de `oposicion_culpada`:** La oposición recuerda al acusado injusto.

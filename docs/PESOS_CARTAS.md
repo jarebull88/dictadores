@@ -468,7 +468,7 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 **La Constitución** (Vicepresidente del Consejo de Ministros)  
 «Ya está lista la nueva Constitución que encargó. Dice que el Partido lo dirige todo. Falta que el Pueblo la vote.»
 - A. Espero mínimo un 97 % de entusiasmo → sube Partido +5 · baja Pueblo -2
-- B. ¿Para qué votar si ya está escrita? → sube Partido +3 · baja Pueblo -4
+- B. ¿Para qué votar si ya está escrita? → sube Ejército +2, Partido +1 · baja Pueblo -4
 
 **El mercado del bloque** (Embajador del bloque oriental)  
 «Le invitamos a nuestro mercado común. Azúcar a cambio de petróleo, a precio de amigo.»
@@ -588,7 +588,7 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 **Los que celebran** (Ministro del Interior)  
 «Hay opositores que brindaron por el atentado del avión. Proponemos detenerlos esta misma noche.»
 - A. Que sigan la fiesta en un calabozo → sube Ejército +4 · baja Pueblo -5
-- B. Que los vecinos les den la respuesta → sube Partido +4 · baja Pueblo -3
+- B. Que los vecinos les den la respuesta → sube Partido +3 · baja Pueblo -4
 
 **La investigación** (Ministro del Interior)  
 «Los acusados del atentado lo niegan todo. A uno de ellos lo enterraron hace dos años.»
@@ -654,8 +654,8 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 
 **El plebiscito** (Vicepresidente del Consejo de Ministros)  
 «Unos opositores han juntado once mil firmas para pedir elecciones libres. Por desgracia la Constitución lo permite.»
-- A. OK, guarden esas firmas en un cajón → sube Partido +3 · baja Pueblo -2
-- B. Que el 99 % firme lo contrario → sube Partido +5 · baja Pueblo -4
+- A. OK, guarden esas firmas en un cajón → sube Partido +1 · baja Pueblo -1, Potencias -1
+- B. Que el 99 % firme lo contrario → sube Partido +4 · baja Pueblo -4
 
 **El escrutinio** (Vicepresidente del Consejo de Ministros)  
 «Ha ganado el «Sí» a las elecciones libres, pero el resultado aún no es oficial.»

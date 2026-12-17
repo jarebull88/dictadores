@@ -540,7 +540,7 @@ const CARTAS = [
     personaje: "Vicepresidente del Consejo de Ministros",
     texto: "Ya está lista la nueva Constitución que encargó. Dice que el Partido lo dirige todo. Falta que el Pueblo la vote.",
     izq: { accion: "Espero mínimo un 97 % de entusiasmo", efectos: { elite: 5, pueblo: -2 } },
-    der: { accion: "¿Para qué votar si ya está escrita?", efectos: { elite: 3, pueblo: -4 } }
+    der: { accion: "¿Para qué votar si ya está escrita?", efectos: { ejercito: 2, elite: 1, pueblo: -4 } }
   },
   {
     id: "mercado_oriental", era: 3, tipo: "sorteo", peso: 14, titulo: "El mercado del bloque",
@@ -931,7 +931,7 @@ const CARTAS = [
     personaje: "Ministro del Interior",
     texto: "Hay opositores que brindaron por el atentado del avión. Proponemos detenerlos esta misma noche.",
     izq: { accion: "Que sigan la fiesta en un calabozo", efectos: { ejercito: 4, pueblo: -5 }, banderas: ["base.oposicion_culpada"] },
-    der: { accion: "Que los vecinos les den la respuesta", efectos: { elite: 4, pueblo: -3 } }
+    der: { accion: "Que los vecinos les den la respuesta", efectos: { elite: 3, pueblo: -4 } }
   },
   {
     id: "la_investigacion", era: 3, tipo: "cola", obsoleta: true,   // 30 nov, Jorge: fuera (poco fiel: los autores se supieron desde el principio)
@@ -1033,8 +1033,8 @@ const CARTAS = [
     id: "el_plebiscito", era: 4, tipo: "sorteo", peso: 10, titulo: "El plebiscito",
     personaje: "Vicepresidente del Consejo de Ministros",
     texto: "Unos opositores han juntado once mil firmas para pedir elecciones libres. Por desgracia la Constitución lo permite.",
-    izq: { accion: "OK, guarden esas firmas en un cajón", efectos: { elite: 3, pueblo: -2 } },
-    der: { accion: "Que el 99 % firme lo contrario", efectos: { elite: 5, pueblo: -4 } }
+    izq: { accion: "OK, guarden esas firmas en un cajón", efectos: { elite: 1, pueblo: -1, potencias: -1 } },
+    der: { accion: "Que el 99 % firme lo contrario", efectos: { elite: 4, pueblo: -4 } }
   },
   {
     id: "el_escrutinio", era: 4, tipo: "cola", obsoleta: true,   // 2 dic, Jorge: fuera (repetía la lista única de la era 3)

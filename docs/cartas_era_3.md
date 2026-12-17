@@ -12,7 +12,7 @@ Duración: entre 8 y 10 cartas. 26 cartas. Los efectos están en la escala peque
 **Carta:** «Ya está lista la nueva Constitución que encargó. Dice que el Partido lo dirige todo. Falta que el Pueblo la vote.»
 
 - **A. Espero mínimo un 97 % de entusiasmo** Élite +5 · Pueblo −2
-- **B. ¿Para qué votar si ya está escrita?** Élite +3 · Pueblo −4
+- **B. ¿Para qué votar si ya está escrita?** Ejército +2 · Élite +1 · Pueblo −4
 
 ### 2. El mercado del bloque
 
@@ -258,7 +258,7 @@ Duración: entre 8 y 10 cartas. 26 cartas. Los efectos están en la escala peque
 **Carta:** «Hay opositores que brindaron por el atentado del avión. Proponemos detenerlos esta misma noche.»
 
 - **A. Que sigan la fiesta en un calabozo** Ejército +4 · Pueblo −5 · Bandera: `oposicion_culpada`
-- **B. Que los vecinos les den la respuesta** Élite +4 · Pueblo −3
+- **B. Que los vecinos les den la respuesta** Élite +3 · Pueblo −4
 
 **Consecuencia futura de `oposicion_culpada`:** La oposición recuerda al acusado injusto.
 

@@ -123,8 +123,8 @@ Duración: entre 8 y 10 cartas. 35 cartas. Los efectos están en la escala peque
 
 **Carta:** «Unos opositores han juntado once mil firmas para pedir elecciones libres. Por desgracia la Constitución lo permite.»
 
-- **A. OK, guarden esas firmas en un cajón** Élite +3 · Pueblo −2
-- **B. Que el 99 % firme lo contrario** Élite +5 · Pueblo −4
+- **A. OK, guarden esas firmas en un cajón** Élite +1 · Pueblo −1 · Potencias −1
+- **B. Que el 99 % firme lo contrario** Élite +4 · Pueblo −4
 
 ### 13. El escrutinio
 

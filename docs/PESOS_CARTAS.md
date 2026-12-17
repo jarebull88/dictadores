@@ -769,5 +769,5 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 
 **El parte médico** (Vicepresidente del Consejo de Ministros)  
 «Los médicos ordenan reposo absoluto. Alguien tiene que firmar los decretos mientras se recupera.»
-- A. Firmaré los decretos desde la cama → baja Partido -5 · crisis +2
-- B. Que firme el Consejo de Ministros → sube Partido +5
+- A. Firmaré los decretos desde la cama → baja Partido -4 · crisis +2
+- B. Que firme mi hermano de momento → sube Ejército +4 · baja Partido -2

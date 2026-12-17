@@ -55,7 +55,7 @@ Cada decisión puede dejar una bandera; las cartas posteriores se activan al ten
 | `recuento` | El escrutinio (B) | — | — |
 | `reforma_agraria` | La tierra (A); La tierra (B) | Los que se marchan; El hambre | Escasez de alimentos dos años después. (era 2) |
 | `sindicato_libre` | — | — | Los sindicatos libres quieren elegir a sus dirigentes sin el Partido. (era 1) |
-| `sucesor_designado` | La sucesión (A) | El delfín impaciente | El sucesor empieza a hacerse notar. (era 4) |
+| `sucesor_designado` | La sucesión (A); El parte médico (B) | El delfín impaciente | El sucesor empieza a hacerse notar. (era 4) |
 | `ultimas_apagon` | Últimas palabras (B) | — | — |
 | `ultimas_eterno` | Últimas palabras (A) | — | — |
 | `viejos_oficiales` | Los oficiales de antes (B) | El club de ajedrez | Conspiración de oficiales retirados. (era 2) |

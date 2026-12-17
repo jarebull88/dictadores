@@ -673,9 +673,9 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - B. Ya me buscaré un amigo con dólares → sube Potencias +3 · baja Partido -2
 
 **Las memorias** (Ministra de Cultura)  
-«Una editorial extranjera quiere publicar sus memorias. Piden cien horas de entrevista con usted.»
-- A. El mundo merece conocerme → sube Potencias +3, Partido +2
-- B. No tengo tiempo, hay que gobernar → baja Partido -2
+«Un periodista extranjero quiere publicar sus memorias. Asegura que con cien horas de entrevista le basta.»
+- A. El mundo merece conocerme → sube Potencias +3, Pueblo +1 · baja Partido -2
+- B. Mi vida ya está en los libros → sube Partido +3 · baja Potencias -2
 
 **Los Juegos** (Vicepresidente del Consejo de Ministros)  
 «Hay hambre y apagones, pero unos Juegos bien organizados le dirán al mundo que aquí todo va de maravilla.»

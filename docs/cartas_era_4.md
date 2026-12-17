@@ -161,10 +161,10 @@ Duración: entre 8 y 10 cartas. 35 cartas. Los efectos están en la escala peque
 **Personaje:** Ministra de Cultura  
 **Condición:** sorteo con peso 10.
 
-**Carta:** «Una editorial extranjera quiere publicar sus memorias. Piden cien horas de entrevista con usted.»
+**Carta:** «Un periodista extranjero quiere publicar sus memorias. Asegura que con cien horas de entrevista le basta.»
 
-- **A. El mundo merece conocerme** Potencias +3 · Élite +2
-- **B. No tengo tiempo, hay que gobernar** Élite −2
+- **A. El mundo merece conocerme** Potencias +3 · Pueblo +1 · Élite −2
+- **B. Mi vida ya está en los libros** Élite +3 · Potencias −2
 
 ### 17. Los Juegos
 

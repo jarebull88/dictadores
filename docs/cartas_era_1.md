@@ -292,8 +292,6 @@ Duración: entre 10 y 12 cartas. 57 cartas. Los efectos están en la escala pequ
 
 **Consecuencia futura de `censura_previa`:** Aparecen el periodista oficial y los rumores.
 
-**Consecuencia futura de `critica_abierta`:** Depuración de críticos.
-
 ### 26. Los oficiales de antes
 
 **Personaje:** Ministro de las Fuerzas Armadas  

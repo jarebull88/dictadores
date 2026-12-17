@@ -9,11 +9,11 @@ Cada decisión puede dejar una bandera; las cartas posteriores se activan al ten
 | `accidente_cienfuegos` | El avión de Milfuegos (A); El avión de Milfuegos (B) | Las flores en el mar | El Pueblo no olvida el accidente de Milfuegos. (era 2) |
 | `alineado_bloque_oriental` | El visitante del bloque oriental (A) | — | El aliado exige concesiones y armamento. (era 1) |
 | `atentado_investigado` | El atentado (B) | Los cinco | Tus agentes en el exilio corren peligro. (era 4) |
-| `campos_trabajo` | Los campos de trabajo (A) | Una carta con firmas | Intelectuales denuncian los campos de trabajo. (era 3) |
+| `campos_trabajo` | Los campos de trabajo (A) | Una carta con firmas | — |
 | `censura_previa` | Los periódicos (A); Las mil flores (A) | El periodista oficial | Aparecen el periodista oficial y los rumores. (era 2) |
 | `comites_vigilancia` | Los ojos del barrio (B) | Denuncias falsas | Denuncias falsas entre vecinos. (era 2) |
 | `compensaciones` | Las refinerías (B) | La deuda llama; El acreedor pide favores | Una deuda que alimenta una carta de crisis. (era 2) |
-| `critica_abierta` | Las mil flores (B) | Una carta con firmas | Depuración de críticos. (era 3) |
+| `critica_abierta` | Las mil flores (B) | Una carta con firmas | — |
 | `criticos_detenidos` | La lista (B) | Denuncias falsas; Los presos en la agenda | Presos políticos que pesan en tus relaciones exteriores. (era 3) |
 | `culto_iniciado` | El retrato (A) | — | — |
 | `denuncias_todas` | Denuncias falsas (A) | — | — |

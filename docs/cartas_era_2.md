@@ -351,5 +351,3 @@ Duración: entre 8 y 10 cartas. 34 cartas. Los efectos están en la escala peque
 
 - **A. Las Unidades de Mucho Amor Patrio** Ejército +4 · Élite +2 · Pueblo −6 · Bandera: `campos_trabajo`
 - **B. Que lleven el pelo como quieran** Pueblo +4 · Ejército −4
-
-**Consecuencia futura de `campos_trabajo`:** Intelectuales denuncian los campos de trabajo.

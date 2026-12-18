@@ -919,8 +919,32 @@ const CARTAS = [
     izq: { accion: "Encantado, llevaré los puros", efectos: { potencias: 6 } },
     der: { accion: "Imposible, tengo mucho que dirigir", efectos: { potencias: -5 } }
   },
+  // 18 dic, Jorge: «trama en negativo» de los atentados. Un aviso antes de cada uno; si pagas, el atentado no ocurre y llega una nota.
+  // Si evitas los dos (`base.avion_evitado` y `base.hoteles_evitado`), logro (por montar: Programación y Coleccionables).
   {
-    id: "el_atentado", era: 3, tipo: "ancla", ventana: [5, 7], titulo: "El atentado",
+    id: "aviso_avion", era: 3, tipo: "ancla", ventana: [2, 4], titulo: "El exiliado arrepentido",
+    personaje: "Ministro del Interior",
+    texto: "Un exiliado arrepentido dice que preparan algo contra nuestros aviones. Pide dinero por los detalles.",
+    izq: { accion: "Páguenle lo que pida", efectos: { ejercito: 3, elite: -3 }, banderas: ["base.avion_evitado"], encolar: [{ carta: "nota_avion_evitado", min: 1, max: 1 }] },
+    der: { accion: "Será otro estafador", efectos: { elite: 3, ejercito: -3 } }
+  },
+  {
+    id: "nota_avion_evitado", tipo: "aviso", enlace: true, titulo: "El avión (evitado)",
+    texto: "Detuvimos a dos hombres con una bomba en el aeropuerto. Nadie lo sabrá nunca."
+  },
+  {
+    id: "aviso_hoteles", era: 4, tipo: "ancla", ventana: [2, 4], titulo: "Los rumores de bombas",
+    personaje: "Ministro del Interior",
+    texto: "Hay rumores de bombas en los hoteles de turistas. Nuestros agentes necesitan refuerzos para evitarlo.",
+    izq: { accion: "Denles lo que necesiten", efectos: { ejercito: 4, pueblo: -3 }, banderas: ["base.hoteles_evitado"], encolar: [{ carta: "nota_hoteles_evitado", min: 1, max: 1 }] },
+    der: { accion: "No hay dinero para tantos espías", efectos: { pueblo: 3, ejercito: -4 } }
+  },
+  {
+    id: "nota_hoteles_evitado", tipo: "aviso", enlace: true, titulo: "Los hoteles (evitado)",
+    texto: "Esos turistas nunca sabrán lo cerca que estuvieron."
+  },
+  {
+    id: "el_atentado", era: 3, tipo: "ancla", ventana: [5, 7], cond: { sin: ["base.avion_evitado"] }, titulo: "El atentado",
     personaje: "Ministro del Interior",
     texto: "Los terroristas del exilio han volado uno de nuestros aviones con setenta y tres pasajeros.",
     izq: { accion: "Un funeral que los haga temblar", efectos: { pueblo: 4, elite: 2 }, encolar: [{ carta: "los_que_celebran", min: 1, max: 2 }] },
@@ -1001,7 +1025,7 @@ const CARTAS = [
     der: { accion: "Pruebas fabricadas por su espionaje", efectos: { potencias: -5, ejercito: 4, pueblo: -3 } }
   },
   {
-    id: "bombas_hoteles", era: 4, tipo: "sorteo", peso: 10, titulo: "Las bombas de los hoteles",
+    id: "bombas_hoteles", era: 4, tipo: "ancla", ventana: [5, 7], cond: { sin: ["base.hoteles_evitado"] }, titulo: "Las bombas de los hoteles",
     personaje: "Ministro del Interior",
     texto: "Han estallado bombas en tres hoteles. El detenido dice que le pagaban desde el exilio.",
     izq: { accion: "Que los turistas no se enteren", efectos: { ejercito: 3, potencias: 3, pueblo: -2 } },

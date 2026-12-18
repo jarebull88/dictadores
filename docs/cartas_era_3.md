@@ -2,7 +2,7 @@
 
 <!-- Generado por tools/exportar_docs.js a partir de src/datos.js. No lo edites a mano: cambia los datos y ejecuta «npm run docs». -->
 
-Duración: entre 8 y 10 cartas. 26 cartas. Los efectos están en la escala pequeña de los datos; el juego los multiplica por Pueblo ×2.2, Ejército ×3.5, Élite ×2.7, Potencias ×2.5 y, en esta era, por 1.7.
+Duración: entre 8 y 10 cartas. 27 cartas. Los efectos están en la escala pequeña de los datos; el juego los multiplica por Pueblo ×2.2, Ejército ×3.5, Élite ×2.7, Potencias ×2.5 y, en esta era, por 1.7.
 
 ### 1. La Constitución
 
@@ -238,7 +238,17 @@ Duración: entre 8 y 10 cartas. 26 cartas. Los efectos están en la escala peque
 - **A. Encantado, llevaré los puros** Potencias +6
 - **B. Imposible, tengo mucho que dirigir** Potencias −5
 
-### 24. El atentado
+### 24. El exiliado arrepentido
+
+**Personaje:** Ministro del Interior  
+**Condición:** ancla de los años 2 a 4 de su era.
+
+**Carta:** «Un exiliado arrepentido dice que preparan algo contra nuestros aviones. Pide dinero por los detalles.»
+
+- **A. Páguenle lo que pida** Ejército +3 · Élite −3 · Bandera: `avion_evitado` · Encola: `nota_avion_evitado` en 1 años
+- **B. Será otro estafador** Élite +3 · Ejército −3
+
+### 25. El atentado
 
 **Personaje:** Ministro del Interior  
 **Condición:** ancla de los años 5 a 7 de su era.
@@ -250,7 +260,7 @@ Duración: entre 8 y 10 cartas. 26 cartas. Los efectos están en la escala peque
 
 **Consecuencia futura de `atentado_investigado`:** Tus agentes en el exilio corren peligro.
 
-### 25. Los que celebran
+### 26. Los que celebran
 
 **Personaje:** Ministro del Interior  
 **Condición:** carta de cola: solo sale si una decisión anterior la encola.
@@ -262,7 +272,7 @@ Duración: entre 8 y 10 cartas. 26 cartas. Los efectos están en la escala peque
 
 **Consecuencia futura de `oposicion_culpada`:** La oposición recuerda al acusado injusto.
 
-### 26. La investigación
+### 27. La investigación
 
 **Personaje:** Ministro del Interior  
 **Condición:** carta de cola: solo sale si una decisión anterior la encola.

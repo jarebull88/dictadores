@@ -2,7 +2,7 @@
 
 <!-- Generado por tools/exportar_docs.js a partir de src/datos.js. No lo edites a mano: cambia los datos y ejecuta «npm run docs». -->
 
-Duración: entre 10 y 12 cartas. 57 cartas. Los efectos están en la escala pequeña de los datos; el juego los multiplica por Pueblo ×2.2, Ejército ×3.5, Élite ×2.7, Potencias ×2.5 y, en esta era, por 1.3.
+Duración: entre 10 y 12 cartas. 59 cartas. Los efectos están en la escala pequeña de los datos; el juego los multiplica por Pueblo ×2.2, Ejército ×3.5, Élite ×2.7, Potencias ×2.5 y, en esta era, por 1.3.
 
 ### 1. La casa vacía
 
@@ -635,3 +635,23 @@ Duración: entre 10 y 12 cartas. 57 cartas. Los efectos están en la escala pequ
 - **B. Por la puerta de atrás** Potencias +4 · Élite −5 · Pueblo +3 · Crisis +1 · Bandera: `deuda_externa`
 
 **Consecuencia futura de `deuda_externa`:** El acreedor empieza a pedir favores.
+
+### 58. El avión (evitado)
+
+**Personaje:** undefined  
+**Condición:** sorteo con peso undefined.
+
+**Carta:** «Detuvimos a dos hombres con una bomba en el aeropuerto. Nadie lo sabrá nunca.»
+
+- **A. (sin respuestas: se desliza)** 
+- **B. (sin respuestas: se desliza)** 
+
+### 59. Los hoteles (evitado)
+
+**Personaje:** undefined  
+**Condición:** sorteo con peso undefined.
+
+**Carta:** «Esos turistas nunca sabrán lo cerca que estuvieron.»
+
+- **A. (sin respuestas: se desliza)** 
+- **B. (sin respuestas: se desliza)** 

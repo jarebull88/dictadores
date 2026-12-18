@@ -9,6 +9,7 @@ Cada decisión puede dejar una bandera; las cartas posteriores se activan al ten
 | `accidente_cienfuegos` | El avión de Milfuegos (A); El avión de Milfuegos (B) | Las flores en el mar | El Pueblo no olvida el accidente de Milfuegos. (era 2) |
 | `alineado_bloque_oriental` | El visitante del bloque oriental (A) | — | El aliado exige concesiones y armamento. (era 1) |
 | `atentado_investigado` | El atentado (B) | Los cinco | Tus agentes en el exilio corren peligro. (era 4) |
+| `avion_evitado` | El exiliado arrepentido (A) | — | — |
 | `campos_trabajo` | Los campos de trabajo (A) | Una carta con firmas | — |
 | `censura_previa` | Los periódicos (A); Las mil flores (A) | El periodista oficial | Aparecen el periodista oficial y los rumores. (era 2) |
 | `comites_vigilancia` | Los ojos del barrio (B) | Denuncias falsas | Denuncias falsas entre vecinos. (era 2) |
@@ -31,6 +32,7 @@ Cada decisión puede dejar una bandera; las cartas posteriores se activan al ten
 | `exodo_elite` | Los que se marchan (A) | Faltan técnicos | Faltan técnicos y gestores. (era 2) |
 | `ferro_martir` | La guerrilla perdida (B) | — | — |
 | `frontera_cerrada` | Los que se marchan (B); El puerto abierto (A) | — | Intentos de fuga. (era 2) |
+| `hoteles_evitado` | Los rumores de bombas (A) | — | — |
 | `huelga_reprimida` | — | — | Malestar en las universidades. (era 2) |
 | `jefe_poderoso` | El jefe pide más (A) | El jefe insaciable | El Ministro del Interior pide cada vez más poder. (era 3) |
 | `juicios_publicos` | La casa vacía (A) | Las potencias se enfadan; Faltan técnicos | Las potencias endurecen su postura ante el régimen. (era 2) |

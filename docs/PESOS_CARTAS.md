@@ -291,6 +291,16 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - A. Una libreta por familia → sube Partido +5 · baja Potencias -4, Pueblo -3 · crisis -1
 - B. Por la puerta de atrás → sube Potencias +4, Pueblo +3 · baja Partido -5 · crisis +1
 
+**El avión (evitado)** (undefined; segundo paso)  
+«Detuvimos a dos hombres con una bomba en el aeropuerto. Nadie lo sabrá nunca.»
+- A. (sin respuestas: se desliza) → nada
+- B. (sin respuestas: se desliza) → nada
+
+**Los hoteles (evitado)** (undefined; segundo paso)  
+«Esos turistas nunca sabrán lo cerca que estuvieron.»
+- A. (sin respuestas: se desliza) → nada
+- B. (sin respuestas: se desliza) → nada
+
 ## Era 2 · La Purga
 
 **El aniversario** (Ministro de las Fuerzas Armadas)  
@@ -580,6 +590,11 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - A. Encantado, llevaré los puros → sube Potencias +6
 - B. Imposible, tengo mucho que dirigir → baja Potencias -5
 
+**El exiliado arrepentido** (Ministro del Interior)  
+«Un exiliado arrepentido dice que preparan algo contra nuestros aviones. Pide dinero por los detalles.»
+- A. Páguenle lo que pida → sube Ejército +3 · baja Partido -3
+- B. Será otro estafador → sube Partido +3 · baja Ejército -3
+
 **El atentado** (Ministro del Interior)  
 «Los terroristas del exilio han volado uno de nuestros aviones con setenta y tres pasajeros.»
 - A. Un funeral que los haga temblar → sube Pueblo +4, Partido +2
@@ -621,6 +636,11 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 «Pensando en la posteridad, el Partido propone que su descanso eterno sea una roca enorme con su nombre.»
 - A. Seré una piedra eterna → sube Partido +4 · baja Pueblo -4 · crisis +2
 - B. Entiérrenme como viví: con humildad → sube Pueblo +2 · baja Partido -3 · crisis -1
+
+**Los rumores de bombas** (Ministro del Interior)  
+«Hay rumores de bombas en los hoteles de turistas. Nuestros agentes necesitan refuerzos para evitarlo.»
+- A. Denles lo que necesiten → sube Ejército +4 · baja Pueblo -3
+- B. No hay dinero para tantos espías → sube Pueblo +3 · baja Ejército -4
 
 **El delfín impaciente** (Vicepresidente del Consejo de Ministros)  
 «Su hermano ya se sienta en su sillón cuando usted no está. Dice que solo se lo está calentando.»

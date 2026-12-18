@@ -1996,6 +1996,14 @@ const CARTAS = [
     izq: { accion: "Prohíbanla, por respeto", efectos: { elite: 5, pueblo: -5 } },
     der: { accion: "Háganle una estatua", efectos: { pueblo: 5, elite: -5 } }
   },
+  // 18 dic, Jorge: trama de la vaca en tres eras: el plan (era 2) → el récord (era 3, recompensa) → la clonación (era 4, recompensa)
+  {
+    id: "vaca_perfecta", era: 2, tipo: "sorteo", peso: 14, titulo: "La vaca perfecta",
+    personaje: "Ministro de Trabajo",
+    texto: "Los genetistas dicen que cruzando nuestras vacas con las del norte el país nadará en leche.",
+    izq: { accion: "Yo mismo elegiré los toros", efectos: { pueblo: 3, elite: 3 }, banderas: ["base.vaca_plan"] },
+    der: { accion: "No jueguen con la naturaleza", efectos: { elite: -3 } }
+  },
   {
     id: "flores_mar", era: 2, tipo: "sorteo", obsoleta: true, peso: 0, cond: { requiere: ["base.accidente_cienfuegos"] }, titulo: "Las flores en el mar",
     personaje: "Ministro del Interior",

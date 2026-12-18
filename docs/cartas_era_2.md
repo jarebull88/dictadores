@@ -2,7 +2,7 @@
 
 <!-- Generado por tools/exportar_docs.js a partir de src/datos.js. No lo edites a mano: cambia los datos y ejecuta «npm run docs». -->
 
-Duración: entre 8 y 10 cartas. 34 cartas. Los efectos están en la escala pequeña de los datos; el juego los multiplica por Pueblo ×2.2, Ejército ×3.5, Élite ×2.7, Potencias ×2.5 y, en esta era, por 1.35.
+Duración: entre 8 y 10 cartas. 35 cartas. Los efectos están en la escala pequeña de los datos; el juego los multiplica por Pueblo ×2.2, Ejército ×3.5, Élite ×2.7, Potencias ×2.5 y, en esta era, por 1.35.
 
 ### 1. El aniversario
 
@@ -332,7 +332,17 @@ Duración: entre 8 y 10 cartas. 34 cartas. Los efectos están en la escala peque
 - **A. Prohíbanla, por respeto** Élite +5 · Pueblo −5
 - **B. Háganle una estatua** Pueblo +5 · Élite −5
 
-### 33. Las flores en el mar
+### 33. La vaca perfecta
+
+**Personaje:** Ministro de Trabajo  
+**Condición:** sorteo con peso 14.
+
+**Carta:** «Los genetistas dicen que cruzando nuestras vacas con las del norte el país nadará en leche.»
+
+- **A. Yo mismo elegiré los toros** Pueblo +3 · Élite +3 · Bandera: `vaca_plan`
+- **B. No jueguen con la naturaleza** Élite −3
+
+### 34. Las flores en el mar
 
 **Personaje:** Ministro del Interior  
 **Condición:** sorteo con peso 0; exige `accidente_cienfuegos`.
@@ -342,7 +352,7 @@ Duración: entre 8 y 10 cartas. 34 cartas. Los efectos están en la escala peque
 - **A. Que se olvide sin acto oficial** Pueblo +3 · Élite −4
 - **B. Encabezaré yo los homenajes** Élite +4 · Pueblo −3
 
-### 34. Los campos de trabajo
+### 35. Los campos de trabajo
 
 **Personaje:** Ministro de las Fuerzas Armadas  
 **Condición:** sorteo con peso 14.

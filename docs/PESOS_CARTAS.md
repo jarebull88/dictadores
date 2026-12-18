@@ -463,6 +463,11 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - A. Prohíbanla, por respeto → sube Partido +5 · baja Pueblo -5
 - B. Háganle una estatua → sube Pueblo +5 · baja Partido -5
 
+**La vaca perfecta** (Ministro de Trabajo)  
+«Los genetistas dicen que cruzando nuestras vacas con las del norte el país nadará en leche.»
+- A. Yo mismo elegiré los toros → sube Pueblo +3, Partido +3
+- B. No jueguen con la naturaleza → baja Partido -3
+
 **Las flores en el mar** (Ministro del Interior)  
 «El Pueblo sigue tirando flores al mar por Milfuegos. Muchos aún preguntan qué pasó.»
 - A. Que se olvide sin acto oficial → sube Pueblo +3 · baja Partido -4

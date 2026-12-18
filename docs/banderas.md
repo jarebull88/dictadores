@@ -60,5 +60,6 @@ Cada decisión puede dejar una bandera; las cartas posteriores se activan al ten
 | `sucesor_designado` | La sucesión (A); El parte médico (B) | El delfín impaciente | El sucesor empieza a hacerse notar. (era 4) |
 | `ultimas_apagon` | Últimas palabras (B) | — | — |
 | `ultimas_eterno` | Últimas palabras (A) | — | — |
-| `vaca_plan` | La vaca perfecta (A) | — | — |
+| `vaca_plan` | La vaca perfecta (A) | La vaca del récord | — |
+| `vaca_record` | La vaca del récord (A) | — | — |
 | `viejos_oficiales` | Los oficiales de antes (B) | El club de ajedrez | Conspiración de oficiales retirados. (era 2) |

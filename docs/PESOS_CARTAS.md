@@ -490,6 +490,11 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - A. Todo el azúcar es para ustedes → sube Potencias +6 · baja Partido -2
 - B. Venderemos también a otros países → sube Potencias +2, Pueblo +2
 
+**La vaca del récord** (Ministro de Trabajo)  
+«¡Hay una vaca del programa que da más leche que ninguna en el mundo! Los del libro de récords podrían certificarlo.»
+- A. Que vengan los del libro de récords → sube Partido +4, Potencias +2
+- B. Callen que se nos sala la vaca → sube Pueblo +2 · baja Partido -2
+
 **Elecciones controladas** (Vicepresidente del Consejo de Ministros)  
 «Se acercan las elecciones que prometimos. Para la comodidad del votante proponemos una lista única.»
 - A. Una sola casilla y bien grande → sube Partido +5 · baja Pueblo -3

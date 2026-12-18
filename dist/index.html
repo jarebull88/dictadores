@@ -1552,6 +1552,14 @@ const CARTAS = [
     der: { accion: "Venderemos también a otros países", efectos: { potencias: 2, pueblo: 2 }, banderas: ["base.mercado_diversificado"] }
   },
   {
+    // 18 dic, Jorge: trama de la vaca, paso 2 (Ubre Blanca, 1982). Récord → recompensa (bandera `base.vaca_record`; la pone en el juego Coleccionables)
+    id: "ubre_blanca", era: 3, tipo: "sorteo", peso: 14, cond: { requiere: ["base.vaca_plan"] }, titulo: "La vaca del récord",
+    personaje: "Ministro de Trabajo",
+    texto: "¡Hay una vaca del programa que da más leche que ninguna en el mundo! Los del libro de récords podrían certificarlo.",
+    izq: { accion: "Que vengan los del libro de récords", efectos: { elite: 4, potencias: 2 }, banderas: ["base.vaca_record"] },
+    der: { accion: "Callen que se nos sala la vaca", efectos: { pueblo: 2, elite: -2 } }
+  },
+  {
     id: "elecciones_controladas", era: 3, tipo: "sorteo", peso: 14, cond: { requiere: ["base.elecciones_prometidas"] }, titulo: "Elecciones controladas",
     personaje: "Vicepresidente del Consejo de Ministros",
     texto: "Se acercan las elecciones que prometimos. Para la comodidad del votante proponemos una lista única.",

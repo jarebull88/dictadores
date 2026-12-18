@@ -301,6 +301,11 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - A. (sin respuestas: se desliza) → nada
 - B. (sin respuestas: se desliza) → nada
 
+**La vaca clonada (el resultado)** (undefined; segundo paso)  
+«Un pelo de tu barba cayó en la probeta. La ternera ha nacido con barba y se niega a dar leche.»
+- A. (sin respuestas: se desliza) → nada
+- B. (sin respuestas: se desliza) → nada
+
 ## Era 2 · La Purga
 
 **El aniversario** (Ministro de las Fuerzas Armadas)  
@@ -791,6 +796,11 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 «Hemos detenido a cinco agentes suyos infiltrados en nuestro país. Los juzgaremos como espías.»
 - A. Volverán: eso se lo aseguro → sube Partido +4 · baja Potencias -4
 - B. Hablemos de un canje discreto → sube Potencias +4 · baja Partido -2
+
+**La vaca clonada** (Ministro de Economía)  
+«La vaca del récord ha muerto, pero los científicos guardaron sus células. Podrían clonarla.»
+- A. ¡Bien! Yo mismo haré la clonación → sube Pueblo +3 · baja Partido -2
+- B. Háganle una estatua y DEP → baja Partido -2
 
 **El general héroe** (Ministro del Interior)  
 «El general más condecorado del país está preso por narcotráfico. Si habla, contará quién le dio permiso.»

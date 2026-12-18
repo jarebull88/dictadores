@@ -57,12 +57,13 @@ Ver «Estado a 29 oct» en `PLAN_NARRATIVO.md`. Lo siguiente que pidió Jorge: l
 - **Arte que falta según las cartas nuevas (lista que lleva Textos; 18 dic):**
   - Recompensa «Héroe sin capa» (trama en negativo de los atentados): ilustración del objeto.
   - Recompensa del récord de la vaca (era 3, «La vaca del récord»): el certificado del récord mundial.
-  - Recompensa de la vaca clonada (era 4, por escribir): la vaca mutante.
+  - Recompensa de la vaca clonada (era 4, «La vaca clonada»): la ternera con barba.
   - Carta de objeto «La carta de Cabaña» (era 2): hoy un fondo plano mostaza con su título.
   - Atentado «Los tabacos»: carta de objeto con fondo plano provisional.
 Ver §11 y §12 de `GUIA_ARTE_BACHS.md`. Pendiente: reverso de la era 1 (probar v10), Pupo, edición de color de Ernesto, reversos de las eras 2–4, carta del logro «Paloma amaestrada», escenas de las caídas, elegir prueba de expedientes (recomendada la A) y tintas por personaje, decidir si el Comandante pasa a una sola imagen. **Prompts de las muertes listos (2 nov):** `docs/PROMPTS_MUERTES.md` (regla nueva de Jorge: paleta limitada a negro, rojo, blanco y beige). **Nuevo (1 nov, desde Textos):** iconos de las secuelas Collar y Salación (Pupo); escenas de las 8 caídas de la era 1 con los títulos nuevos (Re-Revolución, Ingratitud, Abducción, Junta militar, Unanimidad, Embajador, Invasión, Anexión); imágenes de las 5 muertes por personaje (`MUERTES.md`); muertes de los atentados (Regalo envenenado y la de la visita) y del pelotazo; imagen del premio de los tabacos (tu marca propia).
 
 ## Coleccionables (la lleva «Comandante - Coleccionables»)
+- **Recompensas nuevas de la trama de la vaca (18 dic, Textos; por escribir sus textos y meterlas en `LOGROS`):** el certificado del récord mundial (bandera `base.vaca_record`, era 3, «La vaca del récord») y la vaca mutante (bandera `base.vaca_mutante`, era 4, «La vaca clonada»: la ternera clonada nace con barba y no da leche porque le cayó un pelo de la barba del Comandante). Y «Héroe sin capa» (ver Textos).
 Ver «Traspaso a programación» y las notas finales de `COLECCIONABLES.md`. La era 1 está completa en el juego (29 oct). Faltan textos del carné y los billetes; los embajadores occidentales de las eras 2 a 4.
 
 ## Retícula fija (2 nov, Programación → Textos)

@@ -1234,6 +1234,18 @@ const CARTAS = [
     der: { accion: "Hablemos de un canje discreto", efectos: { potencias: 4, elite: -2 } }
   },
   {
+    // 18 dic, Jorge: trama de la vaca, paso 3 (la clonación, real en 2002). La arrogancia del Comandante lo estropea, pero da la recompensa (`base.vaca_mutante`)
+    id: "vaca_clonada", era: 4, tipo: "sorteo", peso: 14, cond: { requiere: ["base.vaca_record"] }, titulo: "La vaca clonada",
+    personaje: "Ministro de Economía",
+    texto: "La vaca del récord ha muerto, pero los científicos guardaron sus células. Podrían clonarla.",
+    izq: { accion: "¡Bien! Yo mismo haré la clonación", efectos: { pueblo: 3, elite: -2 }, banderas: ["base.vaca_mutante"], encolar: [{ carta: "nota_vaca_mutante", min: 1, max: 1 }] },
+    der: { accion: "Háganle una estatua y DEP", efectos: { elite: -2 } }
+  },
+  {
+    id: "nota_vaca_mutante", tipo: "aviso", enlace: true, titulo: "La vaca clonada (el resultado)",
+    texto: "Un pelo de tu barba cayó en la probeta. La ternera ha nacido con barba y se niega a dar leche."
+  },
+  {
     id: "el_general_heroe", era: 4, tipo: "ancla", ventana: [1, 3], titulo: "El general héroe", ilustracion: null,
     personaje: "Ministro del Interior",
     texto: "El general más condecorado del país está preso por narcotráfico. Si habla, contará quién le dio permiso.",

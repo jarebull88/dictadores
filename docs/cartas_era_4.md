@@ -2,7 +2,7 @@
 
 <!-- Generado por tools/exportar_docs.js a partir de src/datos.js. No lo edites a mano: cambia los datos y ejecuta «npm run docs». -->
 
-Duración: entre 8 y 10 cartas. 36 cartas. Los efectos están en la escala pequeña de los datos; el juego los multiplica por Pueblo ×2.2, Ejército ×3.5, Élite ×2.7, Potencias ×2.5 y, en esta era, por 1.4.
+Duración: entre 8 y 10 cartas. 37 cartas. Los efectos están en la escala pequeña de los datos; el juego los multiplica por Pueblo ×2.2, Ejército ×3.5, Élite ×2.7, Potencias ×2.5 y, en esta era, por 1.4.
 
 ### 1. Últimas palabras
 
@@ -346,7 +346,17 @@ Duración: entre 8 y 10 cartas. 36 cartas. Los efectos están en la escala peque
 - **A. Volverán: eso se lo aseguro** Élite +4 · Potencias −4
 - **B. Hablemos de un canje discreto** Potencias +4 · Élite −2
 
-### 35. El general héroe
+### 35. La vaca clonada
+
+**Personaje:** Ministro de Economía  
+**Condición:** sorteo con peso 14; exige `vaca_record`.
+
+**Carta:** «La vaca del récord ha muerto, pero los científicos guardaron sus células. Podrían clonarla.»
+
+- **A. ¡Bien! Yo mismo haré la clonación** Pueblo +3 · Élite −2 · Bandera: `vaca_mutante` · Encola: `nota_vaca_mutante` en 1 años
+- **B. Háganle una estatua y DEP** Élite −2
+
+### 36. El general héroe
 
 **Personaje:** Ministro del Interior  
 **Condición:** ancla de los años 1 a 3 de su era.
@@ -356,7 +366,7 @@ Duración: entre 8 y 10 cartas. 36 cartas. Los efectos están en la escala peque
 - **A. Juicio en directo con final feliz** Ejército −6 · Élite +3 · Pueblo −2
 - **B. Que se retire a pescar muy callado** Ejército +5 · Élite −2 · Crisis +1
 
-### 36. El parte médico
+### 37. El parte médico
 
 **Personaje:** Vicepresidente del Consejo de Ministros  
 **Condición:** ancla de los años 5 a 8 de su era.

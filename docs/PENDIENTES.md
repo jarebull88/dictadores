@@ -59,7 +59,7 @@ Ver «Estado a 29 oct» en `PLAN_NARRATIVO.md`. Lo siguiente que pidió Jorge: l
   - ~~Recompensa del récord de la vaca~~: hecha (19 dic, `assets/logros/vaca_record`).
   - ~~Recompensa de la vaca clonada~~: hecha (19 dic, `assets/logros/vaca_mutante`).
   - Carta de objeto «La carta de Cabaña» (era 2): hoy un fondo plano mostaza con su título.
-  - Atentado «Los tabacos»: carta de objeto con fondo plano provisional.
+  - ~~Atentado «Los tabacos»~~: ya tenía su carta (`assets/cartas/atentado_tabacos`) y su recompensa («Puros Comandantes»); error de la lista.
 Ver §11 y §12 de `GUIA_ARTE_BACHS.md`. Pendiente: reverso de la era 1 (probar v10), Pupo, edición de color de Ernesto, reversos de las eras 2–4, carta del logro «Paloma amaestrada», escenas de las caídas, elegir prueba de expedientes (recomendada la A) y tintas por personaje, decidir si el Comandante pasa a una sola imagen. **Prompts de las muertes listos (2 nov):** `docs/PROMPTS_MUERTES.md` (regla nueva de Jorge: paleta limitada a negro, rojo, blanco y beige). **Nuevo (1 nov, desde Textos):** iconos de las secuelas Collar y Salación (Pupo); escenas de las 8 caídas de la era 1 con los títulos nuevos (Re-Revolución, Ingratitud, Abducción, Junta militar, Unanimidad, Embajador, Invasión, Anexión); imágenes de las 5 muertes por personaje (`MUERTES.md`); muertes de los atentados (Regalo envenenado y la de la visita) y del pelotazo; imagen del premio de los tabacos (tu marca propia).
 
 ## Coleccionables (la lleva «Comandante - Coleccionables»)

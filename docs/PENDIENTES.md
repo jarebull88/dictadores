@@ -55,7 +55,7 @@ Ver «Estado a 29 oct» en `PLAN_NARRATIVO.md`. Lo siguiente que pidió Jorge: l
 
 ## Arte (la lleva «Comandante - Arte»)
 - **Arte que falta según las cartas nuevas (lista que lleva Textos; 18 dic):**
-  - Recompensa «Héroe sin capa» (trama en negativo de los atentados): ilustración del objeto.
+  - Recompensa «Héroe sin capa» (trama en negativo de los atentados): **imagen hecha el 19 dic** (`assets/logros/heroe_sin_capa.webp`, la capa roja en la percha, fondo azul); al darla de alta en `LOGROS`, usar el id `heroe_sin_capa`.
   - Recompensa del récord de la vaca (era 3, «La vaca del récord»): el certificado del récord mundial.
   - Recompensa de la vaca clonada (era 4, «La vaca clonada»): la ternera con barba.
   - Carta de objeto «La carta de Cabaña» (era 2): hoy un fondo plano mostaza con su título.

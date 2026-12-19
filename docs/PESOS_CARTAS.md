@@ -500,6 +500,11 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - A. Que vengan los del libro de récords → sube Partido +4, Potencias +2
 - B. Callen que se nos sala la vaca → sube Pueblo +2 · baja Partido -2
 
+**Los médicos** (Ministro de Economía)  
+«Podríamos alquilar nuestros médicos a otros países. Ellos ponen los dólares y nosotros la solidaridad.»
+- A. Serán héroes con un 10% de sueldo → sube Potencias +4, Partido +2 · baja Pueblo -3
+- B. Primero que curen a los nuestros → sube Pueblo +3 · baja Potencias -3
+
 **Elecciones controladas** (Vicepresidente del Consejo de Ministros)  
 «Se acercan las elecciones que prometimos. Para la comodidad del votante proponemos una lista única.»
 - A. Una sola casilla y bien grande → sube Partido +5 · baja Pueblo -3

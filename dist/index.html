@@ -1560,6 +1560,14 @@ const CARTAS = [
     der: { accion: "Callen que se nos sala la vaca", efectos: { pueblo: 2, elite: -2 } }
   },
   {
+    // 19 dic, Jorge: los médicos al extranjero (años 70–80): trabajo disfrazado de solidaridad
+    id: "los_medicos", era: 3, tipo: "sorteo", peso: 14, titulo: "Los médicos",
+    personaje: "Ministro de Economía",
+    texto: "Podríamos alquilar nuestros médicos a otros países. Ellos ponen los dólares y nosotros la solidaridad.",
+    izq: { accion: "Serán héroes con un 10% de sueldo", efectos: { potencias: 4, elite: 2, pueblo: -3 } },
+    der: { accion: "Primero que curen a los nuestros", efectos: { pueblo: 3, potencias: -3 } }
+  },
+  {
     id: "elecciones_controladas", era: 3, tipo: "sorteo", peso: 14, cond: { requiere: ["base.elecciones_prometidas"] }, titulo: "Elecciones controladas",
     personaje: "Vicepresidente del Consejo de Ministros",
     texto: "Se acercan las elecciones que prometimos. Para la comodidad del votante proponemos una lista única.",

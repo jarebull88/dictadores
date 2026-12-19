@@ -2,7 +2,7 @@
 
 <!-- Generado por tools/exportar_docs.js a partir de src/datos.js. No lo edites a mano: cambia los datos y ejecuta «npm run docs». -->
 
-Duración: entre 8 y 10 cartas. 28 cartas. Los efectos están en la escala pequeña de los datos; el juego los multiplica por Pueblo ×2.2, Ejército ×3.5, Élite ×2.7, Potencias ×2.5 y, en esta era, por 1.7.
+Duración: entre 8 y 10 cartas. 29 cartas. Los efectos están en la escala pequeña de los datos; el juego los multiplica por Pueblo ×2.2, Ejército ×3.5, Élite ×2.7, Potencias ×2.5 y, en esta era, por 1.7.
 
 ### 1. La Constitución
 
@@ -34,7 +34,17 @@ Duración: entre 8 y 10 cartas. 28 cartas. Los efectos están en la escala peque
 - **A. Que vengan los del libro de récords** Élite +4 · Potencias +2 · Bandera: `vaca_record`
 - **B. Callen que se nos sala la vaca** Pueblo +2 · Élite −2
 
-### 4. Elecciones controladas
+### 4. Los médicos
+
+**Personaje:** Ministro de Economía  
+**Condición:** sorteo con peso 14.
+
+**Carta:** «Podríamos alquilar nuestros médicos a otros países. Ellos ponen los dólares y nosotros la solidaridad.»
+
+- **A. Serán héroes con un 10% de sueldo** Potencias +4 · Élite +2 · Pueblo −3
+- **B. Primero que curen a los nuestros** Pueblo +3 · Potencias −3
+
+### 5. Elecciones controladas
 
 **Personaje:** Vicepresidente del Consejo de Ministros  
 **Condición:** sorteo con peso 14; exige `elecciones_prometidas`.
@@ -44,7 +54,7 @@ Duración: entre 8 y 10 cartas. 28 cartas. Los efectos están en la escala peque
 - **A. Una sola casilla y bien grande** Élite +5 · Pueblo −3
 - **B. Abran las listas a la oposición** Pueblo +5 · Élite −6
 
-### 5. Una carta con firmas
+### 6. Una carta con firmas
 
 **Personaje:** Ministra de Cultura  
 **Condición:** sorteo con peso 0; exige alguna de `exiliados_vocales`, `critica_abierta`, `campos_trabajo`.
@@ -54,7 +64,7 @@ Duración: entre 8 y 10 cartas. 28 cartas. Los efectos están en la escala peque
 - **A. Abran un diálogo con los firmantes** Pueblo +6 · Ejército −4 · Élite −3
 - **B. Prohíban la carta y a sus autores** Pueblo −6 · Ejército +5 · Élite +3
 
-### 6. Las vallas
+### 7. Las vallas
 
 **Personaje:** Ministra de Cultura  
 **Condición:** sorteo con peso 0.
@@ -64,7 +74,7 @@ Duración: entre 8 y 10 cartas. 28 cartas. Los efectos están en la escala peque
 - **A. Si faltan frases que me avisen** Élite +4 · Pueblo −4
 - **B. Que la pintura vaya a las escuelas** Pueblo +4 · Élite −4
 
-### 7. La autocrítica del poeta
+### 8. La autocrítica del poeta
 
 **Personaje:** Ministro del Interior  
 **Condición:** sorteo con peso 10.
@@ -74,7 +84,7 @@ Duración: entre 8 y 10 cartas. 28 cartas. Los efectos están en la escala peque
 - **A. La autocrítica siempre es saludable** Élite +3 · Ejército +2 · Pueblo −2 · Potencias −2
 - **B. Suéltenlo que la poesía no muerde** Pueblo +3 · Élite −3
 
-### 8. La guerra lejana
+### 9. La guerra lejana
 
 **Personaje:** Ministro de las Fuerzas Armadas  
 **Condición:** sorteo con peso 10.
@@ -84,7 +94,7 @@ Duración: entre 8 y 10 cartas. 28 cartas. Los efectos están en la escala peque
 - **A. Mandemos todos los que hagan falta** Ejército +6 · Potencias +2 · Pueblo −4
 - **B. Pocos y que no salga en la prensa** Ejército −3 · Pueblo +1 · Potencias −1
 
-### 9. Diez mil en una embajada
+### 10. Diez mil en una embajada
 
 **Personaje:** Ministro del Interior  
 **Condición:** sorteo con peso 10; a partir del año 4 de la era.
@@ -94,7 +104,7 @@ Duración: entre 8 y 10 cartas. 28 cartas. Los efectos están en la escala peque
 - **A. Ábranlo y que se lleven a los presos** Pueblo +3 · Potencias −3 · Crisis −2
 - **B. De aquí no sale ni un barco** Ejército +4 · Pueblo −4 · Crisis +1
 
-### 10. El diálogo con el exilio
+### 11. El diálogo con el exilio
 
 **Personaje:** Ministro de Comercio  
 **Condición:** sorteo con peso 10.
@@ -104,7 +114,7 @@ Duración: entre 8 y 10 cartas. 28 cartas. Los efectos están en la escala peque
 - **A. Mis gusanos ahora son mariposas** Pueblo +4 · Potencias +2 · Élite −3
 - **B. Los traidores no tienen familia** Élite +4 · Pueblo −4
 
-### 11. El boicot
+### 12. El boicot
 
 **Personaje:** Embajador del bloque oriental  
 **Condición:** sorteo con peso 10; a partir del año 5 de la era.
@@ -114,7 +124,7 @@ Duración: entre 8 y 10 cartas. 28 cartas. Los efectos están en la escala peque
 - **A. El mejor deporte es la lealtad** Potencias +4 · Pueblo −3
 - **B. No les robaré el sueño a mis atletas** Pueblo +3 · Potencias −4
 
-### 12. El discurso
+### 13. El discurso
 
 **Personaje:** Vicepresidente del Consejo de Ministros  
 **Condición:** sorteo con peso 0.
@@ -124,7 +134,7 @@ Duración: entre 8 y 10 cartas. 28 cartas. Los efectos están en la escala peque
 - **A. Hablaré hasta que amanezca** Élite +4 · Pueblo −3
 - **B. Diez minutos y que empiece la fiesta** Pueblo +3 · Élite −4
 
-### 13. El plan quinquenal
+### 14. El plan quinquenal
 
 **Personaje:** Ministro de Economía  
 **Condición:** sorteo con peso 0.
@@ -134,7 +144,7 @@ Duración: entre 8 y 10 cartas. 28 cartas. Los efectos están en la escala peque
 - **A. Que el éxito quede por escrito** Élite +5 · Pueblo −4 · Crisis +2
 - **B. Que el mercado fije los precios** Pueblo +4 · Élite −4
 
-### 14. La modestia sospechosa
+### 15. La modestia sospechosa
 
 **Personaje:** Vicepresidente del Consejo de Ministros  
 **Condición:** sorteo con peso 14; exige `modestia_aparente`.
@@ -144,7 +154,7 @@ Duración: entre 8 y 10 cartas. 28 cartas. Los efectos están en la escala peque
 - **A. Que me vean hasta en la sopa** Élite +5 · Pueblo −2
 - **B. Mi cara no hace falta en la pared** Pueblo +3 · Élite −4
 
-### 15. El desfile del año
+### 16. El desfile del año
 
 **Personaje:** Ministro de las Fuerzas Armadas  
 **Condición:** sorteo con peso 14; exige `desfile_militar`.
@@ -154,7 +164,7 @@ Duración: entre 8 y 10 cartas. 28 cartas. Los efectos están en la escala peque
 - **A. Y que los aviones escriban mi nombre** Ejército +6 · Pueblo −4 · Crisis +2
 - **B. Ese dinero mejor para las escuelas** Pueblo +4 · Ejército −5
 
-### 16. El jefe insaciable
+### 17. El jefe insaciable
 
 **Personaje:** Ministro del Interior  
 **Condición:** sorteo con peso 14; exige `jefe_poderoso`.
@@ -166,7 +176,7 @@ Duración: entre 8 y 10 cartas. 28 cartas. Los efectos están en la escala peque
 
 **Consecuencia futura de `estado_policial`:** El batallón del Interior pide más sueldos y más cárceles.
 
-### 17. Las aulas vacías
+### 18. Las aulas vacías
 
 **Personaje:** Ministra de Educación  
 **Condición:** sorteo con peso 14; exige `estudiantes_reprimidos`.
@@ -176,7 +186,7 @@ Duración: entre 8 y 10 cartas. 28 cartas. Los efectos están en la escala peque
 - **A. Enseñen que la historia me absolverá** Élite +4 · Pueblo −2
 - **B. Los profesores saben más que yo** Pueblo +3 · Élite −3
 
-### 18. Los titulares
+### 19. Los titulares
 
 **Personaje:** Ministra de Cultura  
 **Condición:** sorteo con peso 14; exige `periodista_oficial`.
@@ -186,7 +196,7 @@ Duración: entre 8 y 10 cartas. 28 cartas. Los efectos están en la escala peque
 - **A. Que el horóscopo también hable de mí** Élite +4 · Pueblo −2
 - **B. Con tres páginas es suficiente** Pueblo +3 · Élite −3
 
-### 19. Los presos en la agenda
+### 20. Los presos en la agenda
 
 **Personaje:** Embajador de la potencia del norte  
 **Condición:** sorteo con peso 14; exige `criticos_detenidos`.
@@ -196,7 +206,7 @@ Duración: entre 8 y 10 cartas. 28 cartas. Los efectos están en la escala peque
 - **A. Liberaré a algunos por mi cumpleaños** Potencias +5 · Ejército −3
 - **B. ¿Qué presos? Revisen esa lista** Ejército +3 · Potencias −4
 
-### 20. El mercado mayor
+### 21. El mercado mayor
 
 **Personaje:** Ministro de Comercio  
 **Condición:** sorteo con peso 14; exige `mercado_paralelo`.
@@ -206,7 +216,7 @@ Duración: entre 8 y 10 cartas. 28 cartas. Los efectos están en la escala peque
 - **A. Que vendan y que el Estado cobre** Pueblo +4 · Élite −2 · Crisis −1
 - **B. Aquí solo vende el Estado** Élite +3 · Pueblo −4
 
-### 21. El documental
+### 22. El documental
 
 **Personaje:** Ministra de Cultura  
 **Condición:** sorteo con peso 10.
@@ -216,7 +226,7 @@ Duración: entre 8 y 10 cartas. 28 cartas. Los efectos están en la escala peque
 - **A. Repitan con un actor con abdominales** Élite +3 · Pueblo −1
 - **B. La hamaca fue mi trinchera** Pueblo +3 · Élite −2
 
-### 22. La sucesión
+### 23. La sucesión
 
 **Personaje:** Vicepresidente del Consejo de Ministros  
 **Condición:** sorteo con peso 8.
@@ -228,7 +238,7 @@ Duración: entre 8 y 10 cartas. 28 cartas. Los efectos están en la escala peque
 
 **Consecuencia futura de `sucesor_designado`:** El sucesor empieza a hacerse notar.
 
-### 23. El beso fraterno
+### 24. El beso fraterno
 
 **Personaje:** Embajador del bloque oriental  
 **Condición:** sorteo con peso 8.
@@ -238,7 +248,7 @@ Duración: entre 8 y 10 cartas. 28 cartas. Los efectos están en la escala peque
 - **A. Acepto el beso por la Revolución** Potencias +5 · Pueblo −1
 - **B. Apretón de manos que hace calor** Pueblo +2 · Potencias −3
 
-### 24. El viaje oficial
+### 25. El viaje oficial
 
 **Personaje:** Embajador de la potencia del norte  
 **Condición:** sorteo con peso 0.
@@ -248,7 +258,7 @@ Duración: entre 8 y 10 cartas. 28 cartas. Los efectos están en la escala peque
 - **A. Encantado, llevaré los puros** Potencias +6
 - **B. Imposible, tengo mucho que dirigir** Potencias −5
 
-### 25. El exiliado arrepentido
+### 26. El exiliado arrepentido
 
 **Personaje:** Ministro del Interior  
 **Condición:** ancla de los años 2 a 4 de su era.
@@ -258,7 +268,7 @@ Duración: entre 8 y 10 cartas. 28 cartas. Los efectos están en la escala peque
 - **A. Páguenle lo que pida** Ejército +3 · Élite −3 · Bandera: `avion_evitado` · Encola: `nota_avion_evitado` en 1 años
 - **B. Será otro estafador** Élite +3 · Ejército −3
 
-### 26. El atentado
+### 27. El atentado
 
 **Personaje:** Ministro del Interior  
 **Condición:** ancla de los años 5 a 7 de su era.
@@ -270,7 +280,7 @@ Duración: entre 8 y 10 cartas. 28 cartas. Los efectos están en la escala peque
 
 **Consecuencia futura de `atentado_investigado`:** Tus agentes en el exilio corren peligro.
 
-### 27. Los que celebran
+### 28. Los que celebran
 
 **Personaje:** Ministro del Interior  
 **Condición:** carta de cola: solo sale si una decisión anterior la encola.
@@ -282,7 +292,7 @@ Duración: entre 8 y 10 cartas. 28 cartas. Los efectos están en la escala peque
 
 **Consecuencia futura de `oposicion_culpada`:** La oposición recuerda al acusado injusto.
 
-### 28. La investigación
+### 29. La investigación
 
 **Personaje:** Ministro del Interior  
 **Condición:** carta de cola: solo sale si una decisión anterior la encola.

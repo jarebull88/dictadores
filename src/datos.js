@@ -449,6 +449,18 @@ const CARTAS = [
     id: "tabacos_rechazo", tipo: "aviso", enlace: true, titulo: "Los tabacos (rechazo)", efectos: { pueblo: -4 },   // provisional: «secuela de un solo golpe»
     texto: "Los productores no entienden cómo el Comandante puede rechazar semejante muestra de orgullo patrio."
   },
+  {
+    // 19 dic, Jorge: atentado del batido (real: la pastilla de cianuro en el helado, 1963). Si sobrevives, el Pueblo vuelve al centro y la recompensa (Coleccionables)
+    id: "atentado_batido", tipo: "atentado", enlace: true, titulo: "El batido", leyenda: "Regalo", fondo: "azul",
+    texto: "En el hotel te han preparado un batido de chocolate, como a ti te gusta.",
+    detras: "Batido espeso, de cacao intenso, con un regusto amargo al fondo que podría ser cacao puro.",
+    izq: { accion: "Uno no le dice que no al chocolate", efectos: {}, atentado: { muerte: "atentado_batido", centra: "pueblo" } },
+    der: { accion: "Hoy prefiero un café", efectos: {}, encolar: [{ carta: "batido_rechazo", min: 1, max: 1 }] }
+  },
+  {
+    id: "batido_rechazo", tipo: "aviso", enlace: true, titulo: "El batido (rechazo)", efectos: { pueblo: -4 },
+    texto: "Corre el rumor de que ya no te fías ni de un batido. En la calle te llaman el Cagondante."
+  },
 
   /* ---------- Coalición (borrador) ---------- */
   {
@@ -1364,12 +1376,13 @@ const DOBLES = {
    Imagen: por hacer (Arte); mientras, la carta enseña el título. */
 Object.assign(FINALES, {
   atentado_tabacos: { titulo: "Regalo envenenado", texto: "El tabaco estaba envenenado. Apenas te dio tiempo a darle dos caladas.", especial: true, todas: true },
+  atentado_batido:  { titulo: "Cagalera fatal", texto: "El batido llevaba algo más que cacao y te pasaste tres días en el baño. Moriste en el trono, aunque no en el que esperabas.", especial: true, todas: true },
   pelotazo:         { titulo: "¡En toda la cara!", texto: "Un batazo de línea te dio en la cabeza. El partido continuó sin ti.", especial: true }
 });
 /* Una versión de cada caída por era (30 oct, Textos): FINALES_ERA[era][clave]; si falta, vale la de la era 1 (FINALES). Textos las irá entregando. */
 const FINALES_ERA = {};
 /* Banco de atentados (cartas de tipo «atentado»): uno por era, sin repetir en la partida, nunca en las tres primeras cartas de la era */
-const ATENTADOS = ["atentado_tabacos"];
+const ATENTADOS = ["atentado_tabacos", "atentado_batido"];
 /* Números provisionales de los atentados (a ajustar con npm run simular): probabilidad por carta de que salga el de la era y si, si no ha salido, sale seguro al final de la era */
 const ATENTADO = { p: 0.07, seguroAlFinal: false };   // 1 nov, simular (1200 partidas, «humano»): p 0,22 con seguro al final: era 1 al 50 % (sin atentados, 66 %); p 0,10: 58 %; p 0,06: 61 %
 

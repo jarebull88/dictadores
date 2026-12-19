@@ -55,6 +55,7 @@ Ver «Estado a 29 oct» en `PLAN_NARRATIVO.md`. Lo siguiente que pidió Jorge: l
 
 ## Arte (la lleva «Comandante - Arte»)
 - **Arte que falta según las cartas nuevas (lista que lleva Textos; 18 dic):**
+  - Atentado «El batido»: la carta (un batido de chocolate) y la imagen de su muerte, «Cagalera fatal».
   - ~~Recompensa «Héroe sin capa»~~: hecha (19 dic, `assets/logros/heroe_sin_capa`: la capa roja en la percha, fondo azul); al darla de alta en `LOGROS`, usar el id `heroe_sin_capa`.
   - ~~Recompensa del récord de la vaca~~: hecha (19 dic, `assets/logros/vaca_record`).
   - ~~Recompensa de la vaca clonada~~: hecha (19 dic, `assets/logros/vaca_mutante`).
@@ -63,6 +64,7 @@ Ver «Estado a 29 oct» en `PLAN_NARRATIVO.md`. Lo siguiente que pidió Jorge: l
 Ver §11 y §12 de `GUIA_ARTE_BACHS.md`. Pendiente: reverso de la era 1 (probar v10), Pupo, edición de color de Ernesto, reversos de las eras 2–4, carta del logro «Paloma amaestrada», escenas de las caídas, elegir prueba de expedientes (recomendada la A) y tintas por personaje, decidir si el Comandante pasa a una sola imagen. **Prompts de las muertes listos (2 nov):** `docs/PROMPTS_MUERTES.md` (regla nueva de Jorge: paleta limitada a negro, rojo, blanco y beige). **Nuevo (1 nov, desde Textos):** iconos de las secuelas Collar y Salación (Pupo); escenas de las 8 caídas de la era 1 con los títulos nuevos (Re-Revolución, Ingratitud, Abducción, Junta militar, Unanimidad, Embajador, Invasión, Anexión); imágenes de las 5 muertes por personaje (`MUERTES.md`); muertes de los atentados (Regalo envenenado y la de la visita) y del pelotazo; imagen del premio de los tabacos (tu marca propia).
 
 ## Coleccionables (la lleva «Comandante - Coleccionables»)
+- **Recompensa del batido (19 dic, Textos):** se gana al sobrevivir al atentado del batido (`carta: "atentado_batido"`, como «Puros Comandantes»). Texto aprobado por Jorge para la parte buena: «Aquel batido te inspiró a abrir la mayor heladería del país. Las colas son de 5 cuadras.»
 - **Recompensas nuevas de la trama de la vaca (18 dic, Textos; por escribir sus textos y meterlas en `LOGROS`):** el certificado del récord mundial (bandera `base.vaca_record`, era 3, «La vaca del récord») y la vaca mutante (bandera `base.vaca_mutante`, era 4, «La vaca clonada»: la ternera clonada nace con barba y no da leche porque le cayó un pelo de la barba del Comandante). Y «Héroe sin capa» (ver Textos). **19 dic, Arte: las dos imágenes ya están** (`assets/logros/vaca_record.webp`, fondo rojo; `assets/logros/vaca_mutante.webp`, fondo azul): al darlas de alta en `LOGROS`, usar esos `id` para que salgan.
 Ver «Traspaso a programación» y las notas finales de `COLECCIONABLES.md`. La era 1 está completa en el juego (29 oct). Faltan textos del carné y los billetes; los embajadores occidentales de las eras 2 a 4.
 

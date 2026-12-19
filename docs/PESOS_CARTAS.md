@@ -266,6 +266,16 @@ Qué fuerzas sube y baja cada respuesta, en la escala pequeña de los datos (ant
 - A. (sin respuestas: se desliza) → baja Pueblo -4
 - B. (sin respuestas: se desliza) → baja Pueblo -4
 
+**El batido** (undefined; segundo paso)  
+«En el hotel te han preparado un batido de chocolate, como a ti te gusta.»
+- A. Uno no le dice que no al chocolate → nada
+- B. Hoy prefiero un café → nada
+
+**El batido (rechazo)** (undefined; segundo paso)  
+«Corre el rumor de que ya no te fías ni de un batido. En la calle te llaman el Cagondante.»
+- A. (sin respuestas: se desliza) → baja Pueblo -4
+- B. (sin respuestas: se desliza) → baja Pueblo -4
+
 **La calle y los cuarteles** (Ministro del Interior)  
 «Algunos oficiales se reúnen con los que protestan en la calle. Propongo arrestarlos ya.»
 - A. Un ascenso y se calman → sube Ejército +8 · baja Partido -4

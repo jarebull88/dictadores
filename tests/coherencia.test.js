@@ -205,7 +205,7 @@ test("atentados: uno por era, nunca antes de la cuarta carta de la era", () => {
   j.empezar();
   const r = jugar(`let tempranos = 0, total = 0; const seguro = ATENTADO.seguroAlFinal; ATENTADO.seguroAlFinal = true;   // con el seguro al final, sale en toda era que se acaba
     for (let g = 0; g < 30; g++) { nuevaPartida(); E.actual = siguienteCarta(); let vio = 0;
-      while (E.actual && E.era === 1) { if (E.actual.id === "atentado_tabacos") { vio++; if (anioEra() < 4) tempranos++; }
+      while (E.actual && E.era === 1) { if (E.actual.tipo === "atentado") { vio++; if (anioEra() < 4) tempranos++; }
         aplicar(E.actual, E.actual.izq); E.barras = { pueblo: 50, ejercito: 50, elite: 50, potencias: 50 }; E.muerteEspecial = null;   // se mantiene vivo para llegar al final de la era
         if (eraTerminada()) break; E.actual = siguienteCarta(); }
       total += vio; if (vio > 1) return JSON.stringify({ repetido: true }); }
